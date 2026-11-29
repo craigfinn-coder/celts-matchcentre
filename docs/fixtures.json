@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T14:25:48+00:00",
+ "updated": "2026-11-29T23:13:09+00:00",
  "season": "2026/27",
  "team_id": 53,
  "record": {
-  "p": 23,
+  "p": 24,
   "w": 15,
   "d": 1,
-  "l": 7,
-  "gf": 48,
-  "ga": 31
+  "l": 8,
+  "gf": 49,
+  "ga": 34
  },
  "fixtures": [
   {
@@ -741,18 +741,18 @@
    "ha": "A",
    "opp": "Hearts",
    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/314.png",
-   "state": "NS",
-   "finished": false,
+   "state": "FT",
+   "finished": true,
    "void": false,
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 3,
+    "away": 1
    },
    "half_time": {
     "home": 0,
     "away": 0
    },
-   "result": null,
+   "result": "L",
    "tv": []
   },
   {
