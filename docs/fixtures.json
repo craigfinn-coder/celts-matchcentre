@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:23:11+00:00",
+ "updated": "2026-11-29T14:25:48+00:00",
  "season": "2026/27",
  "team_id": 53,
  "record": {
@@ -744,8 +744,14 @@
    "state": "NS",
    "finished": false,
    "void": false,
-   "score": null,
-   "half_time": null,
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "half_time": {
+    "home": 0,
+    "away": 0
+   },
    "result": null,
    "tv": []
   },
