@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:13:07+00:00",
+ "updated": "2026-11-30T17:12:07+00:00",
  "team_id": 53,
  "season": "2026/2027",
  "competitions": [
@@ -19,13 +19,13 @@
    "season": "2026/2027"
   },
   {
-   "league": "League Cup",
-   "league_id": 510,
+   "league": "Scottish Cup",
+   "league_id": 507,
    "season": "2026/2027"
   },
   {
-   "league": "Scottish Cup",
-   "league_id": 507,
+   "league": "League Cup",
+   "league_id": 510,
    "season": "2026/2027"
   },
   {
