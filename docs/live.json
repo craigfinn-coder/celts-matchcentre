@@ -418,18 +418,18 @@
   "home": [],
   "away": [
    {
-    "player": "Alistair Johnston",
-    "type": "Leg Injury",
-    "since": "2026-08-10",
-    "until": null,
-    "missed": 22
-   },
-   {
     "player": "Mika Baur",
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
     "missed": 3
+   },
+   {
+    "player": "Alistair Johnston",
+    "type": "Leg Injury",
+    "since": "2026-08-10",
+    "until": null,
+    "missed": 22
    }
   ]
  },
@@ -578,6 +578,7 @@
   }
  ],
  "info": {
+  "referee": "John Beaton",
   "coaches": {
    "away": "Martin O'Neill",
    "home": "Steven Pressley"
@@ -2283,5 +2284,5 @@
    }
   ]
  },
- "updated_at": "2026-11-30T05:14:09.836529+00:00"
+ "updated_at": "2026-11-30T17:50:08.603549+00:00"
 }
