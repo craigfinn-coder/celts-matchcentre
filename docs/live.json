@@ -422,14 +422,14 @@
     "type": "Leg Injury",
     "since": "2026-08-10",
     "until": null,
-    "missed": 21
+    "missed": 22
    },
    {
     "player": "Mika Baur",
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
-    "missed": 2
+    "missed": 3
    }
   ]
  },
@@ -581,6 +581,10 @@
   "coaches": {
    "away": "Martin O'Neill",
    "home": "Steven Pressley"
+  },
+  "weather": {
+   "temp_c": 4,
+   "desc": "sky is clear"
   },
   "tv": [
    "Premier Sports Player",
@@ -2279,5 +2283,5 @@
    }
   ]
  },
- "updated_at": "2026-11-29T23:31:03.263142+00:00"
+ "updated_at": "2026-11-30T05:14:09.836529+00:00"
 }
