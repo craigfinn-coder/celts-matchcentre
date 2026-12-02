@@ -589,7 +589,8 @@
   },
   "tv": [
    "Premier Sports Player",
-   "Premier Sports 1"
+   "Premier Sports 1",
+   "Celtic TV"
   ]
  },
  "season_stats": {
@@ -909,7 +910,7 @@
    {
     "id": 158834407,
     "minute": 90,
-    "extra": 3,
+    "extra": 2,
     "type": "Substitution",
     "side": "home",
     "team": "Hearts",
@@ -942,7 +943,7 @@
    },
    "Shots Total": {
     "home": 12,
-    "away": 11
+    "away": 10
    },
    "Attacks": {
     "home": 85,
@@ -962,7 +963,7 @@
    },
    "Shots Insidebox": {
     "home": 8,
-    "away": 8
+    "away": 7
    },
    "Shots Outsidebox": {
     "home": 4,
@@ -998,7 +999,7 @@
    },
    "Shots Blocked": {
     "home": 3,
-    "away": 4
+    "away": 3
    },
    "Substitutions": {
     "home": 5,
@@ -1010,7 +1011,7 @@
    },
    "Long Passes": {
     "home": 60,
-    "away": 43
+    "away": 44
    },
    "Hit Woodwork": {
     "home": 0,
@@ -1021,23 +1022,23 @@
     "away": 23
    },
    "Tackles": {
-    "home": 22,
-    "away": 15
+    "home": 21,
+    "away": 16
    },
    "Assists": {
     "home": 3,
     "away": 1
    },
    "Passes": {
-    "home": 375,
-    "away": 462
+    "home": 376,
+    "away": 465
    },
    "Successful Passes": {
     "home": 291,
-    "away": 382
+    "away": 384
    },
    "Successful Passes Percentage": {
-    "home": 78,
+    "home": 77,
     "away": 83
    },
    "Yellowcards": {
@@ -1057,7 +1058,7 @@
     "away": 21
    },
    "Accurate Crosses": {
-    "home": 2,
+    "home": 1,
     "away": 2
    },
    "Interceptions": {
@@ -1070,11 +1071,11 @@
    },
    "Dribble Attempts": {
     "home": 16,
-    "away": 16
+    "away": 13
    },
    "Successful Dribbles": {
     "home": 9,
-    "away": 5
+    "away": 4
    },
    "Key Passes": {
     "home": 9,
@@ -1090,11 +1091,11 @@
    },
    "Successful Long Passes": {
     "home": 24,
-    "away": 20
+    "away": 21
    },
    "Successful Long Passes Percentage": {
     "home": 40,
-    "away": 47
+    "away": 48
    },
    "Tackles Won": {
     "home": 12,
@@ -1400,11 +1401,11 @@
   "lineups_confirmed": true,
   "player_stats": {
    "123659": {
-    "rating": 6.86,
-    "pass": 78,
-    "pass_pct": 87,
+    "rating": 6.89,
+    "pass": 79,
+    "pass_pct": 86,
     "int": 1,
-    "touches": 90,
+    "touches": 91,
     "clr": 5,
     "min": 90,
     "duels_t": 12,
@@ -1418,7 +1419,7 @@
    },
    "163711": {
     "min": 30,
-    "rating": 6.41,
+    "rating": 6.39,
     "pass": 7,
     "touches": 16,
     "pass_pct": 100,
@@ -1427,15 +1428,15 @@
     "name": "Jota"
    },
    "37709508": {
-    "duels_t": 10,
-    "duels": 5,
-    "pass_pct": 82,
-    "rating": 7.58,
-    "pass": 17,
-    "touches": 33,
+    "duels_t": 8,
+    "duels": 3,
+    "pass_pct": 79,
+    "rating": 7.2,
+    "pass": 14,
+    "touches": 28,
     "min": 90,
     "sh": 4,
-    "kp": 2,
+    "kp": 1,
     "tkl": 1,
     "g": 1,
     "sot": 1,
@@ -1445,7 +1446,7 @@
     "name": "Camilo Durán"
    },
    "37563550": {
-    "rating": 7.15,
+    "rating": 6.98,
     "pass": 19,
     "duels": 9,
     "min": 71,
@@ -1463,10 +1464,10 @@
     "name": "Hyun-jun Yang"
    },
    "1548366": {
-    "pass": 22,
+    "pass": 23,
     "rating": 6.0,
     "touches": 37,
-    "pass_pct": 86,
+    "pass_pct": 87,
     "fouls": 3,
     "duels_t": 10,
     "min": 60,
@@ -1492,8 +1493,8 @@
     "min": 30,
     "touches": 14,
     "rating": 6.1,
-    "pass_pct": 29,
-    "pass": 7,
+    "pass_pct": 37,
+    "pass": 8,
     "duels_t": 9,
     "duels": 3,
     "tkl": 1,
@@ -1513,11 +1514,11 @@
     "name": "Callum Osmand"
    },
    "1712": {
-    "pass": 77,
+    "pass": 79,
     "pass_pct": 91,
-    "rating": 7.26,
-    "touches": 99,
-    "clr": 10,
+    "rating": 7.28,
+    "touches": 103,
+    "clr": 11,
     "min": 90,
     "fouls": 2,
     "int": 6,
@@ -1529,12 +1530,12 @@
     "name": "Cameron Carter-Vickers"
    },
    "850": {
-    "rating": 6.43,
-    "pass": 35,
-    "touches": 51,
-    "pass_pct": 80,
+    "rating": 6.58,
+    "pass": 37,
+    "touches": 52,
+    "pass_pct": 81,
     "min": 90,
-    "duels_t": 6,
+    "duels_t": 5,
     "sh": 1,
     "duels": 1,
     "fouls": 2,
@@ -1555,7 +1556,7 @@
     "name": "Sam Johnstone"
    },
    "8585": {
-    "rating": 6.36,
+    "rating": 6.35,
     "touches": 51,
     "clr": 2,
     "duels_t": 3,
@@ -1570,10 +1571,10 @@
     "name": "Callum McGregor"
    },
    "172104": {
-    "rating": 6.44,
-    "pass": 15,
-    "touches": 23,
-    "pass_pct": 80,
+    "rating": 6.45,
+    "pass": 16,
+    "touches": 24,
+    "pass_pct": 81,
     "min": 60,
     "duels_t": 5,
     "int": 1,
@@ -1583,38 +1584,38 @@
     "name": "James Forrest"
    },
    "37732189": {
-    "rating": 5.9,
+    "rating": 5.89,
     "duels_t": 10,
-    "pass_pct": 73,
+    "pass_pct": 77,
     "min": 71,
     "duels": 3,
     "touches": 55,
     "pass": 30,
     "fouls": 4,
-    "clr": 4,
+    "clr": 3,
     "yc": 1,
     "side": "away",
     "name": "Colby Donovan"
    },
    "173129": {
     "min": 19,
-    "touches": 30,
-    "duels": 4,
-    "duels_t": 5,
-    "pass": 20,
-    "pass_pct": 80,
+    "touches": 32,
+    "duels": 5,
+    "duels_t": 6,
+    "pass": 21,
+    "pass_pct": 81,
     "kp": 1,
-    "rating": 6.55,
-    "tkl": 1,
+    "rating": 6.65,
+    "tkl": 2,
     "side": "away",
     "name": "Anthony Ralston"
    },
    "172960": {
-    "rating": 6.28,
-    "pass": 43,
-    "pass_pct": 77,
-    "touches": 67,
-    "clr": 7,
+    "rating": 6.27,
+    "pass": 40,
+    "pass_pct": 72,
+    "touches": 65,
+    "clr": 8,
     "min": 90,
     "duels_t": 13,
     "duels": 6,
@@ -1647,9 +1648,9 @@
     "name": "Christian Borchgrevink"
    },
    "173767": {
-    "rating": 6.67,
-    "pass": 56,
-    "touches": 72,
+    "rating": 6.66,
+    "pass": 57,
+    "touches": 73,
     "min": 90,
     "pass_pct": 82,
     "duels": 3,
@@ -1683,16 +1684,16 @@
     "name": "Jerome Williams"
    },
    "37289500": {
-    "tkl": 3,
+    "tkl": 2,
     "touches": 43,
-    "duels_t": 24,
-    "rating": 8.63,
-    "duels": 15,
+    "duels_t": 23,
+    "rating": 8.59,
+    "duels": 14,
     "min": 90,
-    "pass": 13,
+    "pass": 11,
     "fouls": 3,
     "kp": 2,
-    "pass_pct": 46,
+    "pass_pct": 45,
     "sh": 3,
     "a": 1,
     "g": 1,
@@ -1701,7 +1702,7 @@
     "name": "Cláudio Braga"
    },
    "30446926": {
-    "rating": 7.18,
+    "rating": 7.16,
     "duels_t": 12,
     "duels": 4,
     "pass": 21,
@@ -1719,8 +1720,8 @@
    },
    "32422759": {
     "touches": 48,
-    "rating": 8.35,
-    "duels_t": 16,
+    "rating": 8.25,
+    "duels_t": 17,
     "min": 88,
     "pass_pct": 73,
     "pass": 22,
@@ -1739,14 +1740,14 @@
     "name": "Josh McPake"
    },
    "173081": {
-    "rating": 6.5,
+    "rating": 6.52,
     "touches": 61,
     "min": 90,
     "pass": 52,
     "pass_pct": 73,
     "sh": 1,
     "duels": 2,
-    "duels_t": 4,
+    "duels_t": 3,
     "clr": 3,
     "tkl": 1,
     "yc": 1,
@@ -1764,11 +1765,11 @@
     "name": "Severin Sabri Guendouz"
    },
    "37723748": {
-    "rating": 6.68,
+    "rating": 6.7,
     "min": 58,
-    "pass": 28,
-    "pass_pct": 79,
-    "touches": 38,
+    "pass": 30,
+    "pass_pct": 73,
+    "touches": 41,
     "duels_t": 7,
     "duels": 5,
     "tkl": 1,
@@ -1783,11 +1784,11 @@
     "name": "James Wilson"
    },
    "37709746": {
-    "rating": 7.09,
+    "rating": 7.11,
     "pass": 42,
     "pass_pct": 93,
     "touches": 71,
-    "duels_t": 13,
+    "duels_t": 12,
     "min": 90,
     "clr": 2,
     "duels": 8,
@@ -1800,12 +1801,12 @@
     "name": "Jordi Altena"
    },
    "37908539": {
-    "rating": 7.44,
-    "pass_pct": 85,
-    "touches": 65,
+    "rating": 7.45,
+    "pass_pct": 87,
+    "touches": 64,
     "duels": 8,
     "duels_t": 16,
-    "pass": 39,
+    "pass": 38,
     "tkl": 3,
     "min": 90,
     "clr": 5,
@@ -1820,7 +1821,7 @@
    },
    "37614366": {
     "int": 2,
-    "rating": 6.46,
+    "rating": 6.43,
     "pass_pct": 60,
     "min": 32,
     "pass": 10,
@@ -1832,12 +1833,12 @@
     "name": "Rogers Mato"
    },
    "37528016": {
-    "pass": 23,
-    "rating": 7.14,
-    "touches": 40,
+    "pass": 24,
+    "rating": 7.17,
+    "touches": 41,
     "duels": 6,
     "duels_t": 7,
-    "pass_pct": 83,
+    "pass_pct": 79,
     "sh": 1,
     "min": 90,
     "int": 2,
@@ -2284,5 +2285,5 @@
    }
   ]
  },
- "updated_at": "2026-11-30T17:50:08.603549+00:00"
+ "updated_at": "2026-12-02T06:21:27.669876+00:00"
 }
