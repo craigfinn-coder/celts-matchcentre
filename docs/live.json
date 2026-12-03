@@ -3,18 +3,6 @@
  "state": "NS",
  "next_fixtures": [
   {
-   "id": 19722733,
-   "kickoff_utc": "2026-12-02 19:45:00",
-   "league": "Premiership",
-   "venue": "Kilmac Stadium at Dens Park",
-   "home": "Dundee",
-   "away": "Celtic",
-   "home_id": 284,
-   "away_id": 53,
-   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
-   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
-  },
-  {
    "id": 19722726,
    "kickoff_utc": "2026-12-05 15:00:00",
    "league": "Premiership",
@@ -37,6 +25,18 @@
    "away_id": 53,
    "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/368.png",
    "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
+  },
+  {
+   "id": 19722715,
+   "kickoff_utc": "2026-12-20 12:00:00",
+   "league": "Premiership",
+   "venue": "Pittodrie Stadium",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "home_id": 273,
+   "away_id": 53,
+   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
+   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
   }
  ],
  "standings": [
@@ -45,55 +45,55 @@
    "team": "Rangers",
    "team_id": 62,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
-   "pts": 36,
-   "p": 15,
-   "w": 11,
+   "pts": 39,
+   "p": 16,
+   "w": 12,
    "d": 3,
    "l": 1,
-   "gf": 28,
+   "gf": 31,
    "ga": 13,
-   "gd": 15
+   "gd": 18
   },
   {
    "pos": 2,
    "team": "Celtic",
    "team_id": 53,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 34,
-   "p": 15,
-   "w": 11,
+   "pts": 37,
+   "p": 16,
+   "w": 12,
    "d": 1,
    "l": 3,
-   "gf": 33,
-   "ga": 14,
-   "gd": 19
+   "gf": 36,
+   "ga": 15,
+   "gd": 21
   },
   {
    "pos": 3,
    "team": "Hearts",
    "team_id": 314,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/314.png",
-   "pts": 26,
-   "p": 14,
-   "w": 8,
+   "pts": 29,
+   "p": 15,
+   "w": 9,
    "d": 2,
    "l": 4,
-   "gf": 37,
-   "ga": 23,
-   "gd": 14
+   "gf": 41,
+   "ga": 24,
+   "gd": 17
   },
   {
    "pos": 4,
    "team": "Falkirk",
    "team_id": 770,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/770.png",
-   "pts": 24,
-   "p": 15,
+   "pts": 25,
+   "p": 16,
    "w": 7,
-   "d": 3,
+   "d": 4,
    "l": 5,
-   "gf": 23,
-   "ga": 17,
+   "gf": 24,
+   "ga": 18,
    "gd": 6
   },
   {
@@ -102,13 +102,13 @@
    "team_id": 734,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
    "pts": 20,
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 5,
-   "l": 5,
-   "gf": 25,
-   "ga": 24,
-   "gd": 1
+   "l": 6,
+   "gf": 26,
+   "ga": 28,
+   "gd": -2
   },
   {
    "pos": 6,
@@ -116,83 +116,83 @@
    "team_id": 282,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
    "pts": 20,
-   "p": 14,
+   "p": 15,
    "w": 5,
    "d": 5,
-   "l": 4,
+   "l": 5,
    "gf": 23,
-   "ga": 24,
-   "gd": -1
+   "ga": 27,
+   "gd": -4
   },
   {
    "pos": 7,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 17,
+   "p": 16,
+   "w": 4,
+   "d": 5,
+   "l": 7,
+   "gf": 20,
+   "ga": 24,
+   "gd": -4
+  },
+  {
+   "pos": 8,
    "team": "Aberdeen",
    "team_id": 273,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
    "pts": 17,
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 2,
-   "l": 8,
-   "gf": 20,
-   "ga": 23,
-   "gd": -3
+   "l": 9,
+   "gf": 21,
+   "ga": 27,
+   "gd": -6
   },
   {
-   "pos": 8,
+   "pos": 9,
+   "team": "Hibernian",
+   "team_id": 66,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
+   "pts": 17,
+   "p": 16,
+   "w": 5,
+   "d": 2,
+   "l": 9,
+   "gf": 19,
+   "ga": 26,
+   "gd": -7
+  },
+  {
+   "pos": 10,
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
    "pts": 17,
-   "p": 15,
+   "p": 16,
    "w": 5,
    "d": 2,
-   "l": 8,
-   "gf": 19,
-   "ga": 27,
-   "gd": -8
-  },
-  {
-   "pos": 9,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 16,
-   "p": 15,
-   "w": 4,
-   "d": 4,
-   "l": 7,
-   "gf": 19,
-   "ga": 23,
-   "gd": -4
-  },
-  {
-   "pos": 10,
-   "team": "Hibernian",
-   "team_id": 66,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
-   "pts": 14,
-   "p": 15,
-   "w": 4,
-   "d": 2,
    "l": 9,
-   "gf": 17,
-   "ga": 25,
-   "gd": -8
+   "gf": 20,
+   "ga": 30,
+   "gd": -10
   },
   {
    "pos": 11,
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
-   "pts": 14,
-   "p": 15,
-   "w": 4,
+   "pts": 17,
+   "p": 16,
+   "w": 5,
    "d": 2,
    "l": 9,
-   "gf": 14,
-   "ga": 30,
-   "gd": -16
+   "gf": 18,
+   "ga": 31,
+   "gd": -13
   },
   {
    "pos": 12,
@@ -200,27 +200,27 @@
    "team_id": 180,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/180.png",
    "pts": 12,
-   "p": 15,
+   "p": 16,
    "w": 3,
    "d": 3,
-   "l": 9,
-   "gf": 19,
-   "ga": 34,
-   "gd": -15
+   "l": 10,
+   "gf": 20,
+   "ga": 36,
+   "gd": -16
   }
  ],
  "state_name": "Not started",
  "fixture": {
-  "id": 19722733,
-  "kickoff_utc": "2026-12-02 19:45:00",
+  "id": 19722726,
+  "kickoff_utc": "2026-12-05 15:00:00",
   "league": "Premiership",
-  "venue": "Kilmac Stadium at Dens Park",
-  "home": "Dundee",
-  "away": "Celtic",
-  "home_id": 284,
-  "away_id": 53,
-  "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
-  "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
+  "venue": "Celtic Park",
+  "home": "Celtic",
+  "away": "St. Johnstone",
+  "home_id": 53,
+  "away_id": 734,
+  "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+  "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png"
  },
  "score": {
   "home": 0,
@@ -243,74 +243,6 @@
  "lineups_confirmed": false,
  "form": {
   "home": [
-   {
-    "r": "W",
-    "score": "3-1",
-    "home": "Dundee",
-    "away": "Kilmarnock",
-    "opp": "Kilmarnock",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/20/180.png",
-    "date": "2026-10-28",
-    "league": "Premiership",
-    "ha": "H"
-   },
-   {
-    "r": "L",
-    "score": "2-1",
-    "home": "St. Johnstone",
-    "away": "Dundee",
-    "opp": "St. Johnstone",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
-    "date": "2026-11-07",
-    "league": "Premiership",
-    "ha": "A"
-   },
-   {
-    "r": "L",
-    "score": "0-8",
-    "home": "Dundee",
-    "away": "Hearts",
-    "opp": "Hearts",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/314.png",
-    "date": "2026-11-21",
-    "league": "Premiership",
-    "ha": "H"
-   },
-   {
-    "r": "L",
-    "score": "2-1",
-    "home": "Hibernian",
-    "away": "Dundee",
-    "opp": "Hibernian",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
-    "date": "2026-11-24",
-    "league": "Premiership",
-    "ha": "A"
-   },
-   {
-    "r": "L",
-    "score": "2-0",
-    "home": "Aberdeen",
-    "away": "Dundee",
-    "opp": "Aberdeen",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-    "date": "2026-11-28",
-    "league": "Premiership",
-    "ha": "A"
-   }
-  ],
-  "away": [
-   {
-    "r": "W",
-    "score": "3-2",
-    "home": "Celtic",
-    "away": "Beşiktaş",
-    "opp": "Beşiktaş",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/10/554.png",
-    "date": "2026-11-05",
-    "league": "Europa League",
-    "ha": "H"
-   },
    {
     "r": "W",
     "score": "1-0",
@@ -354,84 +286,152 @@
     "date": "2026-11-29",
     "league": "Premiership",
     "ha": "A"
+   },
+   {
+    "r": "W",
+    "score": "1-3",
+    "home": "Dundee",
+    "away": "Celtic",
+    "opp": "Dundee",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
+    "date": "2026-12-02",
+    "league": "Premiership",
+    "ha": "A"
+   }
+  ],
+  "away": [
+   {
+    "r": "D",
+    "score": "2-2",
+    "home": "Kilmarnock",
+    "away": "St. Johnstone",
+    "opp": "Kilmarnock",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/20/180.png",
+    "date": "2026-10-31",
+    "league": "Premiership",
+    "ha": "A"
+   },
+   {
+    "r": "W",
+    "score": "2-1",
+    "home": "St. Johnstone",
+    "away": "Dundee",
+    "opp": "Dundee",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
+    "date": "2026-11-07",
+    "league": "Premiership",
+    "ha": "H"
+   },
+   {
+    "r": "L",
+    "score": "2-1",
+    "home": "Falkirk",
+    "away": "St. Johnstone",
+    "opp": "Falkirk",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/2/770.png",
+    "date": "2026-11-21",
+    "league": "Premiership",
+    "ha": "A"
+   },
+   {
+    "r": "W",
+    "score": "2-7",
+    "home": "Dundee United",
+    "away": "St. Johnstone",
+    "opp": "Dundee United",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
+    "date": "2026-11-28",
+    "league": "Premiership",
+    "ha": "A"
+   },
+   {
+    "r": "L",
+    "score": "1-4",
+    "home": "St. Johnstone",
+    "away": "St. Mirren",
+    "opp": "St. Mirren",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
+    "date": "2026-12-02",
+    "league": "Premiership",
+    "ha": "H"
    }
   ]
  },
  "h2h": [
   {
-   "r": "L",
-   "score": "1-0",
-   "home": "Celtic",
-   "away": "Dundee",
-   "opp": "Celtic",
-   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "date": "2026-08-03",
+   "r": "W",
+   "score": "0-1",
+   "home": "St. Johnstone",
+   "away": "Celtic",
+   "opp": "St. Johnstone",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
+   "date": "2026-09-09",
    "league": "Premiership",
    "ha": "A"
   },
   {
-   "r": "L",
-   "score": "1-2",
-   "home": "Dundee",
+   "r": "W",
+   "score": "0-5",
+   "home": "St. Johnstone",
    "away": "Celtic",
-   "opp": "Celtic",
-   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "date": "2026-04-05",
-   "league": "Premiership",
-   "ha": "H"
-  },
-  {
-   "r": "L",
-   "score": "2-1",
-   "home": "Celtic",
-   "away": "Dundee",
-   "opp": "Celtic",
-   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "date": "2026-02-07",
+   "opp": "St. Johnstone",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
+   "date": "2025-04-20",
    "league": "Scottish Cup",
    "ha": "A"
   },
   {
    "r": "L",
    "score": "1-0",
-   "home": "Celtic",
-   "away": "Dundee",
-   "opp": "Celtic",
-   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "date": "2025-12-03",
+   "home": "St. Johnstone",
+   "away": "Celtic",
+   "opp": "St. Johnstone",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
+   "date": "2025-04-06",
    "league": "Premiership",
    "ha": "A"
   },
   {
    "r": "W",
-   "score": "2-0",
-   "home": "Dundee",
-   "away": "Celtic",
-   "opp": "Celtic",
-   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "date": "2025-10-19",
+   "score": "4-0",
+   "home": "Celtic",
+   "away": "St. Johnstone",
+   "opp": "St. Johnstone",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
+   "date": "2024-12-29",
    "league": "Premiership",
    "ha": "H"
+  },
+  {
+   "r": "W",
+   "score": "0-6",
+   "home": "St. Johnstone",
+   "away": "Celtic",
+   "opp": "St. Johnstone",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
+   "date": "2024-09-28",
+   "league": "Premiership",
+   "ha": "A"
   }
  ],
  "sidelined": {
-  "home": [],
-  "away": [
+  "home": [
    {
     "player": "Mika Baur",
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
-    "missed": 3
+    "missed": 4
    },
    {
     "player": "Alistair Johnston",
     "type": "Leg Injury",
     "since": "2026-08-10",
     "until": null,
-    "missed": 22
+    "missed": 23
    }
-  ]
+  ],
+  "away": []
  },
  "top_scorers": [
   {
@@ -439,27 +439,27 @@
    "player": "Camilo Durán",
    "team": "Celtic",
    "team_id": 53,
-   "goals": 9
+   "goals": 11
   },
   {
    "pos": 2,
+   "player": "Cláudio Braga",
+   "team": "Hearts",
+   "team_id": 314,
+   "goals": 10
+  },
+  {
+   "pos": 3,
    "player": "Jacob Murrell",
    "team": "Falkirk",
    "team_id": 770,
    "goals": 9
   },
   {
-   "pos": 3,
+   "pos": 4,
    "player": "Ryan Naderi",
    "team": "Rangers",
    "team_id": 62,
-   "goals": 8
-  },
-  {
-   "pos": 4,
-   "player": "Cláudio Braga",
-   "team": "Hearts",
-   "team_id": 314,
    "goals": 8
   },
   {
@@ -536,152 +536,134 @@
   },
   {
    "pos": 5,
-   "player": "Ryan Naderi",
-   "team": "Rangers",
-   "team_id": 62,
-   "assists": 4
-  },
-  {
-   "pos": 6,
-   "player": "Enes Alic",
-   "team": "St. Johnstone",
-   "team_id": 734,
-   "assists": 4
-  },
-  {
-   "pos": 7,
-   "player": "Djeidi Gassama",
-   "team": "Rangers",
-   "team_id": 62,
-   "assists": 4
-  },
-  {
-   "pos": 8,
-   "player": "Sabah Kerjota",
-   "team": "Hearts",
-   "team_id": 314,
-   "assists": 4
-  },
-  {
-   "pos": 9,
    "player": "Benjamin Nygren",
    "team": "Celtic",
    "team_id": 53,
    "assists": 4
   },
   {
-   "pos": 10,
+   "pos": 6,
    "player": "Cláudio Braga",
    "team": "Hearts",
    "team_id": 314,
-   "assists": 3
+   "assists": 4
+  },
+  {
+   "pos": 7,
+   "player": "Ryan Naderi",
+   "team": "Rangers",
+   "team_id": 62,
+   "assists": 4
+  },
+  {
+   "pos": 8,
+   "player": "Djeidi Gassama",
+   "team": "Rangers",
+   "team_id": 62,
+   "assists": 4
+  },
+  {
+   "pos": 9,
+   "player": "Enes Alic",
+   "team": "St. Johnstone",
+   "team_id": 734,
+   "assists": 4
+  },
+  {
+   "pos": 10,
+   "player": "Sabah Kerjota",
+   "team": "Hearts",
+   "team_id": 314,
+   "assists": 4
   }
  ],
  "info": {
-  "referee": "John Beaton",
   "coaches": {
-   "away": "Martin O'Neill",
-   "home": "Steven Pressley"
+   "home": "Martin O'Neill",
+   "away": "Simo Valakari"
   },
   "weather": {
-   "temp_c": 4,
-   "desc": "sky is clear"
-  },
-  "tv": [
-   "Premier Sports Player",
-   "Premier Sports 1",
-   "Celtic TV"
-  ]
+   "temp_c": 10,
+   "desc": "light rain"
+  }
  },
  "season_stats": {
   "label": "Premiership",
   "home": {
-   "played": 15,
-   "goals_pg": 1.27,
-   "conceded_pg": 1.8,
-   "clean_sheet_pct": 13.33,
-   "btts_pct": 66.67,
-   "possession": 40.93,
-   "corners_pg": 4.73,
-   "fouls_pg": 11.07,
-   "yellows_pg": 1.53,
-   "rating": 6.75
+   "played": 16,
+   "goals_pg": 2.25,
+   "conceded_pg": 0.94,
+   "clean_sheet_pct": 31.25,
+   "btts_pct": 56.25,
+   "possession": 60.69,
+   "corners_pg": 8.63,
+   "fouls_pg": 11.31,
+   "yellows_pg": 1.88,
+   "rating": 7.05
   },
   "away": {
-   "played": 15,
-   "goals_pg": 2.2,
-   "conceded_pg": 0.93,
-   "clean_sheet_pct": 33.33,
-   "btts_pct": 53.33,
-   "possession": 60.2,
-   "corners_pg": 8.67,
-   "fouls_pg": 11.33,
-   "yellows_pg": 1.93,
-   "rating": 7.06
+   "played": 16,
+   "goals_pg": 1.63,
+   "conceded_pg": 1.75,
+   "clean_sheet_pct": 6.25,
+   "btts_pct": 75.0,
+   "possession": 48.75,
+   "corners_pg": 3.88,
+   "fouls_pg": 10.63,
+   "yellows_pg": 1.5,
+   "rating": 6.79
   }
  },
  "last_match": {
   "fixture": {
-   "id": 19722737,
-   "kickoff_utc": "2026-11-29 15:00:00",
+   "id": 19722733,
+   "kickoff_utc": "2026-12-02 19:45:00",
    "league": "Premiership",
-   "venue": "Tynecastle Park",
-   "home": "Hearts",
+   "venue": "Kilmac Stadium at Dens Park",
+   "home": "Dundee",
    "away": "Celtic",
-   "home_id": 314,
+   "home_id": 284,
    "away_id": 53,
-   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/314.png",
+   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
    "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
   },
   "state": "FT",
   "score": {
-   "home": 3,
-   "away": 1
+   "home": 1,
+   "away": 3
   },
   "half_time": {
-   "home": 0,
-   "away": 0
+   "home": 1,
+   "away": 1
   },
   "events": [
    {
-    "id": 158831748,
-    "minute": 16,
+    "id": 158860769,
+    "minute": 19,
     "extra": null,
-    "type": "VAR",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Luke McCowan",
-    "related": null,
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158831771,
-    "minute": 20,
-    "extra": null,
-    "type": "Yellowcard",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Martin O'Neill",
-    "related": null,
-    "result": null,
-    "info": "Argument"
-   },
-   {
-    "id": 158831971,
-    "minute": 24,
-    "extra": null,
-    "type": "Yellowcard",
+    "type": "Goal",
     "side": "home",
-    "team": "Hearts",
-    "player": "Jamie McCart",
-    "related": null,
-    "result": null,
-    "info": "Argument"
+    "team": "Dundee",
+    "player": "Owen Bevan",
+    "related": "Charlie Reilly",
+    "result": "1-0",
+    "info": "Header"
    },
    {
-    "id": 158832572,
-    "minute": 40,
+    "id": 158860915,
+    "minute": 29,
+    "extra": null,
+    "type": "Goal",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Camilo Durán",
+    "related": null,
+    "result": "1-1",
+    "info": "Right foot shot"
+   },
+   {
+    "id": 158861020,
+    "minute": 36,
     "extra": null,
     "type": "Yellowcard",
     "side": "away",
@@ -692,68 +674,44 @@
     "info": "Foul"
    },
    {
-    "id": 158833416,
-    "minute": 57,
+    "id": 158861536,
+    "minute": 53,
     "extra": null,
-    "type": "Goal",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Camilo Durán",
-    "related": "Hyun-jun Yang",
-    "result": "0-1",
-    "info": "Left foot shot"
+    "type": "Substitution",
+    "side": "home",
+    "team": "Dundee",
+    "player": "Joe Wright",
+    "related": "Owen Bevan",
+    "result": null,
+    "info": null
    },
    {
-    "id": 158833436,
+    "id": 158861601,
     "minute": 58,
     "extra": null,
     "type": "Substitution",
     "side": "home",
-    "team": "Hearts",
-    "player": "Ageu",
-    "related": "Leart Kabashi",
+    "team": "Dundee",
+    "player": "Joe Bevan",
+    "related": "Alan Forrest",
     "result": null,
     "info": null
    },
    {
-    "id": 158833437,
+    "id": 158861602,
     "minute": 58,
     "extra": null,
     "type": "Substitution",
     "side": "home",
-    "team": "Hearts",
-    "player": "Rogers Mato",
-    "related": "Christian Borchgrevink",
+    "team": "Dundee",
+    "player": "Bradley Fink",
+    "related": "Joe Westley",
     "result": null,
     "info": null
    },
    {
-    "id": 158833455,
-    "minute": 59,
-    "extra": null,
-    "type": "Goal",
-    "side": "home",
-    "team": "Hearts",
-    "player": "Pierre Landry Kaboré",
-    "related": "Sabah Kerjota",
-    "result": "1-1",
-    "info": "Right foot shot"
-   },
-   {
-    "id": 158833495,
-    "minute": 60,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Jota",
-    "related": "James Forrest",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158833496,
-    "minute": 60,
+    "id": 158861821,
+    "minute": 71,
     "extra": null,
     "type": "Substitution",
     "side": "away",
@@ -764,491 +722,419 @@
     "info": null
    },
    {
-    "id": 158833658,
-    "minute": 66,
-    "extra": null,
-    "type": "Yellowcard",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Colby Donovan",
-    "related": null,
-    "result": null,
-    "info": "Foul"
-   },
-   {
-    "id": 158833675,
-    "minute": 67,
-    "extra": null,
-    "type": "Goal",
-    "side": "home",
-    "team": "Hearts",
-    "player": "Cláudio Braga",
-    "related": "Josh McPake",
-    "result": "2-1",
-    "info": "Right foot shot"
-   },
-   {
-    "id": 158833794,
-    "minute": 71,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Anthony Ralston",
-    "related": "Colby Donovan",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158833799,
-    "minute": 71,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Callum Osmand",
-    "related": "Hyun-jun Yang",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158833784,
+    "id": 158861822,
     "minute": 72,
     "extra": null,
-    "type": "Yellowcard",
-    "side": "home",
-    "team": "Hearts",
-    "player": "Ageu",
-    "related": null,
+    "type": "Substitution",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Alex Oxlade-Chamberlain",
+    "related": "Joël van den Berg",
     "result": null,
-    "info": "Foul"
+    "info": null
    },
    {
-    "id": 158833863,
+    "id": 158861823,
+    "minute": 72,
+    "extra": null,
+    "type": "Substitution",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Auston Trusty",
+    "related": "Kieran Tierney",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158861878,
     "minute": 75,
     "extra": null,
-    "type": "Goal",
-    "side": "home",
-    "team": "Hearts",
-    "player": "Josh McPake",
-    "related": "Cláudio Braga",
-    "result": "3-1",
-    "info": "Right foot shot"
-   },
-   {
-    "id": 158834010,
-    "minute": 80,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Sebastian Tounekti",
-    "related": "Callum Osmand",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158834069,
-    "minute": 82,
-    "extra": null,
-    "type": "Yellowcard",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Oliver Sørensen",
-    "related": null,
-    "result": null,
-    "info": "Foul"
-   },
-   {
-    "id": 158834249,
-    "minute": 88,
-    "extra": null,
-    "type": "Substitution",
-    "side": "home",
-    "team": "Hearts",
-    "player": "Severin Sabri Guendouz",
-    "related": "Josh McPake",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158834275,
-    "minute": 89,
-    "extra": null,
-    "type": "Yellowcard",
-    "side": "away",
-    "team": "Celtic",
-    "player": "Liam Scales",
-    "related": null,
-    "result": null,
-    "info": "Foul"
-   },
-   {
-    "id": 158834396,
-    "minute": 90,
-    "extra": 2,
-    "type": "Yellowcard",
+    "type": "Penalty",
     "side": "away",
     "team": "Celtic",
     "player": "Camilo Durán",
     "related": null,
-    "result": null,
-    "info": "Foul"
+    "result": "1-2",
+    "info": "Penalty"
    },
    {
-    "id": 158834401,
-    "minute": 90,
-    "extra": 2,
-    "type": "Yellowcard",
-    "side": "home",
-    "team": "Hearts",
-    "player": "Stuart Findlay",
+    "id": 158861910,
+    "minute": 76,
+    "extra": null,
+    "type": "Own Goal",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Ryan Astley",
     "related": null,
-    "result": null,
-    "info": "Argument"
+    "result": "1-3",
+    "info": "Own Goal"
    },
    {
-    "id": 158834407,
-    "minute": 90,
-    "extra": 2,
+    "id": 158861958,
+    "minute": 79,
+    "extra": null,
     "type": "Substitution",
-    "side": "home",
-    "team": "Hearts",
-    "player": "James Wilson",
-    "related": "Sabah Kerjota",
+    "side": "away",
+    "team": "Celtic",
+    "player": "James Forrest",
+    "related": "Jota",
     "result": null,
     "info": null
    },
    {
-    "id": 158834415,
-    "minute": 90,
-    "extra": 3,
+    "id": 158861959,
+    "minute": 79,
+    "extra": null,
+    "type": "Substitution",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Shumaira Mheuka",
+    "related": "Camilo Durán",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158862068,
+    "minute": 85,
+    "extra": null,
     "type": "Substitution",
     "side": "home",
-    "team": "Hearts",
-    "player": "Jerome Williams",
-    "related": "Pierre Landry Kaboré",
+    "team": "Dundee",
+    "player": "Zan Besir",
+    "related": "Ryan Finnigan",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158862069,
+    "minute": 85,
+    "extra": null,
+    "type": "Substitution",
+    "side": "home",
+    "team": "Dundee",
+    "player": "Alfie Harrison",
+    "related": "Charlie Reilly",
     "result": null,
     "info": null
    }
   ],
   "stats": {
    "Corners": {
-    "home": 3,
-    "away": 4
-   },
-   "Shots Off Target": {
-    "home": 5,
-    "away": 4
-   },
-   "Shots Total": {
-    "home": 12,
-    "away": 10
-   },
-   "Attacks": {
-    "home": 85,
-    "away": 115
-   },
-   "Dangerous Attacks": {
-    "home": 24,
-    "away": 45
-   },
-   "Ball Possession %": {
-    "home": 45,
-    "away": 55
-   },
-   "Ball Safe": {
-    "home": 63,
-    "away": 46
-   },
-   "Shots Insidebox": {
-    "home": 8,
-    "away": 7
-   },
-   "Shots Outsidebox": {
-    "home": 4,
-    "away": 3
-   },
-   "Offsides": {
-    "home": 5,
-    "away": 1
-   },
-   "Goals": {
-    "home": 3,
-    "away": 1
-   },
-   "Goal Kicks": {
-    "home": 5,
+    "home": 1,
     "away": 8
    },
-   "Goal Attempts": {
-    "home": 8,
-    "away": 5
-   },
-   "Free Kicks": {
-    "home": 21,
+   "Shots Off Target": {
+    "home": 1,
     "away": 13
    },
-   "Fouls": {
-    "home": 13,
-    "away": 21
+   "Shots Total": {
+    "home": 6,
+    "away": 27
    },
-   "Saves": {
-    "home": 2,
+   "Attacks": {
+    "home": 69,
+    "away": 142
+   },
+   "Dangerous Attacks": {
+    "home": 13,
+    "away": 80
+   },
+   "Ball Possession %": {
+    "home": 32,
+    "away": 68
+   },
+   "Ball Safe": {
+    "home": 77,
+    "away": 59
+   },
+   "Penalties": {
+    "home": 0,
     "away": 1
    },
-   "Shots Blocked": {
-    "home": 3,
+   "Shots Insidebox": {
+    "home": 1,
+    "away": 20
+   },
+   "Shots Outsidebox": {
+    "home": 5,
+    "away": 7
+   },
+   "Offsides": {
+    "home": 1,
     "away": 3
+   },
+   "Goals": {
+    "home": 1,
+    "away": 3
+   },
+   "Goal Kicks": {
+    "home": 16,
+    "away": 3
+   },
+   "Goal Attempts": {
+    "home": 4,
+    "away": 16
+   },
+   "Free Kicks": {
+    "home": 11,
+    "away": 9
+   },
+   "Fouls": {
+    "home": 10,
+    "away": 11
+   },
+   "Saves": {
+    "home": 6,
+    "away": 3
+   },
+   "Shots Blocked": {
+    "home": 1,
+    "away": 6
    },
    "Substitutions": {
     "home": 5,
     "away": 5
    },
    "Throwins": {
-    "home": 17,
-    "away": 28
-   },
-   "Long Passes": {
-    "home": 60,
-    "away": 44
-   },
-   "Hit Woodwork": {
-    "home": 0,
-    "away": 1
-   },
-   "Successful Headers": {
-    "home": 16,
-    "away": 23
-   },
-   "Tackles": {
-    "home": 21,
+    "home": 19,
     "away": 16
    },
+   "Long Passes": {
+    "home": 86,
+    "away": 32
+   },
+   "Successful Headers": {
+    "home": 18,
+    "away": 16
+   },
+   "Tackles": {
+    "home": 15,
+    "away": 14
+   },
    "Assists": {
-    "home": 3,
-    "away": 1
+    "home": 1,
+    "away": 0
    },
    "Passes": {
-    "home": 376,
-    "away": 465
+    "home": 330,
+    "away": 698
    },
    "Successful Passes": {
-    "home": 291,
-    "away": 384
+    "home": 245,
+    "away": 615
    },
    "Successful Passes Percentage": {
-    "home": 77,
-    "away": 83
+    "home": 74,
+    "away": 88
    },
    "Yellowcards": {
-    "home": 3,
-    "away": 5
+    "home": 0,
+    "away": 1
    },
    "Shots On Target": {
     "home": 4,
-    "away": 3
-   },
-   "Injuries": {
-    "home": 0,
-    "away": 1
+    "away": 8
    },
    "Total Crosses": {
-    "home": 12,
-    "away": 21
+    "home": 5,
+    "away": 25
    },
    "Accurate Crosses": {
-    "home": 1,
-    "away": 2
+    "home": 2,
+    "away": 4
    },
    "Interceptions": {
-    "home": 8,
+    "home": 14,
     "away": 8
    },
    "Duels Won": {
-    "home": 68,
-    "away": 55
+    "home": 48,
+    "away": 49
    },
    "Dribble Attempts": {
-    "home": 16,
-    "away": 13
+    "home": 13,
+    "away": 22
    },
    "Successful Dribbles": {
-    "home": 9,
-    "away": 4
+    "home": 4,
+    "away": 10
    },
    "Key Passes": {
-    "home": 9,
-    "away": 8
+    "home": 4,
+    "away": 15
    },
    "Big Chances Created": {
-    "home": 2,
-    "away": 1
+    "home": 1,
+    "away": 8
+   },
+   "Big Chances Missed": {
+    "home": 0,
+    "away": 6
    },
    "Successful Dribbles Percentage": {
-    "home": 56,
-    "away": 31
+    "home": 31,
+    "away": 45
    },
    "Successful Long Passes": {
-    "home": 24,
-    "away": 21
+    "home": 42,
+    "away": 12
    },
    "Successful Long Passes Percentage": {
-    "home": 40,
-    "away": 48
+    "home": 49,
+    "away": 38
    },
    "Tackles Won": {
-    "home": 12,
-    "away": 7
+    "home": 8,
+    "away": 10
    }
   },
   "lineups": {
    "home": {
     "xi": [
      {
-      "name": "Beau Reus",
+      "name": "Owen Goodman",
       "num": 1,
       "pos": 1,
       "field": "1:1",
-      "id": 21772899
+      "id": 37537859
      },
      {
-      "name": "Jordi Altena",
-      "num": 23,
+      "name": "Drey Wright",
+      "num": 7,
       "pos": 2,
       "field": "2:1",
-      "id": 37709746
+      "id": 8470
      },
      {
-      "name": "Jamie McCart",
-      "num": 5,
+      "name": "Ryan Astley",
+      "num": 4,
       "pos": 3,
       "field": "2:2",
-      "id": 173767
+      "id": 9939395
      },
      {
-      "name": "Stuart Findlay",
-      "num": 17,
+      "name": "Owen Bevan",
+      "num": 5,
       "pos": 4,
       "field": "2:3",
-      "id": 173081
+      "id": 37549901
      },
      {
-      "name": "Christian Borchgrevink",
-      "num": 2,
+      "name": "Imari Samuels",
+      "num": 12,
       "pos": 5,
       "field": "2:4",
-      "id": 455795
+      "id": 28912837
      },
      {
-      "name": "Leart Kabashi",
-      "num": 20,
+      "name": "Alan Forrest",
+      "num": 14,
       "pos": 6,
       "field": "3:1",
-      "id": 37723748
+      "id": 174304
      },
      {
-      "name": "Laurent Mendy",
-      "num": 78,
+      "name": "Charlie Reilly",
+      "num": 18,
       "pos": 7,
       "field": "3:2",
-      "id": 37528016
+      "id": 23697671
      },
      {
-      "name": "Sabah Kerjota",
-      "num": 29,
+      "name": "Ryan Finnigan",
+      "num": 8,
       "pos": 8,
-      "field": "4:1",
-      "id": 37908539
+      "field": "3:3",
+      "id": 37536910
      },
      {
-      "name": "Cláudio Braga",
-      "num": 10,
+      "name": "Ethan Hamilton",
+      "num": 48,
       "pos": 9,
-      "field": "4:2",
-      "id": 37289500
+      "field": "3:4",
+      "id": 540482
      },
      {
-      "name": "Josh McPake",
-      "num": 15,
+      "name": "Joe Westley",
+      "num": 19,
       "pos": 10,
-      "field": "4:3",
-      "id": 32422759
+      "field": "4:1",
+      "id": 37589619
      },
      {
-      "name": "Pierre Landry Kaboré",
+      "name": "Ashley Hay",
       "num": 11,
       "pos": 11,
-      "field": "5:1",
-      "id": 30446926
+      "field": "4:2",
+      "id": 37718674
      }
     ],
     "bench": [
      {
-      "name": "Ageu",
-      "num": 8,
+      "name": "Idris Odutayo",
+      "num": 3,
       "pos": null,
       "field": null,
-      "id": 37615475
+      "id": 31238186
      },
      {
-      "name": "Jerome Williams",
-      "num": 9,
+      "name": "Matai Akinmboni",
+      "num": 6,
       "pos": null,
       "field": null,
-      "id": 752593
+      "id": 37623493
      },
      {
-      "name": "Severin Sabri Guendouz",
-      "num": 19,
+      "name": "Kieran O'Hara",
+      "num": 13,
       "pos": null,
       "field": null,
-      "id": 37291394
+      "id": 12412
      },
      {
-      "name": "James Wilson",
+      "name": "Zan Besir",
+      "num": 17,
+      "pos": null,
+      "field": null,
+      "id": 37284615
+     },
+     {
+      "name": "Bradley Fink",
       "num": 21,
       "pos": null,
       "field": null,
-      "id": 37696485
+      "id": 37316462
      },
      {
-      "name": "Aron Benjaminsen",
+      "name": "Joe Wright",
+      "num": 26,
+      "pos": null,
+      "field": null,
+      "id": 6476
+     },
+     {
+      "name": "Joe Bevan",
       "num": 27,
       "pos": null,
       "field": null,
-      "id": 37649297
+      "id": 37668294
      },
      {
-      "name": "Ryan Fulton",
-      "num": 30,
+      "name": "Callum Jones",
+      "num": 28,
       "pos": null,
       "field": null,
-      "id": 4492
+      "id": 37402212
      },
      {
-      "name": "Yan Dhanda",
-      "num": 31,
+      "name": "Alfie Harrison",
+      "num": 77,
       "pos": null,
       "field": null,
-      "id": 537388
-     },
-     {
-      "name": "Matthew Gillies",
-      "num": 39,
-      "pos": null,
-      "field": null,
-      "id": 37721138
-     },
-     {
-      "name": "Rogers Mato",
-      "num": 74,
-      "pos": null,
-      "field": null,
-      "id": 37614366
+      "id": 37652290
      }
     ],
-    "formation": "4-2-3-1"
+    "formation": "4-4-2"
    },
    "away": {
     "xi": [
@@ -1260,11 +1146,11 @@
       "id": 1008
      },
      {
-      "name": "Colby Donovan",
-      "num": 51,
+      "name": "Anthony Ralston",
+      "num": 56,
       "pos": 2,
       "field": "2:4",
-      "id": 37732189
+      "id": 173129
      },
      {
       "name": "Cameron Carter-Vickers",
@@ -1288,46 +1174,46 @@
       "id": 172960
      },
      {
-      "name": "Luke McCowan",
-      "num": 14,
-      "pos": 6,
-      "field": "3:3",
-      "id": 1548366
-     },
-     {
       "name": "Callum McGregor",
       "num": 42,
-      "pos": 7,
+      "pos": 6,
       "field": "3:2",
       "id": 8585
      },
      {
-      "name": "Alex Oxlade-Chamberlain",
-      "num": 21,
-      "pos": 8,
+      "name": "Joël van den Berg",
+      "num": 35,
+      "pos": 7,
       "field": "3:1",
-      "id": 850
-     },
-     {
-      "name": "James Forrest",
-      "num": 49,
-      "pos": 9,
-      "field": "4:3",
-      "id": 172104
-     },
-     {
-      "name": "Camilo Durán",
-      "num": 11,
-      "pos": 10,
-      "field": "4:2",
-      "id": 37709508
+      "id": 37709264
      },
      {
       "name": "Hyun-jun Yang",
       "num": 13,
-      "pos": 11,
-      "field": "4:1",
+      "pos": 8,
+      "field": "4:3",
       "id": 37563550
+     },
+     {
+      "name": "Luke McCowan",
+      "num": 14,
+      "pos": 9,
+      "field": "4:2",
+      "id": 1548366
+     },
+     {
+      "name": "Jota",
+      "num": 7,
+      "pos": 10,
+      "field": "4:1",
+      "id": 163711
+     },
+     {
+      "name": "Camilo Durán",
+      "num": 11,
+      "pos": 11,
+      "field": "5:1",
+      "id": 37709508
      }
     ],
     "bench": [
@@ -1346,13 +1232,6 @@
       "id": 262280
      },
      {
-      "name": "Jota",
-      "num": 7,
-      "pos": null,
-      "field": null,
-      "id": 163711
-     },
-     {
       "name": "Sebastian Tounekti",
       "num": 17,
       "pos": null,
@@ -1367,11 +1246,11 @@
       "id": 23698076
      },
      {
-      "name": "Callum Osmand",
-      "num": 19,
+      "name": "Alex Oxlade-Chamberlain",
+      "num": 21,
       "pos": null,
       "field": null,
-      "id": 37598290
+      "id": 850
      },
      {
       "name": "Shumaira Mheuka",
@@ -1381,840 +1260,889 @@
       "id": 37714106
      },
      {
-      "name": "Joël van den Berg",
-      "num": 35,
+      "name": "Dane Murray",
+      "num": 47,
       "pos": null,
       "field": null,
-      "id": 37709264
+      "id": 37342595
      },
      {
-      "name": "Anthony Ralston",
-      "num": 56,
+      "name": "James Forrest",
+      "num": 49,
       "pos": null,
       "field": null,
-      "id": 173129
+      "id": 172104
+     },
+     {
+      "name": "Colby Donovan",
+      "num": 51,
+      "pos": null,
+      "field": null,
+      "id": 37732189
      }
     ],
-    "formation": "4-3-3"
+    "formation": "4-2-3-1"
    }
   },
   "lineups_confirmed": true,
   "player_stats": {
    "123659": {
-    "rating": 6.89,
-    "pass": 79,
-    "pass_pct": 86,
-    "int": 1,
-    "touches": 91,
-    "clr": 5,
+    "touches": 144,
     "min": 90,
+    "pass_pct": 93,
+    "pass": 127,
+    "sh": 1,
+    "duels": 6,
     "duels_t": 12,
-    "duels": 8,
-    "kp": 2,
-    "tkl": 2,
+    "clr": 5,
     "fouls": 1,
-    "yc": 1,
+    "tkl": 2,
+    "rating": 7.47,
+    "int": 2,
     "side": "away",
     "name": "Liam Scales"
    },
+   "262280": {
+    "min": 18,
+    "pass": 25,
+    "touches": 25,
+    "pass_pct": 92,
+    "duels_t": 2,
+    "rating": 6.52,
+    "duels": 1,
+    "side": "away",
+    "name": "Auston Trusty"
+   },
    "163711": {
-    "min": 30,
-    "rating": 6.39,
-    "pass": 7,
-    "touches": 16,
-    "pass_pct": 100,
-    "duels_t": 1,
+    "rating": 7.03,
+    "min": 79,
+    "touches": 71,
+    "pass": 47,
+    "pass_pct": 77,
+    "sh": 5,
+    "duels": 5,
+    "duels_t": 8,
+    "bcc": 1,
+    "kp": 2,
+    "fouls": 1,
+    "sot": 1,
     "side": "away",
     "name": "Jota"
    },
    "37709508": {
-    "duels_t": 8,
-    "duels": 3,
-    "pass_pct": 79,
-    "rating": 7.2,
-    "pass": 14,
-    "touches": 28,
-    "min": 90,
-    "sh": 4,
+    "rating": 8.06,
+    "min": 79,
+    "touches": 24,
+    "sh": 7,
+    "pass": 10,
+    "duels_t": 9,
+    "pass_pct": 70,
+    "duels": 4,
     "kp": 1,
-    "tkl": 1,
-    "g": 1,
-    "sot": 1,
-    "fouls": 1,
-    "yc": 1,
+    "bcc": 1,
+    "sot": 3,
+    "g": 2,
+    "fouls": 2,
     "side": "away",
     "name": "Camilo Durán"
    },
    "37563550": {
-    "rating": 6.98,
-    "pass": 19,
-    "duels": 9,
-    "min": 71,
-    "duels_t": 20,
-    "tkl": 5,
-    "touches": 43,
-    "pass_pct": 63,
-    "fouls": 2,
+    "rating": 7.31,
+    "min": 90,
+    "pass": 43,
+    "touches": 63,
+    "pass_pct": 84,
+    "duels": 8,
+    "duels_t": 11,
+    "int": 1,
     "sh": 2,
-    "sot": 1,
-    "a": 1,
-    "kp": 1,
+    "kp": 2,
     "bcc": 1,
     "side": "away",
     "name": "Hyun-jun Yang"
    },
    "1548366": {
-    "pass": 23,
-    "rating": 6.0,
-    "touches": 37,
-    "pass_pct": 87,
-    "fouls": 3,
-    "duels_t": 10,
-    "min": 60,
+    "pass": 28,
+    "touches": 40,
+    "rating": 6.91,
+    "pass_pct": 86,
+    "min": 71,
+    "duels_t": 8,
     "duels": 1,
     "tkl": 1,
+    "sh": 4,
+    "kp": 2,
+    "sot": 2,
+    "fouls": 1,
     "side": "away",
     "name": "Luke McCowan"
    },
-   "15169863": {
-    "min": 10,
-    "duels_t": 8,
-    "touches": 17,
-    "pass_pct": 83,
-    "pass": 6,
-    "duels": 5,
-    "rating": 6.72,
-    "clr": 1,
-    "tkl": 1,
-    "side": "away",
-    "name": "Sebastian Tounekti"
-   },
    "23698076": {
-    "min": 30,
-    "touches": 14,
-    "rating": 6.1,
-    "pass_pct": 37,
-    "pass": 8,
-    "duels_t": 9,
-    "duels": 3,
-    "tkl": 1,
-    "fouls": 3,
-    "sh": 1,
-    "yc": 1,
+    "touches": 12,
+    "duels_t": 3,
+    "min": 19,
+    "pass": 7,
+    "pass_pct": 100,
+    "rating": 6.6,
+    "duels": 2,
+    "tkl": 2,
     "side": "away",
     "name": "Oliver Sørensen"
    },
-   "37598290": {
-    "touches": 5,
-    "min": 9,
-    "pass": 3,
-    "pass_pct": 33,
-    "rating": 6.45,
-    "side": "away",
-    "name": "Callum Osmand"
-   },
    "1712": {
-    "pass": 79,
-    "pass_pct": 91,
-    "rating": 7.28,
-    "touches": 103,
-    "clr": 11,
+    "rating": 6.79,
     "min": 90,
-    "fouls": 2,
-    "int": 6,
-    "duels_t": 11,
-    "duels": 8,
-    "sh": 1,
+    "pass": 83,
+    "touches": 93,
+    "pass_pct": 88,
+    "clr": 4,
+    "duels": 4,
+    "duels_t": 9,
+    "tkl": 1,
     "kp": 1,
+    "int": 2,
     "side": "away",
     "name": "Cameron Carter-Vickers"
    },
    "850": {
-    "rating": 6.58,
-    "pass": 37,
-    "touches": 52,
-    "pass_pct": 81,
-    "min": 90,
-    "duels_t": 5,
-    "sh": 1,
+    "min": 18,
+    "pass": 15,
+    "touches": 23,
+    "pass_pct": 93,
     "duels": 1,
-    "fouls": 2,
-    "clr": 2,
-    "kp": 1,
+    "duels_t": 4,
+    "rating": 6.59,
+    "sh": 2,
     "side": "away",
     "name": "Alex Oxlade-Chamberlain"
    },
    "1008": {
-    "rating": 6.11,
-    "pass": 41,
-    "pass_pct": 85,
-    "touches": 44,
+    "rating": 6.75,
+    "pass": 42,
     "min": 90,
-    "saves": 1,
-    "clr": 1,
+    "touches": 49,
+    "pass_pct": 95,
+    "saves": 3,
     "side": "away",
     "name": "Sam Johnstone"
    },
-   "8585": {
-    "rating": 6.35,
-    "touches": 51,
-    "clr": 2,
+   "37714106": {
+    "duels": 2,
     "duels_t": 3,
-    "fouls": 2,
-    "min": 90,
-    "pass_pct": 90,
-    "pass": 42,
-    "yc": 1,
+    "touches": 12,
+    "min": 11,
+    "pass_pct": 57,
     "sh": 2,
+    "pass": 7,
+    "kp": 1,
     "sot": 1,
+    "rating": 6.9,
+    "side": "away",
+    "name": "Shumaira Mheuka"
+   },
+   "37709264": {
+    "rating": 7.42,
+    "min": 72,
+    "int": 3,
+    "duels_t": 10,
+    "pass": 43,
+    "touches": 60,
+    "pass_pct": 81,
+    "fouls": 3,
+    "tkl": 4,
+    "duels": 6,
+    "sh": 1,
+    "kp": 3,
+    "clr": 1,
+    "side": "away",
+    "name": "Joël van den Berg"
+   },
+   "8585": {
+    "rating": 7.2,
+    "pass": 85,
+    "pass_pct": 96,
+    "duels_t": 5,
+    "min": 90,
+    "touches": 91,
+    "sh": 2,
+    "fouls": 1,
+    "yc": 1,
+    "duels": 3,
+    "sot": 1,
+    "kp": 1,
+    "tkl": 1,
     "side": "away",
     "name": "Callum McGregor"
    },
    "172104": {
-    "rating": 6.45,
-    "pass": 16,
-    "touches": 24,
-    "pass_pct": 81,
-    "min": 60,
-    "duels_t": 5,
-    "int": 1,
-    "duels": 2,
+    "touches": 11,
+    "pass_pct": 75,
+    "duels_t": 2,
+    "duels": 1,
+    "pass": 8,
+    "rating": 6.46,
+    "min": 11,
     "tkl": 1,
     "side": "away",
     "name": "James Forrest"
    },
-   "37732189": {
-    "rating": 5.89,
-    "duels_t": 10,
-    "pass_pct": 77,
-    "min": 71,
-    "duels": 3,
-    "touches": 55,
-    "pass": 30,
-    "fouls": 4,
-    "clr": 3,
-    "yc": 1,
-    "side": "away",
-    "name": "Colby Donovan"
-   },
    "173129": {
-    "min": 19,
-    "touches": 32,
-    "duels": 5,
+    "pass": 65,
+    "touches": 79,
+    "rating": 6.88,
+    "pass_pct": 91,
+    "min": 90,
+    "bcc": 2,
+    "kp": 2,
+    "duels": 3,
     "duels_t": 6,
-    "pass": 21,
-    "pass_pct": 81,
-    "kp": 1,
-    "rating": 6.65,
+    "fouls": 2,
+    "sh": 1,
     "tkl": 2,
     "side": "away",
     "name": "Anthony Ralston"
    },
    "172960": {
-    "rating": 6.27,
-    "pass": 40,
-    "pass_pct": 72,
-    "touches": 65,
-    "clr": 8,
-    "min": 90,
-    "duels_t": 13,
-    "duels": 6,
-    "tkl": 2,
-    "fouls": 1,
+    "rating": 6.57,
+    "touches": 82,
+    "min": 72,
+    "pass": 63,
+    "pass_pct": 81,
+    "clr": 4,
+    "duels": 2,
+    "duels_t": 5,
+    "kp": 1,
     "side": "away",
     "name": "Kieran Tierney"
    },
-   "21772899": {
-    "touches": 44,
-    "rating": 6.73,
-    "pass": 36,
-    "pass_pct": 67,
+   "37537859": {
+    "rating": 7.33,
+    "touches": 69,
     "min": 90,
-    "clr": 4,
-    "saves": 2,
+    "pass_pct": 63,
+    "pass": 54,
+    "saves": 6,
+    "clr": 1,
     "side": "home",
-    "name": "Beau Reus"
+    "name": "Owen Goodman"
    },
-   "455795": {
-    "rating": 6.44,
-    "touches": 34,
-    "min": 58,
-    "duels": 2,
-    "duels_t": 4,
-    "pass": 26,
-    "pass_pct": 77,
-    "int": 1,
-    "side": "home",
-    "name": "Christian Borchgrevink"
-   },
-   "173767": {
-    "rating": 6.66,
-    "pass": 57,
-    "touches": 73,
+   "9939395": {
+    "rating": 6.25,
     "min": 90,
-    "pass_pct": 82,
-    "duels": 3,
-    "tkl": 1,
-    "int": 1,
-    "duels_t": 7,
-    "clr": 11,
-    "fouls": 2,
-    "yc": 1,
-    "side": "home",
-    "name": "Jamie McCart"
-   },
-   "37615475": {
-    "min": 32,
-    "touches": 14,
-    "pass_pct": 100,
-    "pass": 6,
-    "rating": 6.79,
-    "duels_t": 8,
-    "duels": 5,
-    "fouls": 1,
-    "tkl": 3,
-    "yc": 1,
-    "side": "home",
-    "name": "Ageu"
-   },
-   "752593": {
-    "min": 1,
-    "touches": 1,
-    "side": "home",
-    "name": "Jerome Williams"
-   },
-   "37289500": {
-    "tkl": 2,
-    "touches": 43,
-    "duels_t": 23,
-    "rating": 8.59,
-    "duels": 14,
-    "min": 90,
-    "pass": 11,
-    "fouls": 3,
-    "kp": 2,
-    "pass_pct": 45,
-    "sh": 3,
-    "a": 1,
-    "g": 1,
-    "sot": 1,
-    "side": "home",
-    "name": "Cláudio Braga"
-   },
-   "30446926": {
-    "rating": 7.16,
-    "duels_t": 12,
-    "duels": 4,
-    "pass": 21,
-    "tkl": 1,
-    "touches": 37,
-    "pass_pct": 76,
-    "min": 90,
-    "clr": 2,
-    "fouls": 3,
-    "sh": 2,
-    "g": 1,
-    "sot": 1,
-    "side": "home",
-    "name": "Pierre Landry Kaboré"
-   },
-   "32422759": {
-    "touches": 48,
-    "rating": 8.25,
-    "duels_t": 17,
-    "min": 88,
-    "pass_pct": 73,
-    "pass": 22,
-    "tkl": 3,
-    "duels": 9,
-    "kp": 2,
-    "a": 1,
-    "int": 1,
-    "bcc": 1,
-    "sh": 1,
-    "g": 1,
-    "sot": 1,
-    "fouls": 1,
-    "clr": 2,
-    "side": "home",
-    "name": "Josh McPake"
-   },
-   "173081": {
-    "rating": 6.52,
-    "touches": 61,
-    "min": 90,
+    "pass_pct": 85,
     "pass": 52,
-    "pass_pct": 73,
-    "sh": 1,
-    "duels": 2,
-    "duels_t": 3,
-    "clr": 3,
-    "tkl": 1,
-    "yc": 1,
-    "side": "home",
-    "name": "Stuart Findlay"
-   },
-   "37291394": {
-    "min": 2,
-    "touches": 2,
-    "clr": 1,
-    "fouls": 1,
-    "duels_t": 1,
-    "pass": 1,
-    "side": "home",
-    "name": "Severin Sabri Guendouz"
-   },
-   "37723748": {
-    "rating": 6.7,
-    "min": 58,
-    "pass": 30,
-    "pass_pct": 73,
-    "touches": 41,
-    "duels_t": 7,
-    "duels": 5,
-    "tkl": 1,
-    "side": "home",
-    "name": "Leart Kabashi"
-   },
-   "37696485": {
-    "min": 1,
-    "clr": 1,
-    "touches": 2,
-    "side": "home",
-    "name": "James Wilson"
-   },
-   "37709746": {
-    "rating": 7.11,
-    "pass": 42,
-    "pass_pct": 93,
-    "touches": 71,
-    "duels_t": 12,
-    "min": 90,
-    "clr": 2,
-    "duels": 8,
-    "kp": 1,
-    "fouls": 1,
-    "sh": 2,
-    "sot": 1,
-    "tkl": 3,
-    "side": "home",
-    "name": "Jordi Altena"
-   },
-   "37908539": {
-    "rating": 7.45,
-    "pass_pct": 87,
-    "touches": 64,
-    "duels": 8,
-    "duels_t": 16,
-    "pass": 38,
-    "tkl": 3,
-    "min": 90,
+    "touches": 68,
+    "duels_t": 6,
     "clr": 5,
-    "sh": 2,
-    "kp": 4,
-    "a": 1,
-    "bcc": 1,
+    "duels": 4,
+    "tkl": 2,
+    "side": "home",
+    "name": "Ryan Astley"
+   },
+   "37549901": {
+    "min": 53,
+    "pass": 28,
+    "touches": 37,
+    "pass_pct": 86,
+    "rating": 7.14,
+    "clr": 4,
+    "duels_t": 5,
+    "sh": 1,
+    "sot": 1,
+    "g": 1,
+    "tkl": 1,
+    "duels": 2,
     "fouls": 1,
+    "side": "home",
+    "name": "Owen Bevan"
+   },
+   "8470": {
+    "duels": 4,
+    "rating": 6.53,
+    "duels_t": 5,
+    "pass_pct": 72,
+    "min": 90,
+    "pass": 36,
+    "touches": 63,
+    "int": 4,
+    "clr": 5,
+    "tkl": 1,
+    "side": "home",
+    "name": "Drey Wright"
+   },
+   "37536910": {
+    "rating": 6.63,
+    "tkl": 2,
+    "int": 2,
+    "duels_t": 11,
+    "min": 85,
+    "duels": 5,
+    "pass": 23,
+    "touches": 41,
+    "pass_pct": 78,
+    "fouls": 2,
+    "clr": 2,
+    "side": "home",
+    "name": "Ryan Finnigan"
+   },
+   "37718674": {
+    "rating": 7.06,
+    "min": 90,
+    "touches": 33,
+    "pass_pct": 50,
+    "clr": 2,
+    "duels_t": 18,
+    "pass": 20,
+    "fouls": 1,
+    "duels": 13,
+    "tkl": 2,
     "int": 1,
     "side": "home",
-    "name": "Sabah Kerjota"
+    "name": "Ashley Hay"
    },
-   "37614366": {
-    "int": 2,
-    "rating": 6.43,
-    "pass_pct": 60,
-    "min": 32,
-    "pass": 10,
-    "touches": 27,
+   "28912837": {
+    "rating": 5.97,
+    "min": 90,
+    "pass_pct": 88,
+    "pass": 25,
+    "duels_t": 5,
+    "kp": 1,
+    "touches": 43,
     "clr": 3,
     "duels": 1,
-    "duels_t": 4,
     "side": "home",
-    "name": "Rogers Mato"
+    "name": "Imari Samuels"
    },
-   "37528016": {
-    "pass": 24,
-    "rating": 7.17,
-    "touches": 41,
-    "duels": 6,
-    "duels_t": 7,
-    "pass_pct": 79,
-    "sh": 1,
-    "min": 90,
+   "174304": {
+    "rating": 6.51,
+    "min": 58,
+    "touches": 32,
+    "pass_pct": 58,
+    "duels_t": 9,
+    "pass": 19,
     "int": 2,
-    "tkl": 3,
-    "clr": 5,
+    "duels": 4,
+    "tkl": 2,
+    "clr": 1,
     "side": "home",
-    "name": "Laurent Mendy"
+    "name": "Alan Forrest"
+   },
+   "37284615": {
+    "min": 5,
+    "pass": 6,
+    "duels": 1,
+    "duels_t": 3,
+    "touches": 10,
+    "tkl": 1,
+    "rating": 6.34,
+    "pass_pct": 67,
+    "side": "home",
+    "name": "Zan Besir"
+   },
+   "23697671": {
+    "min": 85,
+    "rating": 6.8,
+    "int": 3,
+    "pass": 13,
+    "touches": 30,
+    "bcc": 1,
+    "a": 1,
+    "kp": 2,
+    "pass_pct": 77,
+    "clr": 1,
+    "duels_t": 7,
+    "tkl": 2,
+    "duels": 2,
+    "fouls": 2,
+    "side": "home",
+    "name": "Charlie Reilly"
+   },
+   "37589619": {
+    "touches": 17,
+    "rating": 6.63,
+    "min": 58,
+    "pass": 9,
+    "duels_t": 9,
+    "pass_pct": 67,
+    "duels": 4,
+    "sot": 1,
+    "sh": 1,
+    "fouls": 1,
+    "clr": 1,
+    "side": "home",
+    "name": "Joe Westley"
+   },
+   "37316462": {
+    "touches": 4,
+    "pass_pct": 100,
+    "min": 32,
+    "rating": 6.0,
+    "pass": 2,
+    "duels_t": 3,
+    "duels": 1,
+    "side": "home",
+    "name": "Bradley Fink"
+   },
+   "6476": {
+    "duels_t": 4,
+    "touches": 21,
+    "pass_pct": 69,
+    "duels": 2,
+    "rating": 5.75,
+    "min": 37,
+    "pass": 16,
+    "fouls": 1,
+    "clr": 2,
+    "int": 1,
+    "side": "home",
+    "name": "Joe Wright"
+   },
+   "37668294": {
+    "fouls": 1,
+    "rating": 6.28,
+    "min": 32,
+    "duels_t": 4,
+    "touches": 15,
+    "pass": 6,
+    "clr": 1,
+    "pass_pct": 67,
+    "duels": 1,
+    "kp": 1,
+    "side": "home",
+    "name": "Joe Bevan"
+   },
+   "540482": {
+    "min": 90,
+    "rating": 6.76,
+    "pass": 19,
+    "touches": 31,
+    "pass_pct": 89,
+    "clr": 2,
+    "duels": 3,
+    "duels_t": 5,
+    "sh": 4,
+    "sot": 2,
+    "fouls": 1,
+    "tkl": 1,
+    "side": "home",
+    "name": "Ethan Hamilton"
+   },
+   "37652290": {
+    "rating": 6.45,
+    "min": 5,
+    "touches": 6,
+    "duels": 1,
+    "pass_pct": 100,
+    "tkl": 1,
+    "duels_t": 3,
+    "int": 1,
+    "pass": 2,
+    "side": "home",
+    "name": "Alfie Harrison"
    }
   },
   "commentary": [
    {
     "m": 1,
     "x": null,
-    "t": "Kick-off! The referee is Nick Walsh.",
+    "t": "Kick-off! The referee is John Beaton.",
     "goal": false,
     "key": false
    },
    {
-    "m": 1,
+    "m": 6,
     "x": null,
-    "t": "Offside.",
+    "t": "Liam Scales takes a left-footed shot but misses.",
     "goal": false,
     "key": false
    },
    {
-    "m": 2,
+    "m": 9,
     "x": null,
-    "t": "Laurent Mendy takes a right-footed shot but misses.",
+    "t": "Camilo Duran takes a shot with his head, but it misses the target.",
     "goal": false,
     "key": false
    },
    {
     "m": 11,
+    "x": null,
+    "t": "Joao Pedro Neves Filipe takes a right-footed shot but misses.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 13,
     "x": null,
     "t": "Corner awarded.",
     "goal": false,
     "key": false
    },
    {
-    "m": 11,
+    "m": 19,
     "x": null,
-    "t": "Yang Hyun-Jun takes a right-footed shot, but it misses the target.",
+    "t": "Corner awarded.",
     "goal": false,
     "key": false
    },
    {
-    "m": 14,
+    "m": 19,
     "x": null,
-    "t": "Yang Hyun-Jun takes a right-footed shot, but it's saved.",
+    "t": "Ethan Hamilton's left-footed shot is saved.",
     "goal": false,
     "key": false
    },
    {
-    "m": 15,
+    "m": 19,
     "x": null,
-    "t": "Camilo Duran takes a left-footed shot, but it is blocked.",
-    "goal": false,
-    "key": false
+    "t": "Goal! Owen Bevan scores to make it 1-0, assisted by Charlie Reilly.",
+    "goal": true,
+    "key": true
    },
    {
-    "m": 15,
+    "m": 19,
     "x": null,
-    "t": "Alex Oxlade-Chamberlain takes a right-footed shot but misses.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 16,
-    "x": null,
-    "t": "VAR review confirms no penalty for Luke McCowan.",
+    "t": "Shot - Owen Bevan Head Shot Goal",
     "goal": false,
     "key": true
    },
    {
-    "m": 21,
+    "m": 22,
     "x": null,
-    "t": "Offside.",
+    "t": "Joe Westley takes a shot, but it's saved.",
     "goal": false,
     "key": false
    },
    {
-    "m": 24,
+    "m": 23,
     "x": null,
-    "t": "Jamie McCarthy receives a yellow card.",
+    "t": "Joao Pedro Neves Filipe attempts a header but misses the shot.",
     "goal": false,
     "key": false
    },
    {
-    "m": 30,
+    "m": 28,
     "x": null,
-    "t": "Offside.",
+    "t": "Callum McGregor takes a left-footed shot, but it is blocked.",
     "goal": false,
     "key": false
    },
    {
-    "m": 32,
-    "x": null,
-    "t": "Jordi Altena takes a left-footed shot, but it's saved.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 33,
+    "m": 28,
     "x": null,
     "t": "Corner awarded.",
     "goal": false,
     "key": false
    },
    {
-    "m": 33,
+    "m": 29,
     "x": null,
-    "t": "Stuart Findlay attempts a header but misses the shot.",
+    "t": "Goal! Camilo Duran scores, bringing the match to 1-1.",
+    "goal": true,
+    "key": true
+   },
+   {
+    "m": 29,
+    "x": null,
+    "t": "Luke McCowan takes a left-footed shot, but it's saved.",
     "goal": false,
     "key": false
    },
    {
-    "m": 33,
+    "m": 29,
     "x": null,
-    "t": "Sabah Kerjota takes a left-footed shot but misses.",
+    "t": "Camilo Duran scores with a right-footed shot.",
+    "goal": false,
+    "key": true
+   },
+   {
+    "m": 36,
+    "x": null,
+    "t": "Callum McGregor receives a yellow card.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 37,
+    "x": null,
+    "t": "Offside.",
     "goal": false,
     "key": false
    },
    {
     "m": 39,
     "x": null,
-    "t": "Offside.",
+    "t": "Yang Hyun-Jun takes a shot with his head, but it misses the target.",
     "goal": false,
     "key": false
    },
    {
-    "m": 40,
+    "m": 41,
     "x": null,
-    "t": "Yellow card shown to Callum McGregor.",
+    "t": "Luke McCowan takes a right-footed shot but misses.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 41,
+    "x": null,
+    "t": "Camilo Duran takes a right-footed shot, but it is blocked.",
     "goal": false,
     "key": false
    },
    {
     "m": 42,
     "x": null,
-    "t": "Pierre Kabore takes a right-footed shot, but it is blocked.",
+    "t": "Joao Pedro Neves Filipe takes a left-footed shot but misses.",
     "goal": false,
     "key": false
    },
    {
-    "m": 42,
-    "x": null,
+    "m": 45,
+    "x": 2,
     "t": "Corner awarded.",
     "goal": false,
     "key": false
    },
    {
-    "m": 43,
-    "x": null,
-    "t": "Sabah Kerjota takes a left-footed shot but misses.",
+    "m": 45,
+    "x": 3,
+    "t": "Shot by Joel van den Berg with his right foot, but it misses the target.",
     "goal": false,
     "key": false
    },
    {
     "m": null,
     "x": null,
-    "t": "The first half ends with a score of 0-0.",
+    "t": "First half ends with the score at 1-1.",
     "goal": false,
     "key": false
    },
    {
     "m": 46,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Camilo Duran attempts a left-footed shot, but it is saved.",
     "goal": false,
     "key": false
    },
    {
-    "m": 52,
+    "m": 53,
     "x": null,
-    "t": "Claudio Braga's header is blocked.",
+    "t": "On Joe Wright, off Owen Bevan.",
     "goal": false,
     "key": false
    },
    {
-    "m": 52,
-    "x": null,
-    "t": "Corner awarded.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 52,
+    "m": 55,
     "x": null,
     "t": "Offside.",
     "goal": false,
     "key": false
    },
    {
-    "m": 57,
-    "x": null,
-    "t": "Goal! Camilo Duran scores to make it 1-0, assisted by Yang Hyun-Jun.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 57,
-    "x": null,
-    "t": "Camilo Duran scores with a left-footed shot.",
-    "goal": false,
-    "key": true
-   },
-   {
     "m": 58,
     "x": null,
-    "t": "On comes Rogers Mato Kassim for Christian Dahle Borchgrevink.",
+    "t": "Owen Bevan replaces Alan Forrest.",
     "goal": false,
     "key": false
    },
    {
     "m": 58,
     "x": null,
-    "t": "On Ageu Almeida Santos, off Leart Kabashi.",
+    "t": "Bradley Fink is on, and Joe Westley is off.",
     "goal": false,
     "key": false
    },
    {
     "m": 59,
     "x": null,
-    "t": "Goal! Pierre Kabore scores to make it 1-1, assisted by Sabah Kerjota.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 59,
-    "x": null,
-    "t": "Jordi Altena takes a left-footed shot, but it is blocked.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 59,
-    "x": null,
-    "t": "Shot from Pierre Kabore with his right foot results in a goal.",
-    "goal": false,
-    "key": true
-   },
-   {
-    "m": 60,
-    "x": null,
-    "t": "Oliver Sorensen is on, and Luke McCowan is off.",
+    "t": "Luke McCowan takes a left-footed shot, but it's saved.",
     "goal": false,
     "key": false
    },
    {
     "m": 60,
     "x": null,
-    "t": "Joao Pedro Neves Filipe comes on for James Forrest.",
+    "t": "Camilo Duran's left-footed shot is blocked.",
     "goal": false,
     "key": false
    },
    {
-    "m": 64,
+    "m": 61,
+    "x": null,
+    "t": "Yang Hyun-Jun takes a left-footed shot, but it misses the target.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 61,
+    "x": null,
+    "t": "Corner awarded.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 62,
+    "x": null,
+    "t": "Luke McCowan's left-footed shot is blocked.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 63,
+    "x": null,
+    "t": "Corner awarded.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 63,
+    "x": null,
+    "t": "Anthony Ralston takes a right-footed shot but misses.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 63,
     "x": null,
     "t": "Callum McGregor takes a left-footed shot, but it's saved.",
     "goal": false,
     "key": false
    },
    {
-    "m": 66,
+    "m": 64,
     "x": null,
-    "t": "Colby Donovan receives a yellow card.",
+    "t": "Joao Pedro Neves Filipe's header is saved.",
     "goal": false,
     "key": false
    },
    {
-    "m": 67,
+    "m": 64,
     "x": null,
-    "t": "Goal! Claudio Braga scores to make it 2-1, assisted by Joshua McPake.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 67,
-    "x": null,
-    "t": "Claudio Braga takes a shot with his right foot and scores.",
-    "goal": false,
-    "key": true
-   },
-   {
-    "m": 71,
-    "x": null,
-    "t": "Anthony Ralston is substituted for Colby Donovan.",
+    "t": "Joao Pedro Neves Filipe takes a left-footed shot but misses.",
     "goal": false,
     "key": false
    },
    {
-    "m": 71,
-    "x": null,
-    "t": "Callum Osmand is on, and Yang Hyun-Jun is off.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 72,
-    "x": null,
-    "t": "Yellow card issued to Ageu Almeida Santos.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 73,
-    "x": null,
-    "t": "Camilo Duran attempts a header but misses the shot.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 75,
-    "x": null,
-    "t": "Goal! Joshua McPake scores to make it 3-1, assisted by Claudio Braga.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 75,
-    "x": null,
-    "t": "Shot by Joshua McPake with his right foot results in a goal.",
-    "goal": false,
-    "key": true
-   },
-   {
-    "m": 77,
-    "x": null,
-    "t": "Offside.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 80,
-    "x": null,
-    "t": "Substitution: Sebastian Tounekti comes on for Callum Osmand.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 82,
-    "x": null,
-    "t": "Yellow card issued to Oliver Sorensen.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 84,
-    "x": null,
-    "t": "Camilo Duran takes a shot with his head, but it hits the post.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 85,
+    "m": 70,
     "x": null,
     "t": "Corner awarded.",
     "goal": false,
     "key": false
    },
    {
-    "m": 85,
+    "m": 71,
     "x": null,
-    "t": "Cameron Carter-Vickers takes a shot with his head, but it's blocked.",
+    "t": "Oliver Sorensen comes on for Luke McCowan.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 71,
+    "x": null,
+    "t": "Ethan Hamilton takes a left-footed shot but misses.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 72,
+    "x": null,
+    "t": "Substitution: Alex Oxlade-Chamberlain comes on for Joel van den Berg.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 72,
+    "x": null,
+    "t": "Auston Trusty replaces Kieran Tierney.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 73,
+    "x": null,
+    "t": "Camilo Duran takes a left-footed shot but misses.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 75,
+    "x": null,
+    "t": "Goal in the penalty shootout! Camilo Duran scores, making it 1-2.",
+    "goal": true,
+    "key": true
+   },
+   {
+    "m": 75,
+    "x": null,
+    "t": "Camilo Duran scores with a left-footed shot.",
+    "goal": false,
+    "key": true
+   },
+   {
+    "m": 76,
+    "x": null,
+    "t": "Goal! An own goal by Ryan Astley makes it 1-3.",
+    "goal": true,
+    "key": true
+   },
+   {
+    "m": 76,
+    "x": null,
+    "t": "Shot by Ryan Astley results in an own goal.",
+    "goal": false,
+    "key": true
+   },
+   {
+    "m": 79,
+    "x": null,
+    "t": "On comes James Forrest, off goes Joao Pedro Neves Filipe.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 79,
+    "x": null,
+    "t": "On Shumaira Mheuka, off Camilo Duran.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 80,
+    "x": null,
+    "t": "Alex Oxlade-Chamberlain takes a right-footed shot, but it is blocked.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 81,
+    "x": null,
+    "t": "Alex Oxlade-Chamberlain takes a right-footed shot but misses.",
     "goal": false,
     "key": false
    },
    {
     "m": 85,
     "x": null,
-    "t": "Oliver Sorensen takes a left-footed shot, but it is blocked.",
+    "t": "On comes Zan Besir, off goes Ryan Finnigan.",
     "goal": false,
     "key": false
    },
    {
-    "m": 87,
+    "m": 85,
+    "x": null,
+    "t": "Alfie Harrison is on, and Charlie Reilly is off.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 86,
+    "x": null,
+    "t": "Shumaira Mheuka takes a left-footed shot, but it's saved.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 86,
     "x": null,
     "t": "Corner awarded.",
     "goal": false,
@@ -2223,67 +2151,46 @@
    {
     "m": 88,
     "x": null,
-    "t": "Sabri Guendouz is coming on for Joshua McPake.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 89,
-    "x": null,
-    "t": "Liam Scales receives a yellow card.",
+    "t": "Ethan Hamilton takes a left-footed shot, but it is blocked.",
     "goal": false,
     "key": false
    },
    {
     "m": 90,
     "x": null,
-    "t": "Claudio Braga takes a right-footed shot but misses.",
+    "t": "Shumaira Mheuka takes a left-footed shot, but it is blocked.",
     "goal": false,
     "key": false
    },
    {
     "m": 90,
     "x": 1,
-    "t": "Callum McGregor has a left-footed shot, but it's blocked.",
+    "t": "Ethan Hamilton takes a left-footed shot, but it is saved.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 90,
+    "x": 1,
+    "t": "Corner awarded.",
     "goal": false,
     "key": false
    },
    {
     "m": 90,
     "x": 2,
-    "t": "Camilo Duran receives a yellow card.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 90,
-    "x": 2,
-    "t": "Stuart Findlay receives a yellow card.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 90,
-    "x": 3,
-    "t": "James Wilson is substituted for Sabah Kerjota.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 90,
-    "x": 3,
-    "t": "JJ Williams is substituted for Pierre Kabore.",
+    "t": "Offside.",
     "goal": false,
     "key": false
    },
    {
     "m": null,
     "x": null,
-    "t": "Match ends with a score of 3-1.",
+    "t": "Match ends with a score of 1-3.",
     "goal": false,
     "key": false
    }
   ]
  },
- "updated_at": "2026-12-02T06:21:27.669876+00:00"
+ "updated_at": "2026-12-03T08:29:52.679121+00:00"
 }
