@@ -1302,7 +1302,7 @@
     "clr": 5,
     "fouls": 1,
     "tkl": 2,
-    "rating": 7.47,
+    "rating": 7.41,
     "int": 1,
     "side": "away",
     "name": "Liam Scales"
@@ -1335,7 +1335,7 @@
     "name": "Jota"
    },
    "37709508": {
-    "rating": 8.06,
+    "rating": 8.16,
     "min": 79,
     "touches": 23,
     "sh": 7,
@@ -1352,7 +1352,7 @@
     "name": "Camilo Durán"
    },
    "37563550": {
-    "rating": 7.31,
+    "rating": 7.28,
     "min": 90,
     "pass": 43,
     "touches": 63,
@@ -1369,7 +1369,7 @@
    "1548366": {
     "pass": 29,
     "touches": 41,
-    "rating": 6.91,
+    "rating": 7.07,
     "pass_pct": 86,
     "min": 71,
     "duels_t": 8,
@@ -1395,7 +1395,7 @@
     "name": "Oliver Sørensen"
    },
    "1712": {
-    "rating": 6.79,
+    "rating": 6.62,
     "min": 90,
     "pass": 83,
     "touches": 92,
@@ -1445,7 +1445,7 @@
     "name": "Shumaira Mheuka"
    },
    "37709264": {
-    "rating": 7.42,
+    "rating": 7.48,
     "min": 72,
     "int": 3,
     "duels_t": 10,
@@ -1484,7 +1484,7 @@
     "duels_t": 2,
     "duels": 1,
     "pass": 9,
-    "rating": 6.46,
+    "rating": 6.47,
     "min": 11,
     "tkl": 1,
     "side": "away",
@@ -1493,7 +1493,7 @@
    "173129": {
     "pass": 64,
     "touches": 78,
-    "rating": 6.88,
+    "rating": 6.83,
     "pass_pct": 89,
     "min": 90,
     "bcc": 2,
@@ -1507,7 +1507,7 @@
     "name": "Anthony Ralston"
    },
    "172960": {
-    "rating": 6.57,
+    "rating": 6.58,
     "touches": 82,
     "min": 72,
     "pass": 63,
@@ -1520,7 +1520,7 @@
     "name": "Kieran Tierney"
    },
    "37537859": {
-    "rating": 7.27,
+    "rating": 7.23,
     "touches": 69,
     "min": 90,
     "pass_pct": 63,
@@ -1531,7 +1531,7 @@
     "name": "Owen Goodman"
    },
    "9939395": {
-    "rating": 6.25,
+    "rating": 6.15,
     "min": 90,
     "pass_pct": 85,
     "pass": 52,
@@ -1548,7 +1548,7 @@
     "pass": 28,
     "touches": 38,
     "pass_pct": 86,
-    "rating": 7.14,
+    "rating": 7.17,
     "clr": 5,
     "duels_t": 5,
     "sh": 1,
@@ -1562,7 +1562,7 @@
    },
    "8470": {
     "duels": 4,
-    "rating": 6.53,
+    "rating": 6.51,
     "duels_t": 5,
     "pass_pct": 72,
     "min": 90,
@@ -1575,7 +1575,7 @@
     "name": "Drey Wright"
    },
    "37536910": {
-    "rating": 6.63,
+    "rating": 6.57,
     "tkl": 2,
     "int": 1,
     "duels_t": 11,
@@ -1590,7 +1590,7 @@
     "name": "Ryan Finnigan"
    },
    "37718674": {
-    "rating": 7.13,
+    "rating": 7.17,
     "min": 90,
     "touches": 34,
     "pass_pct": 50,
@@ -1605,7 +1605,7 @@
     "name": "Ashley Hay"
    },
    "28912837": {
-    "rating": 5.97,
+    "rating": 5.92,
     "min": 90,
     "pass_pct": 88,
     "pass": 25,
@@ -1618,7 +1618,7 @@
     "name": "Imari Samuels"
    },
    "174304": {
-    "rating": 6.51,
+    "rating": 6.52,
     "min": 58,
     "touches": 31,
     "pass_pct": 60,
@@ -1644,7 +1644,7 @@
    },
    "23697671": {
     "min": 85,
-    "rating": 6.8,
+    "rating": 6.62,
     "int": 2,
     "pass": 13,
     "touches": 30,
@@ -1662,7 +1662,7 @@
    },
    "37589619": {
     "touches": 18,
-    "rating": 6.57,
+    "rating": 6.6,
     "min": 58,
     "pass": 9,
     "duels_t": 8,
@@ -1691,7 +1691,7 @@
     "touches": 21,
     "pass_pct": 80,
     "duels": 2,
-    "rating": 5.75,
+    "rating": 5.82,
     "min": 37,
     "pass": 15,
     "fouls": 1,
@@ -1702,7 +1702,7 @@
    },
    "37668294": {
     "fouls": 1,
-    "rating": 6.22,
+    "rating": 6.17,
     "min": 32,
     "duels_t": 4,
     "touches": 15,
@@ -1715,7 +1715,7 @@
    },
    "540482": {
     "min": 90,
-    "rating": 6.76,
+    "rating": 6.77,
     "pass": 19,
     "touches": 32,
     "pass_pct": 84,
@@ -1730,7 +1730,7 @@
     "name": "Ethan Hamilton"
    },
    "37652290": {
-    "rating": 6.45,
+    "rating": 6.48,
     "min": 5,
     "touches": 7,
     "duels": 1,
@@ -2194,5 +2194,5 @@
    }
   ]
  },
- "updated_at": "2026-12-04T15:33:10.343905+00:00"
+ "updated_at": "2026-12-04T22:53:57.361174+00:00"
 }
