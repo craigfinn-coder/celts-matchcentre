@@ -586,7 +586,11 @@
   "weather": {
    "temp_c": 10,
    "desc": "light rain"
-  }
+  },
+  "tv": [
+   "SaintsTV",
+   "Celtic TV"
+  ]
  },
  "season_stats": {
   "label": "Premiership",
@@ -901,7 +905,7 @@
     "away": 16
    },
    "Long Passes": {
-    "home": 86,
+    "home": 81,
     "away": 32
    },
    "Successful Headers": {
@@ -909,20 +913,20 @@
     "away": 16
    },
    "Tackles": {
-    "home": 15,
-    "away": 14
+    "home": 14,
+    "away": 13
    },
    "Assists": {
     "home": 1,
     "away": 0
    },
    "Passes": {
-    "home": 330,
-    "away": 698
+    "home": 332,
+    "away": 697
    },
    "Successful Passes": {
-    "home": 245,
-    "away": 615
+    "home": 247,
+    "away": 612
    },
    "Successful Passes Percentage": {
     "home": 74,
@@ -942,22 +946,22 @@
    },
    "Accurate Crosses": {
     "home": 2,
-    "away": 4
+    "away": 5
    },
    "Interceptions": {
-    "home": 14,
-    "away": 8
+    "home": 11,
+    "away": 7
    },
    "Duels Won": {
     "home": 48,
-    "away": 49
+    "away": 47
    },
    "Dribble Attempts": {
     "home": 13,
-    "away": 22
+    "away": 20
    },
    "Successful Dribbles": {
-    "home": 4,
+    "home": 5,
     "away": 10
    },
    "Key Passes": {
@@ -966,26 +970,26 @@
    },
    "Big Chances Created": {
     "home": 1,
-    "away": 8
+    "away": 9
    },
    "Big Chances Missed": {
     "home": 0,
-    "away": 6
+    "away": 7
    },
    "Successful Dribbles Percentage": {
-    "home": 31,
-    "away": 45
+    "home": 38,
+    "away": 50
    },
    "Successful Long Passes": {
-    "home": 42,
-    "away": 12
+    "home": 36,
+    "away": 11
    },
    "Successful Long Passes Percentage": {
-    "home": 49,
-    "away": 38
+    "home": 44,
+    "away": 34
    },
    "Tackles Won": {
-    "home": 8,
+    "home": 7,
     "away": 10
    }
   },
@@ -1291,7 +1295,7 @@
     "touches": 144,
     "min": 90,
     "pass_pct": 93,
-    "pass": 127,
+    "pass": 126,
     "sh": 1,
     "duels": 6,
     "duels_t": 12,
@@ -1299,14 +1303,14 @@
     "fouls": 1,
     "tkl": 2,
     "rating": 7.47,
-    "int": 2,
+    "int": 1,
     "side": "away",
     "name": "Liam Scales"
    },
    "262280": {
     "min": 18,
-    "pass": 25,
-    "touches": 25,
+    "pass": 26,
+    "touches": 26,
     "pass_pct": 92,
     "duels_t": 2,
     "rating": 6.52,
@@ -1317,8 +1321,8 @@
    "163711": {
     "rating": 7.03,
     "min": 79,
-    "touches": 71,
-    "pass": 47,
+    "touches": 72,
+    "pass": 48,
     "pass_pct": 77,
     "sh": 5,
     "duels": 5,
@@ -1333,11 +1337,11 @@
    "37709508": {
     "rating": 8.06,
     "min": 79,
-    "touches": 24,
+    "touches": 23,
     "sh": 7,
     "pass": 10,
-    "duels_t": 9,
-    "pass_pct": 70,
+    "duels_t": 8,
+    "pass_pct": 80,
     "duels": 4,
     "kp": 1,
     "bcc": 1,
@@ -1352,9 +1356,9 @@
     "min": 90,
     "pass": 43,
     "touches": 63,
-    "pass_pct": 84,
+    "pass_pct": 81,
     "duels": 8,
-    "duels_t": 11,
+    "duels_t": 12,
     "int": 1,
     "sh": 2,
     "kp": 2,
@@ -1363,8 +1367,8 @@
     "name": "Hyun-jun Yang"
    },
    "1548366": {
-    "pass": 28,
-    "touches": 40,
+    "pass": 29,
+    "touches": 41,
     "rating": 6.91,
     "pass_pct": 86,
     "min": 71,
@@ -1372,7 +1376,7 @@
     "duels": 1,
     "tkl": 1,
     "sh": 4,
-    "kp": 2,
+    "kp": 3,
     "sot": 2,
     "fouls": 1,
     "side": "away",
@@ -1394,12 +1398,11 @@
     "rating": 6.79,
     "min": 90,
     "pass": 83,
-    "touches": 93,
-    "pass_pct": 88,
+    "touches": 92,
+    "pass_pct": 87,
     "clr": 4,
-    "duels": 4,
-    "duels_t": 9,
-    "tkl": 1,
+    "duels": 2,
+    "duels_t": 7,
     "kp": 1,
     "int": 2,
     "side": "away",
@@ -1409,7 +1412,7 @@
     "min": 18,
     "pass": 15,
     "touches": 23,
-    "pass_pct": 93,
+    "pass_pct": 87,
     "duels": 1,
     "duels_t": 4,
     "rating": 6.59,
@@ -1446,15 +1449,15 @@
     "min": 72,
     "int": 3,
     "duels_t": 10,
-    "pass": 43,
-    "touches": 60,
-    "pass_pct": 81,
+    "pass": 40,
+    "touches": 58,
+    "pass_pct": 82,
     "fouls": 3,
     "tkl": 4,
     "duels": 6,
     "sh": 1,
     "kp": 3,
-    "clr": 1,
+    "clr": 2,
     "side": "away",
     "name": "Joël van den Berg"
    },
@@ -1476,11 +1479,11 @@
     "name": "Callum McGregor"
    },
    "172104": {
-    "touches": 11,
-    "pass_pct": 75,
+    "touches": 12,
+    "pass_pct": 78,
     "duels_t": 2,
     "duels": 1,
-    "pass": 8,
+    "pass": 9,
     "rating": 6.46,
     "min": 11,
     "tkl": 1,
@@ -1488,10 +1491,10 @@
     "name": "James Forrest"
    },
    "173129": {
-    "pass": 65,
-    "touches": 79,
+    "pass": 64,
+    "touches": 78,
     "rating": 6.88,
-    "pass_pct": 91,
+    "pass_pct": 89,
     "min": 90,
     "bcc": 2,
     "kp": 2,
@@ -1532,21 +1535,21 @@
     "min": 90,
     "pass_pct": 85,
     "pass": 52,
-    "touches": 68,
-    "duels_t": 6,
+    "touches": 67,
+    "duels_t": 5,
     "clr": 5,
-    "duels": 4,
-    "tkl": 2,
+    "duels": 3,
+    "tkl": 1,
     "side": "home",
     "name": "Ryan Astley"
    },
    "37549901": {
     "min": 53,
     "pass": 28,
-    "touches": 37,
+    "touches": 38,
     "pass_pct": 86,
     "rating": 7.14,
-    "clr": 4,
+    "clr": 5,
     "duels_t": 5,
     "sh": 1,
     "sot": 1,
@@ -1574,13 +1577,13 @@
    "37536910": {
     "rating": 6.63,
     "tkl": 2,
-    "int": 2,
+    "int": 1,
     "duels_t": 11,
     "min": 85,
     "duels": 5,
     "pass": 23,
-    "touches": 41,
-    "pass_pct": 78,
+    "touches": 40,
+    "pass_pct": 83,
     "fouls": 2,
     "clr": 2,
     "side": "home",
@@ -1589,13 +1592,13 @@
    "37718674": {
     "rating": 7.13,
     "min": 90,
-    "touches": 33,
+    "touches": 34,
     "pass_pct": 50,
-    "clr": 2,
-    "duels_t": 18,
+    "clr": 1,
+    "duels_t": 19,
     "pass": 20,
     "fouls": 1,
-    "duels": 13,
+    "duels": 14,
     "tkl": 2,
     "int": 1,
     "side": "home",
@@ -1608,8 +1611,8 @@
     "pass": 25,
     "duels_t": 5,
     "kp": 1,
-    "touches": 43,
-    "clr": 3,
+    "touches": 42,
+    "clr": 2,
     "duels": 1,
     "side": "home",
     "name": "Imari Samuels"
@@ -1617,14 +1620,13 @@
    "174304": {
     "rating": 6.51,
     "min": 58,
-    "touches": 32,
-    "pass_pct": 58,
-    "duels_t": 9,
-    "pass": 19,
-    "int": 2,
+    "touches": 31,
+    "pass_pct": 60,
+    "duels_t": 8,
+    "pass": 20,
+    "int": 1,
     "duels": 4,
     "tkl": 2,
-    "clr": 1,
     "side": "home",
     "name": "Alan Forrest"
    },
@@ -1643,7 +1645,7 @@
    "23697671": {
     "min": 85,
     "rating": 6.8,
-    "int": 3,
+    "int": 2,
     "pass": 13,
     "touches": 30,
     "bcc": 1,
@@ -1659,27 +1661,27 @@
     "name": "Charlie Reilly"
    },
    "37589619": {
-    "touches": 17,
+    "touches": 18,
     "rating": 6.57,
     "min": 58,
     "pass": 9,
-    "duels_t": 9,
+    "duels_t": 8,
     "pass_pct": 67,
     "duels": 4,
     "sot": 1,
     "sh": 1,
     "fouls": 1,
-    "clr": 1,
+    "clr": 2,
     "side": "home",
     "name": "Joe Westley"
    },
    "37316462": {
-    "touches": 4,
+    "touches": 5,
     "pass_pct": 100,
     "min": 32,
     "rating": 6.0,
     "pass": 2,
-    "duels_t": 3,
+    "duels_t": 4,
     "duels": 1,
     "side": "home",
     "name": "Bradley Fink"
@@ -1687,13 +1689,13 @@
    "6476": {
     "duels_t": 4,
     "touches": 21,
-    "pass_pct": 69,
+    "pass_pct": 80,
     "duels": 2,
     "rating": 5.75,
     "min": 37,
-    "pass": 16,
+    "pass": 15,
     "fouls": 1,
-    "clr": 2,
+    "clr": 3,
     "int": 1,
     "side": "home",
     "name": "Joe Wright"
@@ -1704,9 +1706,8 @@
     "min": 32,
     "duels_t": 4,
     "touches": 15,
-    "pass": 6,
-    "clr": 1,
-    "pass_pct": 67,
+    "pass": 7,
+    "pass_pct": 57,
     "duels": 1,
     "kp": 1,
     "side": "home",
@@ -1716,9 +1717,9 @@
     "min": 90,
     "rating": 6.76,
     "pass": 19,
-    "touches": 31,
-    "pass_pct": 89,
-    "clr": 2,
+    "touches": 32,
+    "pass_pct": 84,
+    "clr": 3,
     "duels": 3,
     "duels_t": 5,
     "sh": 4,
@@ -1731,13 +1732,13 @@
    "37652290": {
     "rating": 6.45,
     "min": 5,
-    "touches": 6,
+    "touches": 7,
     "duels": 1,
-    "pass_pct": 100,
+    "pass_pct": 67,
     "tkl": 1,
-    "duels_t": 3,
+    "duels_t": 2,
     "int": 1,
-    "pass": 2,
+    "pass": 3,
     "side": "home",
     "name": "Alfie Harrison"
    }
@@ -2193,5 +2194,5 @@
    }
   ]
  },
- "updated_at": "2026-12-04T06:55:19.191506+00:00"
+ "updated_at": "2026-12-04T15:33:10.343905+00:00"
 }
