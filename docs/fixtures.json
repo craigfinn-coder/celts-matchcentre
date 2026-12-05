@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T14:34:08+00:00",
+ "updated": "2026-12-05T23:20:43+00:00",
  "season": "2026/27",
  "team_id": 53,
  "record": {
-  "p": 25,
-  "w": 16,
+  "p": 26,
+  "w": 17,
   "d": 1,
   "l": 8,
-  "gf": 52,
-  "ga": 35
+  "gf": 57,
+  "ga": 36
  },
  "fixtures": [
   {
@@ -803,18 +803,18 @@
    "ha": "H",
    "opp": "St. Johnstone",
    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
-   "state": "NS",
-   "finished": false,
+   "state": "FT",
+   "finished": true,
    "void": false,
    "score": {
-    "home": 0,
-    "away": 0
+    "home": 5,
+    "away": 1
    },
    "half_time": {
     "home": 0,
     "away": 0
    },
-   "result": null,
+   "result": "W",
    "tv": []
   },
   {
@@ -994,8 +994,8 @@
   },
   {
    "id": 19911271,
-   "kickoff_utc": "2027-01-16 15:00:00",
-   "ts": 1800111600,
+   "kickoff_utc": "2027-01-17 16:00:00",
+   "ts": 1800201600,
    "league": "Scottish Cup",
    "league_id": 507,
    "round": "4th Round",
