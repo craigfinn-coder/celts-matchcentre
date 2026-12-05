@@ -1319,7 +1319,7 @@
     "name": "Auston Trusty"
    },
    "163711": {
-    "rating": 7.03,
+    "rating": 7.04,
     "min": 79,
     "touches": 72,
     "pass": 48,
@@ -1335,7 +1335,7 @@
     "name": "Jota"
    },
    "37709508": {
-    "rating": 8.16,
+    "rating": 8.13,
     "min": 79,
     "touches": 23,
     "sh": 7,
@@ -1415,7 +1415,7 @@
     "pass_pct": 87,
     "duels": 1,
     "duels_t": 4,
-    "rating": 6.59,
+    "rating": 6.6,
     "sh": 2,
     "side": "away",
     "name": "Alex Oxlade-Chamberlain"
@@ -2194,5 +2194,5 @@
    }
   ]
  },
- "updated_at": "2026-12-04T22:53:57.361174+00:00"
+ "updated_at": "2026-12-05T12:59:18.469454+00:00"
 }
