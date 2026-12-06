@@ -806,7 +806,7 @@
    },
    "Substitutions": {
     "home": 5,
-    "away": 3
+    "away": 4
    },
    "Throwins": {
     "home": 12,
@@ -1196,7 +1196,7 @@
   "lineups_confirmed": true,
   "player_stats": {
    "123659": {
-    "rating": 8.21,
+    "rating": 8.15,
     "pass": 112,
     "pass_pct": 96,
     "sh": 2,
@@ -1329,7 +1329,7 @@
    },
    "37714106": {
     "min": 11,
-    "rating": 6.72,
+    "rating": 6.71,
     "duels_t": 1,
     "touches": 4,
     "pass": 2,
@@ -1417,7 +1417,7 @@
     "name": "Anthony Ralston"
    },
    "172960": {
-    "rating": 7.79,
+    "rating": 7.8,
     "pass": 115,
     "pass_pct": 92,
     "kp": 4,
@@ -1455,7 +1455,7 @@
     "touches": 66,
     "g": 1,
     "min": 90,
-    "fouls": 2,
+    "fouls": 1,
     "side": "away",
     "name": "Enes Alic"
    },
@@ -1475,7 +1475,7 @@
    },
    "3574": {
     "rating": 6.49,
-    "fouls": 2,
+    "fouls": 3,
     "duels": 6,
     "pass_pct": 91,
     "pass": 33,
@@ -2115,5 +2115,5 @@
    }
   ]
  },
- "updated_at": "2026-12-06T02:53:05.269374+00:00"
+ "updated_at": "2026-12-06T11:11:13.129570+00:00"
 }
