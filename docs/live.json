@@ -351,18 +351,18 @@
   "home": [],
   "away": [
    {
-    "player": "Mika Baur",
-    "type": "Ankle Injury",
-    "since": "2026-11-09",
-    "until": null,
-    "missed": 4
-   },
-   {
     "player": "Alistair Johnston",
     "type": "Leg Injury",
     "since": "2026-08-10",
     "until": null,
-    "missed": 23
+    "missed": 24
+   },
+   {
+    "player": "Mika Baur",
+    "type": "Ankle Injury",
+    "since": "2026-11-09",
+    "until": null,
+    "missed": 5
    }
   ]
  },
@@ -2115,5 +2115,5 @@
    }
   ]
  },
- "updated_at": "2026-12-05T21:10:36.026276+00:00"
+ "updated_at": "2026-12-06T02:53:05.269374+00:00"
 }
