@@ -1445,7 +1445,7 @@
     "pass_pct": 92,
     "tkl": 3,
     "pass": 37,
-    "rating": 6.63,
+    "rating": 6.66,
     "duels_t": 13,
     "sh": 2,
     "sot": 2,
@@ -1474,7 +1474,7 @@
     "name": "Taylor Steven"
    },
    "3574": {
-    "rating": 6.49,
+    "rating": 6.48,
     "fouls": 3,
     "duels": 6,
     "pass_pct": 91,
@@ -1602,7 +1602,7 @@
     "name": "Joel Cotterill"
    },
    "28184653": {
-    "rating": 6.79,
+    "rating": 6.74,
     "duels": 6,
     "clr": 2,
     "pass": 24,
@@ -2115,5 +2115,5 @@
    }
   ]
  },
- "updated_at": "2026-12-06T11:11:13.129570+00:00"
+ "updated_at": "2026-12-06T19:41:06.116449+00:00"
 }
