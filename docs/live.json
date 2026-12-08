@@ -351,18 +351,18 @@
   "home": [],
   "away": [
    {
-    "player": "Alistair Johnston",
-    "type": "Leg Injury",
-    "since": "2026-08-10",
-    "until": null,
-    "missed": 24
-   },
-   {
     "player": "Mika Baur",
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
     "missed": 5
+   },
+   {
+    "player": "Alistair Johnston",
+    "type": "Leg Injury",
+    "since": "2026-08-10",
+    "until": null,
+    "missed": 24
    }
   ]
  },
@@ -865,7 +865,7 @@
     "away": 9
    },
    "Duels Won": {
-    "home": 46,
+    "home": 47,
     "away": 43
    },
    "Dribble Attempts": {
@@ -1204,7 +1204,7 @@
   "lineups_confirmed": true,
   "player_stats": {
    "123659": {
-    "rating": 8.23,
+    "rating": 8.27,
     "pass": 111,
     "pass_pct": 96,
     "sh": 2,
@@ -1237,7 +1237,7 @@
    },
    "19979885": {
     "min": 45,
-    "rating": 6.79,
+    "rating": 6.43,
     "pass": 32,
     "touches": 42,
     "sh": 3,
@@ -1266,7 +1266,7 @@
     "name": "Camilo Durán"
    },
    "37563550": {
-    "rating": 6.7,
+    "rating": 6.72,
     "pass": 30,
     "pass_pct": 83,
     "touches": 41,
@@ -1363,7 +1363,7 @@
     "name": "Joël van den Berg"
    },
    "8585": {
-    "rating": 8.04,
+    "rating": 8.03,
     "pass": 86,
     "pass_pct": 95,
     "touches": 92,
@@ -1425,7 +1425,7 @@
     "name": "Anthony Ralston"
    },
    "172960": {
-    "rating": 7.76,
+    "rating": 7.92,
     "pass": 116,
     "pass_pct": 92,
     "kp": 4,
@@ -1441,7 +1441,7 @@
     "name": "Kieran Tierney"
    },
    "37591312": {
-    "rating": 6.9,
+    "rating": 6.83,
     "pass": 31,
     "pass_pct": 48,
     "saves": 6,
@@ -1483,7 +1483,7 @@
     "name": "Taylor Steven"
    },
    "3574": {
-    "rating": 6.48,
+    "rating": 6.55,
     "fouls": 2,
     "duels": 6,
     "pass_pct": 91,
@@ -1497,7 +1497,7 @@
     "name": "J. Holt"
    },
    "172692": {
-    "rating": 5.85,
+    "rating": 5.88,
     "pass": 11,
     "pass_pct": 73,
     "touches": 18,
@@ -1521,7 +1521,7 @@
     "name": "Matthew Foulds"
    },
    "37540836": {
-    "rating": 6.26,
+    "rating": 6.25,
     "pass": 17,
     "tkl": 2,
     "fouls": 3,
@@ -1555,7 +1555,7 @@
     "pass_pct": 87,
     "touches": 14,
     "pass": 8,
-    "rating": 6.46,
+    "rating": 6.45,
     "clr": 1,
     "int": 1,
     "duels_t": 2,
@@ -1613,7 +1613,7 @@
     "name": "Joel Cotterill"
    },
    "28184653": {
-    "rating": 6.75,
+    "rating": 6.73,
     "duels": 6,
     "clr": 2,
     "pass": 24,
@@ -2126,5 +2126,5 @@
    }
   ]
  },
- "updated_at": "2026-12-08T00:12:08.518266+00:00"
+ "updated_at": "2026-12-08T11:29:33.528544+00:00"
 }
