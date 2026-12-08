@@ -42,6 +42,20 @@
  "standings": [
   {
    "pos": 1,
+   "team": "Rangers",
+   "team_id": 62,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
+   "pts": 42,
+   "p": 17,
+   "w": 13,
+   "d": 3,
+   "l": 1,
+   "gf": 33,
+   "ga": 14,
+   "gd": 19
+  },
+  {
+   "pos": 2,
    "team": "Celtic",
    "team_id": 53,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
@@ -53,20 +67,6 @@
    "gf": 41,
    "ga": 16,
    "gd": 25
-  },
-  {
-   "pos": 2,
-   "team": "Rangers",
-   "team_id": 62,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
-   "pts": 39,
-   "p": 16,
-   "w": 12,
-   "d": 3,
-   "l": 1,
-   "gf": 31,
-   "ga": 13,
-   "gd": 18
   },
   {
    "pos": 3,
@@ -172,13 +172,13 @@
    "team_id": 66,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
    "pts": 17,
-   "p": 16,
+   "p": 17,
    "w": 5,
    "d": 2,
-   "l": 9,
-   "gf": 19,
-   "ga": 26,
-   "gd": -7
+   "l": 10,
+   "gf": 20,
+   "ga": 28,
+   "gd": -8
   },
   {
    "pos": 11,
@@ -383,17 +383,17 @@
   },
   {
    "pos": 3,
+   "player": "Ryan Naderi",
+   "team": "Rangers",
+   "team_id": 62,
+   "goals": 10
+  },
+  {
+   "pos": 4,
    "player": "Jacob Murrell",
    "team": "Falkirk",
    "team_id": 770,
    "goals": 9
-  },
-  {
-   "pos": 4,
-   "player": "Ryan Naderi",
-   "team": "Rangers",
-   "team_id": 62,
-   "goals": 8
   },
   {
    "pos": 5,
@@ -514,6 +514,10 @@
   "coaches": {
    "away": "Martin O'Neill",
    "home": "Henning Berg"
+  },
+  "weather": {
+   "temp_c": 14,
+   "desc": "light rain"
   },
   "tv": [
    "HBO Max"
@@ -825,7 +829,7 @@
     "away": 7
    },
    "Tackles": {
-    "home": 13,
+    "home": 12,
     "away": 17
    },
    "Assists": {
@@ -833,16 +837,16 @@
     "away": 1
    },
    "Passes": {
-    "home": 764,
-    "away": 369
+    "home": 766,
+    "away": 371
    },
    "Successful Passes": {
-    "home": 706,
-    "away": 309
+    "home": 707,
+    "away": 308
    },
    "Successful Passes Percentage": {
     "home": 92,
-    "away": 84
+    "away": 83
    },
    "Shots On Target": {
     "home": 10,
@@ -866,7 +870,7 @@
    },
    "Dribble Attempts": {
     "home": 14,
-    "away": 16
+    "away": 15
    },
    "Successful Dribbles": {
     "home": 6,
@@ -877,23 +881,27 @@
     "away": 3
    },
    "Big Chances Created": {
-    "home": 3,
+    "home": 4,
+    "away": 0
+   },
+   "Big Chances Missed": {
+    "home": 1,
     "away": 0
    },
    "Successful Dribbles Percentage": {
     "home": 43,
-    "away": 56
+    "away": 60
    },
    "Successful Long Passes": {
     "home": 7,
-    "away": 23
+    "away": 22
    },
    "Successful Long Passes Percentage": {
     "home": 47,
-    "away": 38
+    "away": 36
    },
    "Tackles Won": {
-    "home": 9,
+    "home": 8,
     "away": 7
    }
   },
@@ -1196,18 +1204,18 @@
   "lineups_confirmed": true,
   "player_stats": {
    "123659": {
-    "rating": 8.15,
-    "pass": 112,
+    "rating": 8.23,
+    "pass": 111,
     "pass_pct": 96,
     "sh": 2,
     "kp": 1,
-    "duels": 8,
-    "touches": 123,
+    "duels": 10,
+    "touches": 124,
     "int": 1,
-    "clr": 4,
+    "clr": 5,
     "tkl": 2,
     "min": 90,
-    "duels_t": 12,
+    "duels_t": 14,
     "g": 1,
     "sot": 2,
     "side": "home",
@@ -1229,9 +1237,9 @@
    },
    "19979885": {
     "min": 45,
-    "rating": 6.78,
+    "rating": 6.79,
     "pass": 32,
-    "touches": 43,
+    "touches": 42,
     "sh": 3,
     "sot": 1,
     "fouls": 1,
@@ -1243,8 +1251,8 @@
    },
    "37709508": {
     "rating": 6.61,
-    "pass_pct": 92,
-    "pass": 12,
+    "pass_pct": 85,
+    "pass": 13,
     "min": 79,
     "touches": 26,
     "duels": 2,
@@ -1260,7 +1268,7 @@
    "37563550": {
     "rating": 6.7,
     "pass": 30,
-    "pass_pct": 80,
+    "pass_pct": 83,
     "touches": 41,
     "duels": 4,
     "tkl": 2,
@@ -1292,7 +1300,7 @@
     "duels_t": 11,
     "duels": 3,
     "tkl": 2,
-    "rating": 7.47,
+    "rating": 7.45,
     "kp": 4,
     "int": 1,
     "sot": 2,
@@ -1304,7 +1312,7 @@
     "min": 45,
     "pass": 26,
     "pass_pct": 92,
-    "rating": 7.41,
+    "rating": 7.4,
     "sh": 1,
     "touches": 38,
     "fouls": 1,
@@ -1345,7 +1353,7 @@
     "pass_pct": 88,
     "duels": 2,
     "duels_t": 3,
-    "rating": 6.8,
+    "rating": 6.83,
     "int": 1,
     "clr": 1,
     "min": 45,
@@ -1355,10 +1363,10 @@
     "name": "Joël van den Berg"
    },
    "8585": {
-    "rating": 8.03,
-    "pass": 85,
-    "pass_pct": 96,
-    "touches": 91,
+    "rating": 8.04,
+    "pass": 86,
+    "pass_pct": 95,
+    "touches": 92,
     "clr": 2,
     "kp": 2,
     "min": 90,
@@ -1373,13 +1381,13 @@
     "name": "Callum McGregor"
    },
    "37342595": {
-    "rating": 7.08,
-    "pass": 66,
-    "pass_pct": 95,
-    "tkl": 2,
+    "rating": 7.07,
+    "pass": 67,
+    "pass_pct": 96,
+    "tkl": 1,
     "sh": 1,
-    "duels_t": 6,
-    "duels": 5,
+    "duels_t": 5,
+    "duels": 4,
     "min": 58,
     "touches": 70,
     "side": "home",
@@ -1390,7 +1398,7 @@
     "pass": 16,
     "touches": 19,
     "pass_pct": 100,
-    "rating": 7.14,
+    "rating": 7.17,
     "sh": 1,
     "sot": 1,
     "g": 1,
@@ -1405,36 +1413,37 @@
     "duels": 11,
     "duels_t": 14,
     "min": 90,
-    "touches": 107,
+    "touches": 106,
     "sh": 1,
     "sot": 1,
     "clr": 1,
     "int": 1,
     "kp": 2,
-    "pass": 82,
+    "pass": 81,
     "fouls": 1,
     "side": "home",
     "name": "Anthony Ralston"
    },
    "172960": {
-    "rating": 7.8,
-    "pass": 115,
+    "rating": 7.76,
+    "pass": 116,
     "pass_pct": 92,
     "kp": 4,
     "min": 90,
     "clr": 2,
     "sh": 3,
-    "touches": 137,
+    "touches": 138,
     "tkl": 1,
     "duels_t": 2,
     "duels": 2,
+    "bcc": 1,
     "side": "home",
     "name": "Kieran Tierney"
    },
    "37591312": {
     "rating": 6.9,
     "pass": 31,
-    "pass_pct": 52,
+    "pass_pct": 48,
     "saves": 6,
     "touches": 47,
     "min": 90,
@@ -1445,7 +1454,7 @@
     "pass_pct": 92,
     "tkl": 3,
     "pass": 37,
-    "rating": 6.66,
+    "rating": 6.67,
     "duels_t": 13,
     "sh": 2,
     "sot": 2,
@@ -1468,20 +1477,20 @@
     "a": 1,
     "duels": 4,
     "duels_t": 5,
-    "rating": 7.09,
+    "rating": 7.12,
     "fouls": 1,
     "side": "away",
     "name": "Taylor Steven"
    },
    "3574": {
     "rating": 6.48,
-    "fouls": 3,
+    "fouls": 2,
     "duels": 6,
     "pass_pct": 91,
     "pass": 33,
     "tkl": 2,
-    "duels_t": 8,
-    "touches": 45,
+    "duels_t": 7,
+    "touches": 44,
     "min": 90,
     "clr": 1,
     "side": "away",
@@ -1489,17 +1498,19 @@
    },
    "172692": {
     "rating": 5.85,
-    "pass": 9,
-    "pass_pct": 78,
-    "touches": 16,
-    "duels_t": 5,
+    "pass": 11,
+    "pass_pct": 73,
+    "touches": 18,
+    "duels_t": 7,
     "min": 90,
     "int": 2,
+    "fouls": 1,
+    "duels": 1,
     "side": "away",
     "name": "Sam Stanton"
    },
    "9435": {
-    "rating": 5.19,
+    "rating": 5.22,
     "pass_pct": 86,
     "pass": 65,
     "clr": 5,
@@ -1515,12 +1526,12 @@
     "tkl": 2,
     "fouls": 3,
     "pass_pct": 88,
-    "duels": 5,
+    "duels": 4,
     "min": 80,
-    "touches": 38,
+    "touches": 36,
     "clr": 2,
     "sh": 1,
-    "duels_t": 15,
+    "duels_t": 13,
     "side": "away",
     "name": "Kai Fotheringham"
    },
@@ -1547,7 +1558,7 @@
     "rating": 6.46,
     "clr": 1,
     "int": 1,
-    "duels_t": 1,
+    "duels_t": 2,
     "side": "away",
     "name": "Danny Schmidt"
    },
@@ -1602,15 +1613,15 @@
     "name": "Joel Cotterill"
    },
    "28184653": {
-    "rating": 6.74,
+    "rating": 6.75,
     "duels": 6,
     "clr": 2,
     "pass": 24,
     "min": 67,
     "kp": 1,
-    "pass_pct": 79,
-    "duels_t": 14,
-    "touches": 38,
+    "pass_pct": 75,
+    "duels_t": 15,
+    "touches": 39,
     "side": "away",
     "name": "Josh Campbell"
    },
@@ -1623,7 +1634,7 @@
     "duels": 4,
     "tkl": 3,
     "duels_t": 7,
-    "touches": 58,
+    "touches": 59,
     "min": 90,
     "side": "away",
     "name": "Liam Smith"
@@ -2115,5 +2126,5 @@
    }
   ]
  },
- "updated_at": "2026-12-06T19:41:06.116449+00:00"
+ "updated_at": "2026-12-08T00:12:08.518266+00:00"
 }
