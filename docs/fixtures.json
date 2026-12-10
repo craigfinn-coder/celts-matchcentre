@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-05T23:20:43+00:00",
+ "updated": "2026-12-10T21:05:34+00:00",
  "season": "2026/27",
  "team_id": 53,
  "record": {
-  "p": 26,
-  "w": 17,
+  "p": 27,
+  "w": 18,
   "d": 1,
   "l": 8,
-  "gf": 57,
-  "ga": 36
+  "gf": 60,
+  "ga": 38
  },
  "fixtures": [
   {
@@ -834,12 +834,18 @@
    "ha": "A",
    "opp": "Omonia Nicosia",
    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/368.png",
-   "state": "NS",
-   "finished": false,
+   "state": "FT",
+   "finished": true,
    "void": false,
-   "score": null,
-   "half_time": null,
-   "result": null,
+   "score": {
+    "home": 2,
+    "away": 3
+   },
+   "half_time": {
+    "home": 2,
+    "away": 1
+   },
+   "result": "W",
    "tv": []
   },
   {
