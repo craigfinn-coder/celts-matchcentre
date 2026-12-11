@@ -3,18 +3,6 @@
  "state": "NS",
  "next_fixtures": [
   {
-   "id": 19873808,
-   "kickoff_utc": "2026-12-10 17:45:00",
-   "league": "Europa League",
-   "venue": "Neo GSP (Nicosía (Levkosía))",
-   "home": "Omonia Nicosia",
-   "away": "Celtic",
-   "home_id": 368,
-   "away_id": 53,
-   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/368.png",
-   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
-  },
-  {
    "id": 19722715,
    "kickoff_utc": "2026-12-20 12:00:00",
    "league": "Premiership",
@@ -37,6 +25,18 @@
    "away_id": 309,
    "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
    "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png"
+  },
+  {
+   "id": 19722702,
+   "kickoff_utc": "2026-12-30 19:45:00",
+   "league": "Premiership",
+   "venue": "Tannadice Park",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "home_id": 282,
+   "away_id": 53,
+   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
+   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
   }
  ],
  "standings": [
@@ -211,15 +211,15 @@
  ],
  "state_name": "Not started",
  "fixture": {
-  "id": 19873808,
-  "kickoff_utc": "2026-12-10 17:45:00",
-  "league": "Europa League",
-  "venue": "Neo GSP (Nicosía (Levkosía))",
-  "home": "Omonia Nicosia",
+  "id": 19722715,
+  "kickoff_utc": "2026-12-20 12:00:00",
+  "league": "Premiership",
+  "venue": "Pittodrie Stadium",
+  "home": "Aberdeen",
   "away": "Celtic",
-  "home_id": 368,
+  "home_id": 273,
   "away_id": 53,
-  "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/368.png",
+  "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
  },
  "score": {
@@ -245,61 +245,61 @@
   "home": [
    {
     "r": "W",
-    "score": "0-3",
-    "home": "Celje",
-    "away": "Omonia Nicosia",
-    "opp": "Celje",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/1114.png",
-    "date": "2026-10-15",
-    "league": "Europa League",
+    "score": "2-4",
+    "home": "Kilmarnock",
+    "away": "Aberdeen",
+    "opp": "Kilmarnock",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/20/180.png",
+    "date": "2026-11-21",
+    "league": "Premiership",
     "ha": "A"
    },
    {
     "r": "L",
-    "score": "1-4",
-    "home": "Omonia Nicosia",
-    "away": "Benfica",
-    "opp": "Benfica",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/29/605.png",
-    "date": "2026-10-22",
-    "league": "Europa League",
-    "ha": "H"
-   },
-   {
-    "r": "L",
-    "score": "3-1",
-    "home": "NEC Nijmegen",
-    "away": "Omonia Nicosia",
-    "opp": "NEC Nijmegen",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/14/494.png",
-    "date": "2026-11-05",
-    "league": "Europa League",
+    "score": "3-2",
+    "home": "Rangers",
+    "away": "Aberdeen",
+    "opp": "Rangers",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
+    "date": "2026-11-24",
+    "league": "Premiership",
     "ha": "A"
    },
-   {
-    "r": "L",
-    "score": "4-1",
-    "home": "Juventus",
-    "away": "Omonia Nicosia",
-    "opp": "Juventus",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/17/625.png",
-    "date": "2026-11-26",
-    "league": "Europa League",
-    "ha": "A"
-   }
-  ],
-  "away": [
    {
     "r": "W",
-    "score": "4-1",
-    "home": "Celtic",
-    "away": "St. Mirren",
-    "opp": "St. Mirren",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
-    "date": "2026-11-21",
+    "score": "2-0",
+    "home": "Aberdeen",
+    "away": "Dundee",
+    "opp": "Dundee",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
+    "date": "2026-11-28",
     "league": "Premiership",
     "ha": "H"
    },
+   {
+    "r": "L",
+    "score": "4-1",
+    "home": "Hearts",
+    "away": "Aberdeen",
+    "opp": "Hearts",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/314.png",
+    "date": "2026-12-02",
+    "league": "Premiership",
+    "ha": "A"
+   },
+   {
+    "r": "L",
+    "score": "1-2",
+    "home": "Aberdeen",
+    "away": "Dundee United",
+    "opp": "Dundee United",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
+    "date": "2026-12-05",
+    "league": "Premiership",
+    "ha": "H"
+   }
+  ],
+  "away": [
    {
     "r": "W",
     "score": "1-2",
@@ -343,10 +343,77 @@
     "date": "2026-12-05",
     "league": "Premiership",
     "ha": "H"
+   },
+   {
+    "r": "W",
+    "score": "2-3",
+    "home": "Omonia Nicosia",
+    "away": "Celtic",
+    "opp": "Omonia Nicosia",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/368.png",
+    "date": "2026-12-10",
+    "league": "Europa League",
+    "ha": "A"
    }
   ]
  },
- "h2h": [],
+ "h2h": [
+  {
+   "r": "L",
+   "score": "3-0",
+   "home": "Celtic",
+   "away": "Aberdeen",
+   "opp": "Celtic",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "date": "2026-09-02",
+   "league": "Premiership",
+   "ha": "A"
+  },
+  {
+   "r": "L",
+   "score": "1-2",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "opp": "Celtic",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "date": "2026-03-04",
+   "league": "Premiership",
+   "ha": "H"
+  },
+  {
+   "r": "L",
+   "score": "3-1",
+   "home": "Celtic",
+   "away": "Aberdeen",
+   "opp": "Celtic",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "date": "2025-12-21",
+   "league": "Premiership",
+   "ha": "A"
+  },
+  {
+   "r": "L",
+   "score": "0-2",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "opp": "Celtic",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "date": "2025-08-10",
+   "league": "Premiership",
+   "ha": "H"
+  },
+  {
+   "r": "D",
+   "score": "1-1",
+   "home": "Aberdeen",
+   "away": "Celtic",
+   "opp": "Celtic",
+   "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "date": "2025-05-24",
+   "league": "Scottish Cup",
+   "ha": "H"
+  }
+ ],
  "sidelined": {
   "home": [],
   "away": [
@@ -355,14 +422,14 @@
     "type": "Leg Injury",
     "since": "2026-08-10",
     "until": null,
-    "missed": 24
+    "missed": 25
    },
    {
     "player": "Mika Baur",
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
-    "missed": 5
+    "missed": 6
    }
   ]
  },
@@ -511,403 +578,579 @@
   }
  ],
  "info": {
-  "referee": "Mohammed Al Hakim",
   "coaches": {
    "away": "Martin O'Neill",
-   "home": "Henning Berg"
+   "home": "Mario Frick"
+  }
+ },
+ "season_stats": {
+  "label": "Premiership",
+  "home": {
+   "played": 17,
+   "goals_pg": 1.29,
+   "conceded_pg": 1.71,
+   "clean_sheet_pct": 17.65,
+   "btts_pct": 47.06,
+   "possession": 46.29,
+   "corners_pg": 5.53,
+   "fouls_pg": 13.18,
+   "yellows_pg": 2.41,
+   "rating": 6.79
   },
-  "weather": {
-   "temp_c": 14,
-   "desc": "light rain"
-  },
-  "tv": [
-   "HBO Max"
-  ]
+  "away": {
+   "played": 17,
+   "goals_pg": 2.41,
+   "conceded_pg": 0.94,
+   "clean_sheet_pct": 29.41,
+   "btts_pct": 58.82,
+   "possession": 61.12,
+   "corners_pg": 8.82,
+   "fouls_pg": 11.29,
+   "yellows_pg": 1.76,
+   "rating": 7.06
+  }
  },
  "last_match": {
   "fixture": {
-   "id": 19722726,
-   "kickoff_utc": "2026-12-05 15:00:00",
-   "league": "Premiership",
-   "venue": "Celtic Park",
-   "home": "Celtic",
-   "away": "St. Johnstone",
-   "home_id": 53,
-   "away_id": 734,
-   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png"
+   "id": 19873808,
+   "kickoff_utc": "2026-12-10 17:45:00",
+   "league": "Europa League",
+   "venue": "Neo GSP (Nicosía (Levkosía))",
+   "home": "Omonia Nicosia",
+   "away": "Celtic",
+   "home_id": 368,
+   "away_id": 53,
+   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/16/368.png",
+   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png"
   },
   "state": "FT",
   "score": {
-   "home": 5,
-   "away": 1
+   "home": 2,
+   "away": 3
   },
   "half_time": {
-   "home": 0,
-   "away": 0
+   "home": 2,
+   "away": 1
   },
   "events": [
    {
-    "id": 158886624,
-    "minute": 46,
+    "id": 158937910,
+    "minute": 11,
     "extra": null,
-    "type": "Substitution",
+    "type": "Goal",
     "side": "home",
-    "team": "Celtic",
-    "player": "Alex Oxlade-Chamberlain",
-    "related": "Luke McCowan",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158886625,
-    "minute": 46,
-    "extra": null,
-    "type": "Substitution",
-    "side": "home",
-    "team": "Celtic",
-    "player": "Benjamin Nygren",
-    "related": "Joël van den Berg",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158886989,
-    "minute": 53,
-    "extra": null,
-    "type": "Own Goal",
-    "side": "home",
-    "team": "Celtic",
-    "player": "Matthew Foulds",
+    "team": "Omonia Nicosia",
+    "player": "Muamer Tankovic",
     "related": null,
     "result": "1-0",
-    "info": "Own Goal"
+    "info": "Right foot shot"
    },
    {
-    "id": 158887339,
-    "minute": 58,
-    "extra": null,
-    "type": "Penalty",
-    "side": "home",
-    "team": "Celtic",
-    "player": "Camilo Durán",
-    "related": null,
-    "result": "2-0",
-    "info": "Penalty"
-   },
-   {
-    "id": 158887491,
-    "minute": 58,
-    "extra": null,
-    "type": "Substitution",
-    "side": "home",
-    "team": "Celtic",
-    "player": "Auston Trusty",
-    "related": "Dane Murray",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158887946,
-    "minute": 66,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "St. Johnstone",
-    "player": "Taylor Steven",
-    "related": "Matty Todd",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158887971,
-    "minute": 66,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "St. Johnstone",
-    "player": "Logan Chalmers",
-    "related": "Joel Cotterill",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158887972,
-    "minute": 67,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "St. Johnstone",
-    "player": "Danny Schmidt",
-    "related": "Josh Campbell",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158888029,
-    "minute": 67,
+    "id": 158938053,
+    "minute": 23,
     "extra": null,
     "type": "Goal",
     "side": "away",
-    "team": "St. Johnstone",
-    "player": "Enes Alic",
-    "related": "Taylor Steven",
+    "team": "Celtic",
+    "player": "Camilo Durán",
+    "related": "Benjamin Nygren",
+    "result": "1-1",
+    "info": "Left foot shot"
+   },
+   {
+    "id": 158938055,
+    "minute": 23,
+    "extra": null,
+    "type": "Yellowcard",
+    "side": "home",
+    "team": "Omonia Nicosia",
+    "player": "Jure Balkovec",
+    "related": null,
+    "result": null,
+    "info": "Argument"
+   },
+   {
+    "id": 158938259,
+    "minute": 34,
+    "extra": null,
+    "type": "Goal",
+    "side": "home",
+    "team": "Omonia Nicosia",
+    "player": "Ewandro Costa",
+    "related": null,
     "result": "2-1",
     "info": "Left foot shot"
    },
    {
-    "id": 158888490,
-    "minute": 74,
+    "id": 158938339,
+    "minute": 39,
+    "extra": null,
+    "type": "Yellowcard",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Camilo Durán",
+    "related": null,
+    "result": null,
+    "info": "Foul"
+   },
+   {
+    "id": 158938607,
+    "minute": 48,
+    "extra": null,
+    "type": "Goal",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Hyun-jun Yang",
+    "related": "Kieran Tierney",
+    "result": "2-2",
+    "info": "Header"
+   },
+   {
+    "id": 158938942,
+    "minute": 67,
     "extra": null,
     "type": "Substitution",
-    "side": "home",
+    "side": "away",
     "team": "Celtic",
-    "player": "James Forrest",
-    "related": "Hyun-jun Yang",
+    "player": "Sebastian Tounekti",
+    "related": "Jota",
     "result": null,
     "info": null
    },
    {
-    "id": 158888510,
-    "minute": 74,
+    "id": 158938943,
+    "minute": 68,
     "extra": null,
-    "type": "Goal",
-    "side": "home",
+    "type": "Substitution",
+    "side": "away",
     "team": "Celtic",
-    "player": "Liam Scales",
+    "player": "Oliver Sørensen",
     "related": "Alex Oxlade-Chamberlain",
-    "result": "3-1",
-    "info": "Header"
+    "result": null,
+    "info": null
    },
    {
-    "id": 158888919,
-    "minute": 79,
+    "id": 158939092,
+    "minute": 74,
     "extra": null,
     "type": "Substitution",
     "side": "home",
+    "team": "Omonia Nicosia",
+    "player": "Angelos Neophytou",
+    "related": "Muamer Tankovic",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158939093,
+    "minute": 74,
+    "extra": null,
+    "type": "Substitution",
+    "side": "home",
+    "team": "Omonia Nicosia",
+    "player": "Andronikos Kakoullis",
+    "related": "Loïs Diony",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158939140,
+    "minute": 77,
+    "extra": null,
+    "type": "Substitution",
+    "side": "home",
+    "team": "Omonia Nicosia",
+    "player": "Mihlali Mayambela",
+    "related": "Jaden Montnor",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158939177,
+    "minute": 79,
+    "extra": null,
+    "type": "Substitution",
+    "side": "away",
     "team": "Celtic",
-    "player": "Shumaira Mheuka",
+    "player": "Luke McCowan",
+    "related": "Benjamin Nygren",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158939178,
+    "minute": 79,
+    "extra": null,
+    "type": "Substitution",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Auston Trusty",
+    "related": "Kieran Tierney",
+    "result": null,
+    "info": null
+   },
+   {
+    "id": 158939262,
+    "minute": 82,
+    "extra": null,
+    "type": "Substitution",
+    "side": "away",
+    "team": "Celtic",
+    "player": "Kasper Høgh",
     "related": "Camilo Durán",
     "result": null,
     "info": null
    },
    {
-    "id": 158888920,
-    "minute": 80,
-    "extra": null,
-    "type": "Substitution",
-    "side": "away",
-    "team": "St. Johnstone",
-    "player": "Macaulay Tait",
-    "related": "Kai Fotheringham",
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158889239,
-    "minute": 83,
-    "extra": null,
-    "type": "VAR",
-    "side": "home",
-    "team": "Celtic",
-    "player": "James Forrest",
-    "related": null,
-    "result": null,
-    "info": null
-   },
-   {
-    "id": 158889238,
-    "minute": 85,
+    "id": 158939380,
+    "minute": 89,
     "extra": null,
     "type": "Penalty",
-    "side": "home",
+    "side": "away",
     "team": "Celtic",
-    "player": "James Forrest",
+    "player": "Kasper Høgh",
     "related": null,
-    "result": "4-1",
+    "result": "2-3",
     "info": "Penalty"
-   },
-   {
-    "id": 158889565,
-    "minute": 90,
-    "extra": null,
-    "type": "Goal",
-    "side": "home",
-    "team": "Celtic",
-    "player": "Callum McGregor",
-    "related": null,
-    "result": "5-1",
-    "info": "Left foot shot"
    }
   ],
   "stats": {
    "Corners": {
-    "home": 12,
-    "away": 2
+    "home": 6,
+    "away": 7
    },
    "Shots Off Target": {
-    "home": 12,
-    "away": 2
+    "home": 9,
+    "away": 4
    },
    "Shots Total": {
-    "home": 26,
-    "away": 5
+    "home": 20,
+    "away": 18
    },
    "Attacks": {
-    "home": 140,
-    "away": 64
+    "home": 104,
+    "away": 122
    },
    "Dangerous Attacks": {
-    "home": 108,
-    "away": 19
+    "home": 44,
+    "away": 52
    },
    "Ball Possession %": {
-    "home": 68,
-    "away": 32
+    "home": 46,
+    "away": 54
    },
    "Ball Safe": {
-    "home": 74,
-    "away": 97
+    "home": 119,
+    "away": 115
    },
    "Penalties": {
-    "home": 2,
-    "away": 0
-   },
-   "Shots Insidebox": {
-    "home": 18,
-    "away": 2
-   },
-   "Shots Outsidebox": {
-    "home": 8,
-    "away": 3
-   },
-   "Goals": {
-    "home": 5,
+    "home": 0,
     "away": 1
    },
-   "Goal Kicks": {
-    "home": 2,
-    "away": 15
+   "Shots Insidebox": {
+    "home": 16,
+    "away": 10
    },
-   "Goal Attempts": {
-    "home": 21,
+   "Shots Outsidebox": {
+    "home": 4,
+    "away": 8
+   },
+   "Offsides": {
+    "home": 1,
+    "away": 2
+   },
+   "Goals": {
+    "home": 2,
     "away": 3
    },
+   "Goal Kicks": {
+    "home": 6,
+    "away": 8
+   },
+   "Goal Attempts": {
+    "home": 13,
+    "away": 16
+   },
    "Free Kicks": {
-    "home": 7,
-    "away": 11
+    "home": 11,
+    "away": 3
    },
    "Fouls": {
-    "home": 11,
-    "away": 9
+    "home": 4,
+    "away": 11
    },
    "Saves": {
-    "home": 1,
+    "home": 4,
     "away": 6
    },
    "Shots Blocked": {
-    "home": 4,
-    "away": 1
+    "home": 3,
+    "away": 6
    },
    "Substitutions": {
-    "home": 5,
-    "away": 4
+    "home": 3,
+    "away": 5
    },
    "Throwins": {
-    "home": 12,
-    "away": 12
+    "home": 19,
+    "away": 18
    },
    "Long Passes": {
-    "home": 15,
-    "away": 61
+    "home": 46,
+    "away": 40
    },
    "Hit Woodwork": {
     "home": 1,
-    "away": 0
+    "away": 1
    },
    "Successful Headers": {
-    "home": 21,
-    "away": 7
+    "home": 8,
+    "away": 9
    },
    "Tackles": {
-    "home": 12,
-    "away": 17
+    "home": 20,
+    "away": 16
    },
    "Assists": {
+    "home": 0,
+    "away": 2
+   },
+   "Passes": {
+    "home": 497,
+    "away": 579
+   },
+   "Successful Passes": {
+    "home": 413,
+    "away": 505
+   },
+   "Successful Passes Percentage": {
+    "home": 83,
+    "away": 87
+   },
+   "Yellowcards": {
     "home": 1,
     "away": 1
    },
-   "Passes": {
-    "home": 766,
-    "away": 371
-   },
-   "Successful Passes": {
-    "home": 707,
-    "away": 308
-   },
-   "Successful Passes Percentage": {
-    "home": 92,
-    "away": 83
-   },
    "Shots On Target": {
-    "home": 10,
-    "away": 2
+    "home": 8,
+    "away": 8
    },
    "Total Crosses": {
-    "home": 35,
-    "away": 9
+    "home": 14,
+    "away": 23
    },
    "Accurate Crosses": {
-    "home": 7,
-    "away": 1
+    "home": 2,
+    "away": 3
    },
    "Interceptions": {
-    "home": 4,
-    "away": 9
+    "home": 15,
+    "away": 11
    },
    "Duels Won": {
-    "home": 47,
-    "away": 43
+    "home": 45,
+    "away": 38
    },
    "Dribble Attempts": {
-    "home": 14,
-    "away": 15
+    "home": 18,
+    "away": 18
    },
    "Successful Dribbles": {
-    "home": 6,
+    "home": 7,
     "away": 9
    },
    "Key Passes": {
-    "home": 19,
-    "away": 3
+    "home": 13,
+    "away": 14
    },
    "Big Chances Created": {
-    "home": 4,
-    "away": 0
+    "home": 5,
+    "away": 5
    },
    "Big Chances Missed": {
-    "home": 1,
-    "away": 0
+    "home": 4,
+    "away": 2
    },
    "Successful Dribbles Percentage": {
-    "home": 43,
-    "away": 60
+    "home": 39,
+    "away": 50
    },
    "Successful Long Passes": {
-    "home": 7,
-    "away": 22
+    "home": 25,
+    "away": 19
    },
    "Successful Long Passes Percentage": {
-    "home": 47,
-    "away": 36
+    "home": 54,
+    "away": 48
    },
    "Tackles Won": {
-    "home": 8,
-    "away": 7
+    "home": 10,
+    "away": 14
    }
   },
   "lineups": {
    "home": {
+    "xi": [
+     {
+      "name": "Fabiano",
+      "num": 40,
+      "pos": 1,
+      "field": "1:1",
+      "id": 158972
+     },
+     {
+      "name": "Jean-Kévin Duverne",
+      "num": 93,
+      "pos": 2,
+      "field": "2:1",
+      "id": 99173
+     },
+     {
+      "name": "Senou Coulibaly",
+      "num": 5,
+      "pos": 3,
+      "field": "2:2",
+      "id": 3179630
+     },
+     {
+      "name": "Jure Balkovec",
+      "num": 29,
+      "pos": 4,
+      "field": "2:3",
+      "id": 183013
+     },
+     {
+      "name": "Loïc Nego",
+      "num": 77,
+      "pos": 5,
+      "field": "2:4",
+      "id": 6170
+     },
+     {
+      "name": "Panagiotis Andreou",
+      "num": 74,
+      "pos": 6,
+      "field": "3:1",
+      "id": 37658163
+     },
+     {
+      "name": "Mateo Maric",
+      "num": 14,
+      "pos": 7,
+      "field": "3:2",
+      "id": 10275577
+     },
+     {
+      "name": "Ewandro Costa",
+      "num": 11,
+      "pos": 8,
+      "field": "4:1",
+      "id": 129826
+     },
+     {
+      "name": "Muamer Tankovic",
+      "num": 22,
+      "pos": 9,
+      "field": "4:2",
+      "id": 4447
+     },
+     {
+      "name": "Jaden Montnor",
+      "num": 7,
+      "pos": 10,
+      "field": "4:3",
+      "id": 37607780
+     },
+     {
+      "name": "Loïs Diony",
+      "num": 99,
+      "pos": 11,
+      "field": "5:1",
+      "id": 96663
+     }
+    ],
+    "bench": [
+     {
+      "name": "Thomas Kaminski",
+      "num": 1,
+      "pos": null,
+      "field": null,
+      "id": 61107
+     },
+     {
+      "name": "Andronikos Kakoullis",
+      "num": 9,
+      "pos": null,
+      "field": null,
+      "id": 16488049
+     },
+     {
+      "name": "Mihlali Mayambela",
+      "num": 21,
+      "pos": null,
+      "field": null,
+      "id": 191284
+     },
+     {
+      "name": "Stefan Simic",
+      "num": 27,
+      "pos": null,
+      "field": null,
+      "id": 62976
+     },
+     {
+      "name": "Pantelis Michael",
+      "num": 78,
+      "pos": null,
+      "field": null,
+      "id": 37735860
+     },
+     {
+      "name": "Angelos Neophytou",
+      "num": 85,
+      "pos": null,
+      "field": null,
+      "id": 37601740
+     },
+     {
+      "name": "Vladimiros Savva",
+      "num": 87,
+      "pos": null,
+      "field": null,
+      "id": 37788056
+     },
+     {
+      "name": "Christos Konstantinidis",
+      "num": 90,
+      "pos": null,
+      "field": null,
+      "id": 37788042
+     },
+     {
+      "name": "Panagiotis Christoforou",
+      "num": 92,
+      "pos": null,
+      "field": null,
+      "id": 38219444
+     },
+     {
+      "name": "Theos Ignatios Kazakeos",
+      "num": 94,
+      "pos": null,
+      "field": null,
+      "id": 38228422
+     },
+     {
+      "name": "Athos Kounounis",
+      "num": 96,
+      "pos": null,
+      "field": null,
+      "id": 38228413
+     }
+    ],
+    "formation": "4-2-3-1"
+   },
+   "away": {
     "xi": [
      {
       "name": "Sam Johnstone",
@@ -917,67 +1160,67 @@
       "id": 1008
      },
      {
-      "name": "Anthony Ralston",
-      "num": 56,
+      "name": "Colby Donovan",
+      "num": 51,
       "pos": 2,
-      "field": "2:1",
-      "id": 173129
+      "field": "2:4",
+      "id": 37732189
      },
      {
-      "name": "Dane Murray",
-      "num": 47,
+      "name": "Cameron Carter-Vickers",
+      "num": 20,
       "pos": 3,
-      "field": "2:2",
-      "id": 37342595
+      "field": "2:3",
+      "id": 1712
      },
      {
       "name": "Liam Scales",
       "num": 5,
       "pos": 4,
-      "field": "2:3",
+      "field": "2:2",
       "id": 123659
      },
      {
       "name": "Kieran Tierney",
       "num": 63,
       "pos": 5,
-      "field": "2:4",
+      "field": "2:1",
       "id": 172960
      },
      {
       "name": "Callum McGregor",
       "num": 42,
       "pos": 6,
-      "field": "3:1",
+      "field": "3:2",
       "id": 8585
      },
      {
-      "name": "Joël van den Berg",
-      "num": 35,
+      "name": "Alex Oxlade-Chamberlain",
+      "num": 21,
       "pos": 7,
-      "field": "3:2",
-      "id": 37709264
+      "field": "3:1",
+      "id": 850
      },
      {
       "name": "Hyun-jun Yang",
       "num": 13,
       "pos": 8,
-      "field": "4:1",
+      "field": "4:3",
       "id": 37563550
      },
      {
-      "name": "Luke McCowan",
-      "num": 14,
+      "name": "Benjamin Nygren",
+      "num": 8,
       "pos": 9,
       "field": "4:2",
-      "id": 1548366
+      "id": 19979885
      },
      {
-      "name": "Sebastian Tounekti",
-      "num": 17,
+      "name": "Jota",
+      "num": 7,
       "pos": 10,
-      "field": "4:3",
-      "id": 15169863
+      "field": "4:1",
+      "id": 163711
      },
      {
       "name": "Camilo Durán",
@@ -996,6 +1239,13 @@
       "id": 529045
      },
      {
+      "name": "Jordan Lotomba",
+      "num": 3,
+      "pos": null,
+      "field": null,
+      "id": 198116
+     },
+     {
       "name": "Auston Trusty",
       "num": 6,
       "pos": null,
@@ -1003,39 +1253,53 @@
       "id": 262280
      },
      {
-      "name": "Jota",
-      "num": 7,
+      "name": "Kasper Høgh",
+      "num": 9,
       "pos": null,
       "field": null,
-      "id": 163711
+      "id": 15061513
      },
      {
-      "name": "Benjamin Nygren",
-      "num": 8,
+      "name": "Luke McCowan",
+      "num": 14,
       "pos": null,
       "field": null,
-      "id": 19979885
+      "id": 1548366
      },
      {
-      "name": "Landon Emenalo",
-      "num": 12,
+      "name": "Sebastian Tounekti",
+      "num": 17,
       "pos": null,
       "field": null,
-      "id": 37721324
+      "id": 15169863
      },
      {
-      "name": "Alex Oxlade-Chamberlain",
-      "num": 21,
+      "name": "Oliver Sørensen",
+      "num": 18,
       "pos": null,
       "field": null,
-      "id": 850
+      "id": 23698076
      },
      {
-      "name": "Shumaira Mheuka",
-      "num": 29,
+      "name": "Haissem Hassan",
+      "num": 23,
       "pos": null,
       "field": null,
-      "id": 37714106
+      "id": 18584306
+     },
+     {
+      "name": "Sean McArdle",
+      "num": 33,
+      "pos": null,
+      "field": null,
+      "id": 37723147
+     },
+     {
+      "name": "Dane Murray",
+      "num": 47,
+      "pos": null,
+      "field": null,
+      "id": 37342595
      },
      {
       "name": "James Forrest",
@@ -1045,1087 +1309,1159 @@
       "id": 172104
      },
      {
-      "name": "Colby Donovan",
-      "num": 51,
+      "name": "Anthony Ralston",
+      "num": 56,
       "pos": null,
       "field": null,
-      "id": 37732189
+      "id": 173129
      }
     ],
     "formation": "4-2-3-1"
-   },
-   "away": {
-    "xi": [
-     {
-      "name": "Toby Steward",
-      "num": 1,
-      "pos": 1,
-      "field": "1:1",
-      "id": 37591312
-     },
-     {
-      "name": "Matty Todd",
-      "num": 26,
-      "pos": 2,
-      "field": "2:5",
-      "id": 20336217
-     },
-     {
-      "name": "Liam Smith",
-      "num": 33,
-      "pos": 3,
-      "field": "2:4",
-      "id": 172895
-     },
-     {
-      "name": "Danny Finlayson",
-      "num": 19,
-      "pos": 4,
-      "field": "2:3",
-      "id": 3187720
-     },
-     {
-      "name": "Matthew Foulds",
-      "num": 14,
-      "pos": 5,
-      "field": "2:2",
-      "id": 9435
-     },
-     {
-      "name": "Enes Alic",
-      "num": 2,
-      "pos": 6,
-      "field": "2:1",
-      "id": 37529443
-     },
-     {
-      "name": "Joel Cotterill",
-      "num": 30,
-      "pos": 7,
-      "field": "3:3",
-      "id": 37373575
-     },
-     {
-      "name": "J. Holt",
-      "num": 8,
-      "pos": 8,
-      "field": "3:2",
-      "id": 3574
-     },
-     {
-      "name": "Sam Stanton",
-      "num": 11,
-      "pos": 9,
-      "field": "3:1",
-      "id": 172692
-     },
-     {
-      "name": "Josh Campbell",
-      "num": 32,
-      "pos": 10,
-      "field": "4:2",
-      "id": 28184653
-     },
-     {
-      "name": "Kai Fotheringham",
-      "num": 18,
-      "pos": 11,
-      "field": "4:1",
-      "id": 37540836
-     }
-    ],
-    "bench": [
-     {
-      "name": "C. Diabate",
-      "num": 3,
-      "pos": null,
-      "field": null,
-      "id": 37330644
-     },
-     {
-      "name": "B. Mikulić",
-      "num": 6,
-      "pos": null,
-      "field": null,
-      "id": 74054
-     },
-     {
-      "name": "Taylor Steven",
-      "num": 7,
-      "pos": null,
-      "field": null,
-      "id": 37580310
-     },
-     {
-      "name": "Ross Sinclair",
-      "num": 20,
-      "pos": null,
-      "field": null,
-      "id": 378926
-     },
-     {
-      "name": "Danny Schmidt",
-      "num": 22,
-      "pos": null,
-      "field": null,
-      "id": 37354884
-     },
-     {
-      "name": "Logan Chalmers",
-      "num": 23,
-      "pos": null,
-      "field": null,
-      "id": 1872658
-     },
-     {
-      "name": "Macaulay Tait",
-      "num": 25,
-      "pos": null,
-      "field": null,
-      "id": 37590367
-     },
-     {
-      "name": "Reece McAlear",
-      "num": 42,
-      "pos": null,
-      "field": null,
-      "id": 24817504
-     },
-     {
-      "name": "R. Paton",
-      "num": 99,
-      "pos": null,
-      "field": null,
-      "id": 3169882
-     }
-    ],
-    "formation": "5-3-2"
    }
   },
   "lineups_confirmed": true,
   "player_stats": {
    "123659": {
-    "rating": 8.23,
-    "pass": 111,
-    "pass_pct": 96,
-    "sh": 2,
-    "kp": 1,
-    "duels": 10,
-    "touches": 124,
-    "int": 1,
-    "clr": 5,
-    "tkl": 2,
     "min": 90,
-    "duels_t": 14,
-    "g": 1,
-    "sot": 2,
-    "side": "home",
+    "touches": 64,
+    "clr": 7,
+    "pass": 46,
+    "pass_pct": 91,
+    "int": 3,
+    "rating": 7.12,
+    "sh": 2,
+    "duels_t": 10,
+    "duels": 5,
+    "fouls": 3,
+    "sot": 1,
+    "tkl": 1,
+    "side": "away",
     "name": "Liam Scales"
    },
    "262280": {
-    "min": 32,
-    "rating": 6.69,
-    "clr": 2,
-    "pass_pct": 96,
-    "pass": 24,
-    "duels": 4,
-    "touches": 29,
-    "duels_t": 4,
-    "tkl": 1,
-    "sh": 1,
-    "side": "home",
+    "min": 11,
+    "rating": 6.46,
+    "pass": 10,
+    "touches": 12,
+    "pass_pct": 100,
+    "fouls": 1,
+    "duels_t": 1,
+    "clr": 1,
+    "side": "away",
     "name": "Auston Trusty"
    },
-   "19979885": {
-    "min": 45,
-    "rating": 6.42,
+   "163711": {
+    "rating": 6.68,
+    "min": 67,
+    "touches": 54,
+    "duels": 3,
+    "duels_t": 9,
     "pass": 32,
-    "touches": 42,
+    "pass_pct": 78,
     "sh": 3,
-    "sot": 1,
-    "fouls": 1,
-    "pass_pct": 84,
-    "duels_t": 3,
-    "clr": 1,
-    "side": "home",
+    "sot": 2,
+    "int": 1,
+    "side": "away",
+    "name": "Jota"
+   },
+   "19979885": {
+    "rating": 7.54,
+    "min": 79,
+    "pass": 55,
+    "touches": 70,
+    "duels_t": 5,
+    "bcc": 2,
+    "a": 1,
+    "kp": 6,
+    "tkl": 1,
+    "duels": 2,
+    "pass_pct": 87,
+    "side": "away",
     "name": "Benjamin Nygren"
    },
-   "37709508": {
-    "rating": 6.61,
-    "pass_pct": 85,
-    "pass": 13,
-    "min": 79,
-    "touches": 26,
-    "duels": 2,
-    "sh": 2,
+   "15061513": {
     "g": 1,
-    "sot": 1,
-    "duels_t": 11,
+    "min": 8,
+    "pass": 1,
+    "pass_pct": 100,
+    "rating": 7.3,
+    "tkl": 1,
+    "touches": 4,
+    "duels": 1,
+    "duels_t": 2,
     "fouls": 1,
+    "sh": 2,
+    "sot": 1,
+    "side": "away",
+    "name": "Kasper Høgh"
+   },
+   "37709508": {
+    "min": 82,
+    "rating": 7.08,
+    "touches": 29,
+    "duels_t": 10,
+    "pass": 17,
+    "pass_pct": 88,
+    "g": 1,
+    "sh": 3,
+    "sot": 2,
     "kp": 1,
-    "side": "home",
+    "fouls": 1,
+    "yc": 1,
+    "duels": 2,
+    "side": "away",
     "name": "Camilo Durán"
    },
    "37563550": {
-    "rating": 6.72,
-    "pass": 30,
-    "pass_pct": 83,
-    "touches": 41,
-    "duels": 4,
-    "tkl": 2,
-    "duels_t": 9,
-    "kp": 2,
-    "min": 74,
-    "side": "home",
+    "pass": 50,
+    "touches": 68,
+    "pass_pct": 84,
+    "duels_t": 11,
+    "min": 90,
+    "duels": 6,
+    "sh": 3,
+    "rating": 8.01,
+    "fouls": 1,
+    "g": 1,
+    "sot": 1,
+    "kp": 1,
+    "int": 1,
+    "tkl": 1,
+    "side": "away",
     "name": "Hyun-jun Yang"
    },
    "1548366": {
-    "pass": 32,
-    "pass_pct": 81,
-    "rating": 6.58,
-    "fouls": 5,
-    "duels_t": 7,
+    "min": 11,
+    "tkl": 1,
+    "duels_t": 1,
+    "pass_pct": 75,
+    "pass": 12,
+    "touches": 13,
+    "rating": 6.66,
     "duels": 1,
-    "min": 45,
-    "sh": 2,
-    "touches": 40,
-    "side": "home",
+    "side": "away",
     "name": "Luke McCowan"
    },
    "15169863": {
-    "pass": 58,
-    "pass_pct": 91,
-    "sh": 6,
-    "min": 90,
-    "touches": 81,
-    "duels_t": 11,
-    "duels": 3,
-    "tkl": 2,
-    "rating": 7.45,
-    "kp": 4,
-    "int": 1,
-    "sot": 2,
-    "fouls": 1,
-    "side": "home",
+    "duels_t": 1,
+    "min": 23,
+    "pass": 10,
+    "touches": 16,
+    "pass_pct": 90,
+    "rating": 6.4,
+    "side": "away",
     "name": "Sebastian Tounekti"
    },
-   "850": {
-    "min": 45,
-    "pass": 26,
-    "pass_pct": 92,
-    "rating": 7.4,
-    "sh": 1,
-    "touches": 38,
-    "fouls": 1,
-    "duels_t": 4,
+   "23698076": {
+    "min": 22,
+    "pass": 8,
+    "touches": 15,
+    "pass_pct": 87,
     "duels": 2,
-    "kp": 3,
-    "bcc": 1,
-    "a": 1,
-    "side": "home",
+    "duels_t": 4,
+    "rating": 6.46,
+    "tkl": 1,
+    "side": "away",
+    "name": "Oliver Sørensen"
+   },
+   "1712": {
+    "min": 90,
+    "rating": 7.04,
+    "clr": 9,
+    "touches": 100,
+    "pass_pct": 87,
+    "pass": 84,
+    "kp": 1,
+    "tkl": 3,
+    "fouls": 1,
+    "duels": 4,
+    "duels_t": 5,
+    "side": "away",
+    "name": "Cameron Carter-Vickers"
+   },
+   "850": {
+    "min": 68,
+    "rating": 6.6,
+    "touches": 44,
+    "pass_pct": 81,
+    "pass": 31,
+    "duels_t": 6,
+    "kp": 2,
+    "duels": 2,
+    "sh": 2,
+    "fouls": 1,
+    "int": 1,
+    "side": "away",
     "name": "Alex Oxlade-Chamberlain"
    },
    "1008": {
-    "rating": 6.81,
-    "pass": 38,
-    "pass_pct": 97,
-    "clr": 1,
-    "saves": 1,
-    "touches": 46,
+    "rating": 7.07,
+    "pass": 37,
+    "pass_pct": 81,
+    "touches": 51,
+    "saves": 6,
     "min": 90,
-    "side": "home",
+    "clr": 2,
+    "duels_t": 1,
+    "side": "away",
     "name": "Sam Johnstone"
    },
-   "37714106": {
-    "min": 11,
-    "rating": 6.71,
-    "duels_t": 1,
-    "touches": 4,
-    "pass": 2,
-    "duels": 1,
+   "8585": {
+    "min": 90,
+    "rating": 6.89,
+    "pass": 90,
+    "touches": 92,
+    "pass_pct": 93,
     "sot": 1,
     "sh": 1,
-    "pass_pct": 50,
-    "side": "home",
-    "name": "Shumaira Mheuka"
-   },
-   "37709264": {
-    "pass": 34,
-    "pass_pct": 88,
-    "duels": 2,
-    "duels_t": 3,
-    "rating": 6.83,
-    "int": 1,
     "clr": 1,
-    "min": 45,
-    "kp": 1,
-    "touches": 43,
-    "side": "home",
-    "name": "Joël van den Berg"
-   },
-   "8585": {
-    "rating": 8.03,
-    "pass": 86,
-    "pass_pct": 95,
-    "touches": 92,
-    "clr": 2,
-    "kp": 2,
-    "min": 90,
-    "tkl": 1,
-    "duels_t": 2,
-    "duels": 1,
     "fouls": 1,
-    "sh": 2,
-    "g": 1,
-    "sot": 1,
-    "side": "home",
+    "duels_t": 1,
+    "side": "away",
     "name": "Callum McGregor"
    },
-   "37342595": {
-    "rating": 7.02,
-    "pass": 67,
-    "pass_pct": 96,
-    "tkl": 1,
-    "sh": 1,
-    "duels_t": 5,
-    "duels": 4,
-    "min": 58,
-    "touches": 70,
-    "side": "home",
-    "name": "Dane Murray"
-   },
-   "172104": {
-    "min": 16,
-    "pass": 16,
-    "touches": 19,
-    "pass_pct": 100,
-    "rating": 7.17,
-    "sh": 1,
-    "sot": 1,
-    "g": 1,
-    "kp": 1,
-    "side": "home",
-    "name": "James Forrest"
-   },
-   "173129": {
-    "rating": 7.8,
-    "tkl": 2,
-    "pass_pct": 91,
-    "duels": 11,
-    "duels_t": 14,
+   "37732189": {
     "min": 90,
-    "touches": 106,
-    "sh": 1,
-    "sot": 1,
-    "clr": 1,
-    "int": 1,
-    "kp": 2,
-    "pass": 81,
+    "touches": 78,
+    "pass_pct": 93,
+    "int": 4,
+    "clr": 5,
+    "pass": 45,
+    "rating": 7.2,
+    "duels_t": 11,
     "fouls": 1,
-    "side": "home",
-    "name": "Anthony Ralston"
+    "tkl": 5,
+    "duels": 6,
+    "kp": 1,
+    "bcc": 1,
+    "side": "away",
+    "name": "Colby Donovan"
    },
    "172960": {
-    "rating": 7.92,
-    "pass": 116,
-    "pass_pct": 92,
-    "kp": 4,
-    "min": 90,
-    "clr": 2,
-    "sh": 3,
-    "touches": 138,
-    "tkl": 1,
-    "duels_t": 2,
-    "duels": 2,
+    "rating": 7.49,
+    "pass": 51,
+    "min": 79,
+    "touches": 78,
+    "int": 1,
+    "pass_pct": 84,
+    "duels_t": 5,
+    "tkl": 2,
+    "duels": 4,
+    "clr": 5,
+    "sh": 2,
+    "a": 1,
+    "kp": 2,
     "bcc": 1,
-    "side": "home",
+    "side": "away",
     "name": "Kieran Tierney"
    },
-   "37591312": {
-    "rating": 6.83,
-    "pass": 31,
-    "pass_pct": 48,
-    "saves": 6,
-    "touches": 47,
-    "min": 90,
-    "side": "away",
-    "name": "Toby Steward"
-   },
-   "37529443": {
-    "pass_pct": 92,
-    "tkl": 3,
-    "pass": 37,
-    "rating": 6.66,
-    "duels_t": 13,
-    "sh": 2,
-    "sot": 2,
-    "clr": 4,
-    "kp": 1,
-    "duels": 6,
-    "touches": 66,
-    "g": 1,
-    "min": 90,
-    "fouls": 1,
-    "side": "away",
-    "name": "Enes Alic"
-   },
-   "37580310": {
-    "min": 24,
-    "pass": 19,
-    "pass_pct": 79,
-    "touches": 27,
-    "kp": 1,
-    "a": 1,
+   "3179630": {
+    "rating": 6.51,
+    "pass": 73,
+    "pass_pct": 96,
+    "touches": 87,
     "duels": 4,
-    "duels_t": 5,
-    "rating": 7.12,
-    "fouls": 1,
-    "side": "away",
-    "name": "Taylor Steven"
-   },
-   "3574": {
-    "rating": 6.55,
-    "fouls": 2,
-    "duels": 6,
-    "pass_pct": 91,
-    "pass": 33,
-    "tkl": 2,
-    "duels_t": 7,
-    "touches": 44,
-    "min": 90,
-    "clr": 1,
-    "side": "away",
-    "name": "J. Holt"
-   },
-   "172692": {
-    "rating": 5.88,
-    "pass": 11,
-    "pass_pct": 73,
-    "touches": 18,
-    "duels_t": 7,
-    "min": 90,
-    "int": 2,
-    "fouls": 1,
-    "duels": 1,
-    "side": "away",
-    "name": "Sam Stanton"
-   },
-   "9435": {
-    "rating": 5.22,
-    "pass_pct": 86,
-    "pass": 65,
-    "clr": 5,
-    "min": 90,
-    "touches": 72,
-    "fouls": 1,
-    "side": "away",
-    "name": "Matthew Foulds"
-   },
-   "37540836": {
-    "rating": 6.25,
-    "pass": 17,
-    "tkl": 2,
-    "fouls": 3,
-    "pass_pct": 88,
-    "duels": 4,
-    "min": 80,
-    "touches": 36,
-    "clr": 2,
-    "sh": 1,
-    "duels_t": 13,
-    "side": "away",
-    "name": "Kai Fotheringham"
-   },
-   "3187720": {
-    "rating": 5.47,
-    "pass": 39,
-    "tkl": 2,
-    "pass_pct": 79,
-    "duels_t": 5,
-    "touches": 57,
-    "clr": 11,
-    "duels": 3,
-    "int": 1,
-    "min": 90,
-    "side": "away",
-    "name": "Danny Finlayson"
-   },
-   "37354884": {
-    "sh": 1,
-    "min": 23,
-    "pass_pct": 87,
-    "touches": 14,
-    "pass": 8,
-    "rating": 6.45,
-    "clr": 1,
-    "int": 1,
-    "duels_t": 2,
-    "side": "away",
-    "name": "Danny Schmidt"
-   },
-   "1872658": {
-    "duels_t": 5,
-    "int": 1,
-    "pass_pct": 100,
-    "duels": 2,
-    "pass": 17,
-    "touches": 24,
-    "rating": 6.27,
-    "min": 24,
-    "side": "away",
-    "name": "Logan Chalmers"
-   },
-   "37590367": {
-    "min": 10,
-    "pass_pct": 100,
-    "pass": 4,
-    "duels_t": 1,
-    "touches": 7,
-    "rating": 6.34,
-    "int": 1,
-    "side": "away",
-    "name": "Macaulay Tait"
-   },
-   "20336217": {
-    "pass": 15,
-    "pass_pct": 87,
-    "rating": 6.42,
-    "touches": 24,
-    "clr": 4,
-    "duels": 4,
-    "sh": 1,
-    "tkl": 2,
-    "duels_t": 5,
-    "min": 66,
-    "side": "away",
-    "name": "Matty Todd"
-   },
-   "37373575": {
-    "pass": 13,
-    "pass_pct": 85,
-    "rating": 6.64,
-    "duels_t": 5,
-    "duels": 3,
-    "tkl": 3,
-    "touches": 23,
-    "int": 1,
-    "min": 66,
-    "side": "away",
-    "name": "Joel Cotterill"
-   },
-   "28184653": {
-    "rating": 6.73,
-    "duels": 6,
-    "clr": 2,
-    "pass": 24,
-    "min": 67,
-    "kp": 1,
-    "pass_pct": 75,
-    "duels_t": 15,
-    "touches": 39,
-    "side": "away",
-    "name": "Josh Campbell"
-   },
-   "172895": {
-    "rating": 6.02,
-    "pass_pct": 89,
-    "pass": 38,
+    "duels_t": 8,
+    "tkl": 4,
     "clr": 7,
-    "int": 2,
-    "duels": 4,
-    "tkl": 3,
-    "duels_t": 7,
-    "touches": 59,
+    "int": 1,
     "min": 90,
-    "side": "away",
-    "name": "Liam Smith"
+    "sh": 1,
+    "fouls": 2,
+    "side": "home",
+    "name": "Senou Coulibaly"
+   },
+   "37607780": {
+    "rating": 6.4,
+    "pass": 32,
+    "pass_pct": 69,
+    "min": 77,
+    "sh": 1,
+    "duels": 4,
+    "duels_t": 10,
+    "touches": 58,
+    "int": 4,
+    "clr": 2,
+    "side": "home",
+    "name": "Jaden Montnor"
+   },
+   "16488049": {
+    "pass_pct": 100,
+    "rating": 6.71,
+    "min": 16,
+    "kp": 1,
+    "bcc": 1,
+    "pass": 3,
+    "touches": 5,
+    "duels": 1,
+    "duels_t": 2,
+    "side": "home",
+    "name": "Andronikos Kakoullis"
+   },
+   "129826": {
+    "duels_t": 12,
+    "pass_pct": 83,
+    "min": 90,
+    "rating": 8.29,
+    "duels": 7,
+    "kp": 3,
+    "tkl": 3,
+    "pass": 52,
+    "sot": 4,
+    "sh": 5,
+    "touches": 77,
+    "int": 4,
+    "g": 1,
+    "side": "home",
+    "name": "Ewandro Costa"
+   },
+   "10275577": {
+    "rating": 6.76,
+    "min": 90,
+    "pass": 38,
+    "touches": 50,
+    "pass_pct": 82,
+    "tkl": 2,
+    "duels": 5,
+    "duels_t": 7,
+    "clr": 2,
+    "fouls": 1,
+    "kp": 1,
+    "int": 2,
+    "bcc": 1,
+    "side": "home",
+    "name": "Mateo Maric"
+   },
+   "191284": {
+    "min": 13,
+    "touches": 6,
+    "sh": 1,
+    "duels_t": 3,
+    "rating": 6.03,
+    "side": "home",
+    "name": "Mihlali Mayambela"
+   },
+   "4447": {
+    "min": 74,
+    "rating": 8.38,
+    "pass": 33,
+    "kp": 3,
+    "touches": 49,
+    "g": 1,
+    "sh": 3,
+    "pass_pct": 76,
+    "sot": 2,
+    "bcc": 1,
+    "duels": 2,
+    "duels_t": 3,
+    "clr": 1,
+    "tkl": 1,
+    "side": "home",
+    "name": "Muamer Tankovic"
+   },
+   "183013": {
+    "min": 90,
+    "rating": 6.62,
+    "pass": 73,
+    "touches": 92,
+    "pass_pct": 90,
+    "clr": 5,
+    "kp": 2,
+    "yc": 1,
+    "int": 1,
+    "duels": 1,
+    "fouls": 1,
+    "duels_t": 3,
+    "sh": 1,
+    "side": "home",
+    "name": "Jure Balkovec"
+   },
+   "158972": {
+    "rating": 6.72,
+    "min": 90,
+    "pass_pct": 85,
+    "pass": 20,
+    "touches": 29,
+    "clr": 2,
+    "saves": 4,
+    "duels": 1,
+    "duels_t": 1,
+    "side": "home",
+    "name": "Fabiano"
+   },
+   "37658163": {
+    "rating": 7.05,
+    "duels": 9,
+    "pass_pct": 78,
+    "duels_t": 12,
+    "clr": 4,
+    "sh": 3,
+    "pass": 54,
+    "touches": 76,
+    "min": 90,
+    "tkl": 6,
+    "int": 2,
+    "side": "home",
+    "name": "Panagiotis Andreou"
+   },
+   "6170": {
+    "rating": 6.25,
+    "pass_pct": 88,
+    "pass": 51,
+    "touches": 65,
+    "min": 90,
+    "duels_t": 6,
+    "duels": 3,
+    "tkl": 1,
+    "int": 1,
+    "side": "home",
+    "name": "Loïc Nego"
+   },
+   "37601740": {
+    "pass_pct": 67,
+    "min": 16,
+    "rating": 6.35,
+    "touches": 7,
+    "duels_t": 5,
+    "pass": 3,
+    "sh": 1,
+    "duels": 2,
+    "side": "home",
+    "name": "Angelos Neophytou"
+   },
+   "99173": {
+    "min": 90,
+    "rating": 6.74,
+    "touches": 68,
+    "pass_pct": 77,
+    "pass": 47,
+    "clr": 3,
+    "tkl": 2,
+    "duels_t": 2,
+    "duels": 2,
+    "kp": 1,
+    "side": "home",
+    "name": "Jean-Kévin Duverne"
+   },
+   "96663": {
+    "min": 74,
+    "rating": 6.9,
+    "pass": 18,
+    "touches": 35,
+    "sh": 4,
+    "sot": 2,
+    "pass_pct": 61,
+    "kp": 2,
+    "duels_t": 9,
+    "clr": 1,
+    "duels": 4,
+    "tkl": 1,
+    "side": "home",
+    "name": "Loïs Diony"
    }
   },
   "commentary": [
    {
+    "m": null,
+    "x": null,
+    "t": "The second half ends with Omonia Nicosia losing 2-3 to Celtic.",
+    "goal": false,
+    "key": false
+   },
+   {
     "m": 1,
     "x": null,
-    "t": "Kick-off! The referee is Steven McLean.",
+    "t": "First half begins.",
     "goal": false,
     "key": false
    },
    {
-    "m": 2,
+    "m": 1,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Attempt missed. Panagiotis Andreou from Omonia Nicosia has a right-footed shot from the right side of the box that goes to the left. He was assisted by Ewandro.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 1,
+    "x": null,
+    "t": "Attempt missed. Panagiotis Andreou from Omonia Nicosia takes a right-footed shot from a tough angle on the right but misses to the left.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 3,
+    "x": null,
+    "t": "Attempt saved. Loïs Diony from Omonia Nicosia has his right-footed shot from the right side of the box saved in the bottom left corner by Sam Johnstone of Celtic. The shot was assisted by Ewandro.",
     "goal": false,
     "key": false
    },
    {
     "m": 6,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Attempt saved. Ewandro from Omonia Nicosia has a left-footed shot from the center of the box, but it's saved in the bottom left corner by Sam Johnstone of Celtic.",
     "goal": false,
     "key": false
    },
    {
     "m": 6,
     "x": null,
-    "t": "Liam Scales takes a shot with his head, but it is saved.",
+    "t": "Ewandro from Omonia Nicosia misses a right-footed shot from the center of the box, sending it to the right.",
     "goal": false,
     "key": false
    },
    {
     "m": 6,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Jaden Montnor's right-footed shot from the left side of the box is blocked. He was assisted by Muamer Tankovic.",
     "goal": false,
     "key": false
    },
    {
-    "m": 12,
+    "m": 9,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Attempt saved. Muamer Tankovic from Omonia Nicosia has a left-footed shot from the center of the box, but it's saved by Sam Johnstone of Celtic in the center of the goal. The assist came from Loïs Diony.",
     "goal": false,
     "key": false
    },
    {
-    "m": 13,
+    "m": 11,
     "x": null,
-    "t": "Luke McCowan takes a left-footed shot but misses.",
-    "goal": false,
-    "key": false
+    "t": "Goal! Omonia Nicosia leads 1-0 against Celtic as Muamer Tankovic scores with a right-footed shot from the left side of the box into the top right corner.",
+    "goal": true,
+    "key": true
    },
    {
-    "m": 15,
+    "m": 14,
     "x": null,
-    "t": "Sebastian Tounekti takes a right-footed shot but misses.",
+    "t": "Colby Donovan from Celtic commits a handball.",
     "goal": false,
     "key": false
    },
    {
     "m": 16,
     "x": null,
-    "t": "Kieran Tierney takes a left-footed shot, but it misses.",
+    "t": "Attempt missed. Yang Hyun-Jun (Celtic) takes a right-footed shot from outside the box, but it goes high and wide to the right. Alex Oxlade-Chamberlain provided the assist.",
     "goal": false,
     "key": false
    },
    {
-    "m": 18,
+    "m": 20,
     "x": null,
-    "t": "Dane Murray takes a shot with his head but misses.",
+    "t": "Celtic win a corner after Jean-Kévin Duverne concedes.",
     "goal": false,
     "key": false
    },
    {
-    "m": 19,
+    "m": 22,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Liam Scales from Celtic misses a header from the center of the box, going close but just to the right. He was assisted by Benjamin Nygren, who provided a headed pass.",
     "goal": false,
     "key": false
    },
    {
-    "m": 21,
+    "m": 23,
     "x": null,
-    "t": "Sebastian Tounekti takes a right-footed shot, but it is blocked.",
+    "t": "Jure Balkovec from Omonia Nicosia receives a yellow card.",
     "goal": false,
-    "key": false
+    "key": true
    },
    {
-    "m": 21,
+    "m": 23,
     "x": null,
-    "t": "Corner awarded.",
-    "goal": false,
-    "key": false
+    "t": "Goal! The score is now 1-1 as Camilo Durán equalizes for Celtic with a left-footed shot from the center of the box, assisted by Benjamin Nygren.",
+    "goal": true,
+    "key": true
    },
    {
-    "m": 24,
+    "m": 25,
     "x": null,
-    "t": "Enes Alic takes a left-footed shot, but it's saved.",
+    "t": "Corner awarded to Omonia Nicosia after Kieran Tierney concedes.",
     "goal": false,
     "key": false
    },
    {
     "m": 25,
     "x": null,
-    "t": "Matthew Todd takes a right-footed shot, but it misses the target.",
+    "t": "Attempt saved. Ewandro from Omonia Nicosia has a left-footed shot from outside the box, which is saved in the bottom right corner by Sam Johnstone of Celtic. The shot was assisted by Loïs Diony with a headed pass.",
     "goal": false,
     "key": false
    },
    {
     "m": 25,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Omonia Nicosia wins a corner after Liam Scales concedes.",
     "goal": false,
     "key": false
    },
    {
-    "m": 27,
+    "m": 26,
     "x": null,
-    "t": "Luke McCowan takes a left-footed shot but misses.",
+    "t": "Senou Coulibaly from Omonia Nicosia misses a header from the center of the box, sending the ball to the right. Jure Balkovec provided the assist with a cross after a corner.",
     "goal": false,
     "key": false
    },
    {
-    "m": 27,
+    "m": 26,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Corner awarded to Omonia Nicosia after a concession by Sam Johnstone.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 28,
+    "x": null,
+    "t": "Celtic win a corner after Jean-Kévin Duverne concedes.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 28,
+    "x": null,
+    "t": "Attempt blocked. Alex Oxlade-Chamberlain from Celtic has his right-footed shot from outside the box blocked. Camilo Durán provided the assist.",
     "goal": false,
     "key": false
    },
    {
     "m": 29,
     "x": null,
-    "t": "Shot by Sebastian Tounekti with his right foot is blocked.",
+    "t": "Celtic wins a corner after Loïc Négo concedes.",
     "goal": false,
     "key": false
    },
    {
     "m": 29,
     "x": null,
-    "t": "Camilo Duran takes a right-footed shot but misses.",
+    "t": "Celtic win a corner after Senou Coulibaly concedes.",
     "goal": false,
     "key": false
    },
    {
-    "m": 33,
+    "m": 29,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Yang Hyun-Jun from Celtic has his right-footed shot from outside the box blocked.",
     "goal": false,
     "key": false
    },
    {
-    "m": 35,
+    "m": 30,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Camilo Durán's left-footed shot from outside the box is saved in the bottom left corner by Fabiano Ribeiro de Freitas. The attempt was assisted by Benjamin Nygren.",
     "goal": false,
     "key": false
    },
    {
-    "m": 43,
+    "m": 31,
     "x": null,
-    "t": "Anthony Ralston takes a left-footed shot, but it is saved.",
+    "t": "Foul committed by Yang Hyun-Jun of Celtic.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 31,
+    "x": null,
+    "t": "Loïc Négo from Omonia Nicosia wins a free kick in the defensive half.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 34,
+    "x": null,
+    "t": "Goal! Omonia Nicosia 2, Celtic 1. Ewandro scores for Omonia Nicosia with a left-footed shot from outside the box into the high center of the goal.",
+    "goal": true,
+    "key": true
+   },
+   {
+    "m": 36,
+    "x": null,
+    "t": "Attempt saved. Jota from Celtic has a right-footed shot from the left side of the box, but it's saved in the bottom left corner by Fabiano Ribeiro de Freitas of Omonia Nicosia. The assist came from Alex Oxlade-Chamberlain.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 37,
+    "x": null,
+    "t": "Liam Scales from Celtic commits a foul.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 37,
+    "x": null,
+    "t": "Loïs Diony from Omonia Nicosia wins a free kick in the defensive half.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 37,
+    "x": null,
+    "t": "Camilo Durán's left-footed shot from the center of the box is blocked. He was assisted by Benjamin Nygren.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 39,
+    "x": null,
+    "t": "Camilo Durán of Celtic receives a yellow card for a bad foul.",
+    "goal": false,
+    "key": true
+   },
+   {
+    "m": 39,
+    "x": null,
+    "t": "Foul committed by Camilo Durán of Celtic.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 39,
+    "x": null,
+    "t": "Jaden Montnor from Omonia Nicosia wins a free kick in the attacking half.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 39,
+    "x": null,
+    "t": "Senou Coulibaly of Omonia Nicosia is caught offside.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 41,
+    "x": null,
+    "t": "Celtic is flagged for offside as Jota is caught offside.",
     "goal": false,
     "key": false
    },
    {
     "m": 45,
     "x": null,
-    "t": "Kieran Tierney takes a left-footed shot but misses.",
+    "t": "Foul committed by Alex Oxlade-Chamberlain of Celtic.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": null,
+    "t": "Ewandro from Omonia Nicosia wins a free kick in the attacking half.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": 1,
+    "t": "The fourth official has indicated that there will be 1 minute of added time.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": 1,
+    "t": "Celtic win a corner after Fabiano Ribeiro de Freitas concedes.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": 1,
+    "t": "Attempt saved. Jota from Celtic has a right-footed shot from outside the box, but it's saved in the bottom right corner by Fabiano Ribeiro de Freitas of Omonia Nicosia. The assist came from Benjamin Nygren.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": 2,
+    "t": "Celtic win a corner after Jure Balkovec concedes.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": 2,
+    "t": "Attempt blocked. Alex Oxlade-Chamberlain from Celtic has a right-footed shot from the center of the box that is blocked.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": 2,
+    "t": "Attempt saved. Callum McGregor's left-footed shot from the center of the box is saved by Fabiano Ribeiro de Freitas in the center of the goal. Kieran Tierney provided the assist.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 45,
+    "x": 2,
+    "t": "Kieran Tierney's left-footed shot from the center of the box is blocked. The attempt was assisted by Cameron Carter-Vickers.",
     "goal": false,
     "key": false
    },
    {
     "m": null,
     "x": null,
-    "t": "The first half ends with a score of 0-0.",
+    "t": "The first half ends with Omonia Nicosia leading 2-1 against Celtic.",
     "goal": false,
     "key": false
    },
    {
     "m": 46,
     "x": null,
-    "t": "Alex Oxlade-Chamberlain comes on for Luke McCowan.",
+    "t": "The second half begins with the score at Omonia Nicosia 2, Celtic 1.",
     "goal": false,
     "key": false
    },
    {
     "m": 46,
     "x": null,
-    "t": "Benjamin Nygren is on, and Joel van den Berg is off.",
+    "t": "Foul committed by Mateo Maric of Omonia Nicosia.",
     "goal": false,
     "key": false
+   },
+   {
+    "m": 46,
+    "x": null,
+    "t": "Benjamin Nygren from Celtic is awarded a free kick in the defensive half.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 48,
+    "x": null,
+    "t": "Goal! Omonia Nicosia 2, Celtic 2. Yang Hyun-Jun scores for Celtic with a header from the right side of the six-yard box into the top right corner, assisted by Kieran Tierney's cross.",
+    "goal": true,
+    "key": true
    },
    {
     "m": 49,
     "x": null,
-    "t": "Kai Fotheringham takes a right-footed shot, but it is blocked.",
+    "t": "Attempt saved. Loïs Diony from Omonia Nicosia has a right-footed shot from the center of the box, but it's saved by Sam Johnstone from Celtic in the center of the goal. Mateo Maric provided the assist with a through ball.",
     "goal": false,
     "key": false
    },
    {
-    "m": 51,
+    "m": 50,
     "x": null,
-    "t": "Kieran Tierney takes a left-footed shot but misses.",
+    "t": "Attempt missed. Loïs Diony from Omonia Nicosia had a right-footed shot from very close range that went to the right. He was assisted by Muamer Tankovic.",
     "goal": false,
     "key": false
    },
    {
     "m": 52,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Attempt saved. Ewandro from Omonia Nicosia has a left-footed shot from outside the box, but it's saved in the center of the goal by Sam Johnstone from Celtic. The assist came from Muamer Tankovic.",
     "goal": false,
     "key": false
    },
    {
-    "m": 53,
+    "m": 54,
     "x": null,
-    "t": "Goal! The score is now 1-0.",
-    "goal": false,
-    "key": true
-   },
-   {
-    "m": 53,
-    "x": null,
-    "t": "Own goal! Matty Foulds scores, making it 1-0.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 53,
-    "x": null,
-    "t": "Shot by Matty Foulds results in an own goal.",
-    "goal": false,
-    "key": true
-   },
-   {
-    "m": 55,
-    "x": null,
-    "t": "Alex Oxlade-Chamberlain takes a right-footed shot, but it is blocked.",
+    "t": "Muamer Tankovic from Omonia Nicosia wins a free kick in the defensive half.",
     "goal": false,
     "key": false
    },
    {
-    "m": 58,
+    "m": 54,
     "x": null,
-    "t": "Goal in the penalty shootout! Camilo Duran scores, making it 2-0.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 58,
-    "x": null,
-    "t": "Camilo Duran scores with a left-footed shot.",
+    "t": "Cameron Carter-Vickers from Celtic commits a foul.",
     "goal": false,
-    "key": true
+    "key": false
    },
    {
-    "m": 58,
+    "m": 57,
     "x": null,
-    "t": "Auston Trusty is on, and Dane Murray is off.",
+    "t": "Senou Coulibaly from Omonia Nicosia commits a foul.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 57,
+    "x": null,
+    "t": "Camilo Durán from Celtic wins a free kick on the right wing.",
     "goal": false,
     "key": false
    },
    {
     "m": 59,
     "x": null,
-    "t": "Shot by Benjamin Nygren with his left foot is saved.",
+    "t": "Foul committed by Senou Coulibaly of Omonia Nicosia.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 59,
+    "x": null,
+    "t": "Camilo Durán from Celtic wins a free kick in the defensive half.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 61,
+    "x": null,
+    "t": "Celtic are called offside as Jota is caught in an offside position.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 61,
+    "x": null,
+    "t": "Attempt missed. Kieran Tierney from Celtic takes a left-footed shot from outside the box, but it goes to the left.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 62,
+    "x": null,
+    "t": "Liam Scales from Celtic commits a foul.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 62,
+    "x": null,
+    "t": "Ewandro from Omonia Nicosia wins a free kick on the right wing.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 63,
+    "x": null,
+    "t": "Loïs Diony from Omonia Nicosia hits the left post with a left-footed shot from a challenging angle on the left.",
     "goal": false,
     "key": false
    },
    {
     "m": 65,
     "x": null,
-    "t": "Benjamin Nygren takes a header shot but misses.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 65,
-    "x": null,
-    "t": "Sebastian Tounekti takes a shot with his right foot, but it's saved.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 65,
-    "x": null,
-    "t": "Corner awarded.",
+    "t": "Jota's right-footed shot from outside the box is blocked. Yang Hyun-Jun provided the assist for Celtic.",
     "goal": false,
     "key": false
    },
    {
     "m": 66,
     "x": null,
-    "t": "Taylor Steven is substituted for Matthew Todd.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 66,
-    "x": null,
-    "t": "Logan Chalmers is substituted off for Joel Cotterill.",
+    "t": "Celtic wins a corner after Jure Balkovec concedes.",
     "goal": false,
     "key": false
    },
    {
     "m": 67,
     "x": null,
-    "t": "Danny Schmidt replaces Josh Campbell.",
+    "t": "Substitution for Celtic: Sebastian Tounekti comes on for Jota.",
     "goal": false,
     "key": false
    },
    {
     "m": 67,
     "x": null,
-    "t": "Goal! Enes Alic scores to make it 2-1, assisted by Taylor Steven.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 67,
-    "x": null,
-    "t": "Enes Alic scores with a left-footed shot.",
-    "goal": false,
-    "key": true
-   },
-   {
-    "m": 70,
-    "x": null,
-    "t": "Sebastian Tounekti takes a shot with his right foot, but it's saved.",
+    "t": "Liam Scales' header from the left side of the six-yard box is blocked. The attempt was assisted by Benjamin Nygren's cross.",
     "goal": false,
     "key": false
    },
    {
-    "m": 70,
+    "m": 68,
     "x": null,
-    "t": "Sebastian Tounekti takes a right-footed shot but misses.",
+    "t": "Substitution for Celtic: Oliver Sørensen comes on for Alex Oxlade-Chamberlain.",
     "goal": false,
     "key": false
    },
    {
     "m": 72,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Corner awarded to Omonia Nicosia after a concession by Cameron Carter-Vickers.",
     "goal": false,
     "key": false
    },
    {
-    "m": 73,
+    "m": 72,
     "x": null,
-    "t": "Callum McGregor takes a left-footed shot that hits the post.",
+    "t": "Attempt blocked. Muamer Tankovic from Omonia Nicosia has a right-footed shot from the center of the box that is blocked. Ewandro provided the assist.",
     "goal": false,
     "key": false
    },
    {
-    "m": 74,
+    "m": 72,
     "x": null,
-    "t": "Corner awarded.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 74,
-    "x": null,
-    "t": "Goal! Liam Scales scores to make it 3-1, assisted by Alex Oxlade-Chamberlain.",
-    "goal": true,
-    "key": true
-   },
-   {
-    "m": 74,
-    "x": null,
-    "t": "James Forrest is substituted for Yang Hyun-Jun.",
+    "t": "Corner awarded to Omonia Nicosia after Kieran Tierney concedes.",
     "goal": false,
     "key": false
    },
    {
     "m": 74,
     "x": null,
-    "t": "Liam Scales takes a shot with his head and scores a goal.",
+    "t": "Substitution for Omonia Nicosia: Angelos Neophytou comes on for Muamer Tankovic.",
     "goal": false,
-    "key": true
+    "key": false
    },
    {
-    "m": 77,
+    "m": 74,
     "x": null,
-    "t": "Auston Trusty attempts a header but misses the shot.",
+    "t": "Substitution for Omonia Nicosia: Andronikos Kakoullis comes on for Loïs Diony.",
     "goal": false,
     "key": false
    },
    {
     "m": 77,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Substitution for Omonia Nicosia: Mihlali Mayambela comes on for Jaden Montnor.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 77,
+    "x": null,
+    "t": "Omonia Nicosia wins a corner after Colby Donovan concedes.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 78,
+    "x": null,
+    "t": "Attempt missed. Panagiotis Andreou from Omonia Nicosia takes a right-footed shot from the center of the box that is close but goes to the right after a corner.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 78,
+    "x": null,
+    "t": "Angelos Neophytou's header from the center of the box is blocked. He was assisted by Jure Balkovec's cross.",
     "goal": false,
     "key": false
    },
    {
     "m": 79,
     "x": null,
-    "t": "Danny Schmidt takes a right-footed shot but misses.",
+    "t": "Foul committed by Callum McGregor of Celtic.",
     "goal": false,
     "key": false
    },
    {
-    "m": 80,
+    "m": 79,
     "x": null,
-    "t": "On Shumaira Mheuka, off Camilo Duran.",
+    "t": "Mateo Maric from Omonia Nicosia is awarded a free kick in the attacking half.",
     "goal": false,
     "key": false
    },
    {
-    "m": 80,
+    "m": 79,
     "x": null,
-    "t": "Macauley Tait is on, and Kai Fotheringham is off.",
+    "t": "Substitution for Celtic: Auston Trusty comes on for Kieran Tierney.",
     "goal": false,
     "key": false
    },
    {
-    "m": 83,
+    "m": 79,
     "x": null,
-    "t": "Corner awarded.",
+    "t": "Substitution for Celtic: Luke McCowan comes on for Benjamin Nygren.",
     "goal": false,
     "key": false
    },
    {
-    "m": 83,
+    "m": 82,
     "x": null,
-    "t": "VAR decision results in a penalty awarded to James Forrest.",
+    "t": "Substitution for Celtic: Kasper Høgh comes on for Camilo Durán.",
     "goal": false,
-    "key": true
+    "key": false
+   },
+   {
+    "m": 84,
+    "x": null,
+    "t": "Auston Trusty from Celtic commits a foul.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 84,
+    "x": null,
+    "t": "Andronikos Kakoullis from Omonia Nicosia wins a free kick in the defensive half.",
+    "goal": false,
+    "key": false
    },
    {
     "m": 85,
     "x": null,
-    "t": "James Forrest scores with a right-footed shot.",
+    "t": "Liam Scales from Celtic commits a foul.",
     "goal": false,
-    "key": true
+    "key": false
    },
    {
     "m": 85,
     "x": null,
-    "t": "Goal in the penalty shootout! James Forrest scores, making it 4-1.",
+    "t": "Ewandro from Omonia Nicosia is awarded a free kick in the defensive half.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 86,
+    "x": null,
+    "t": "Mihlali Mayambela from Omonia Nicosia misses the attempt with a right-footed shot from the center of the box, sending it high and wide to the right. He was assisted by Andronikos Kakoullis.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 87,
+    "x": null,
+    "t": "Celtic are awarded a penalty after Yang Hyun-Jun is fouled in the penalty area.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 87,
+    "x": null,
+    "t": "Jure Balkovec of Omonia Nicosia concedes a penalty for a foul in the penalty area.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 89,
+    "x": null,
+    "t": "Goal in the penalty shootout! Kasper Høgh scores for Celtic with a right-footed shot into the top left corner. The match remains 2-3.",
     "goal": true,
     "key": true
    },
    {
     "m": 90,
     "x": null,
-    "t": "Goal! Callum McGregor scores, making it 5-1.",
-    "goal": true,
-    "key": true
+    "t": "Foul committed by Kasper Høgh of Celtic.",
+    "goal": false,
+    "key": false
    },
    {
     "m": 90,
     "x": null,
-    "t": "Callum McGregor takes a shot with his left foot and scores.",
+    "t": "Jure Balkovec from Omonia Nicosia is awarded a free kick in the defensive half.",
     "goal": false,
-    "key": true
+    "key": false
    },
    {
     "m": 90,
-    "x": 2,
-    "t": "Benjamin Nygren takes a left-footed shot, but it is blocked.",
+    "x": 1,
+    "t": "Kasper Høgh from Celtic misses a right-footed shot from outside the box, sending the ball to the left. He was assisted by Colby Donovan, who provided a through ball during a fast break.",
+    "goal": false,
+    "key": false
+   },
+   {
+    "m": 90,
+    "x": 1,
+    "t": "The fourth official has indicated there will be 3 minutes of added time.",
     "goal": false,
     "key": false
    },
    {
     "m": 90,
     "x": 3,
-    "t": "Shumaira Mheuka takes a right-footed shot, but it is saved.",
-    "goal": false,
-    "key": false
-   },
-   {
-    "m": 90,
-    "x": 3,
-    "t": "Corner awarded.",
+    "t": "Attempt missed. Jure Balkovec from Omonia Nicosia takes a left-footed shot from outside the box, but it's too high. He was assisted by Jean-Kévin Duverne.",
     "goal": false,
     "key": false
    },
    {
     "m": null,
     "x": null,
-    "t": "Match ends with a score of 5-1.",
+    "t": "Match ends with Celtic winning 3-2 against Omonia Nicosia.",
     "goal": false,
     "key": false
    }
   ]
  },
- "updated_at": "2026-12-10T10:59:56.149736+00:00"
+ "updated_at": "2026-12-11T04:15:06.716981+00:00"
 }
