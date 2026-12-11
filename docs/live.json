@@ -418,18 +418,18 @@
   "home": [],
   "away": [
    {
-    "player": "Alistair Johnston",
-    "type": "Leg Injury",
-    "since": "2026-08-10",
-    "until": null,
-    "missed": 25
-   },
-   {
     "player": "Mika Baur",
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
     "missed": 6
+   },
+   {
+    "player": "Alistair Johnston",
+    "type": "Leg Injury",
+    "since": "2026-08-10",
+    "until": null,
+    "missed": 25
    }
   ]
  },
@@ -1328,7 +1328,7 @@
     "pass": 46,
     "pass_pct": 91,
     "int": 3,
-    "rating": 7.12,
+    "rating": 6.88,
     "sh": 2,
     "duels_t": 10,
     "duels": 5,
@@ -1351,7 +1351,7 @@
     "name": "Auston Trusty"
    },
    "163711": {
-    "rating": 6.68,
+    "rating": 6.73,
     "min": 67,
     "touches": 54,
     "duels": 3,
@@ -1365,7 +1365,7 @@
     "name": "Jota"
    },
    "19979885": {
-    "rating": 7.54,
+    "rating": 7.7,
     "min": 79,
     "pass": 55,
     "touches": 70,
@@ -1384,7 +1384,7 @@
     "min": 8,
     "pass": 1,
     "pass_pct": 100,
-    "rating": 7.3,
+    "rating": 6.98,
     "tkl": 1,
     "touches": 4,
     "duels": 1,
@@ -1397,7 +1397,7 @@
    },
    "37709508": {
     "min": 82,
-    "rating": 7.08,
+    "rating": 7.06,
     "touches": 29,
     "duels_t": 10,
     "pass": 17,
@@ -1420,7 +1420,7 @@
     "min": 90,
     "duels": 6,
     "sh": 3,
-    "rating": 8.01,
+    "rating": 8.0,
     "fouls": 1,
     "g": 1,
     "sot": 1,
@@ -1437,7 +1437,7 @@
     "pass_pct": 75,
     "pass": 12,
     "touches": 13,
-    "rating": 6.66,
+    "rating": 6.67,
     "duels": 1,
     "side": "away",
     "name": "Luke McCowan"
@@ -1448,7 +1448,7 @@
     "pass": 10,
     "touches": 16,
     "pass_pct": 90,
-    "rating": 6.4,
+    "rating": 6.46,
     "side": "away",
     "name": "Sebastian Tounekti"
    },
@@ -1459,14 +1459,14 @@
     "pass_pct": 87,
     "duels": 2,
     "duels_t": 4,
-    "rating": 6.46,
+    "rating": 6.38,
     "tkl": 1,
     "side": "away",
     "name": "Oliver Sørensen"
    },
    "1712": {
     "min": 90,
-    "rating": 7.04,
+    "rating": 6.99,
     "clr": 9,
     "touches": 100,
     "pass_pct": 87,
@@ -1495,7 +1495,7 @@
     "name": "Alex Oxlade-Chamberlain"
    },
    "1008": {
-    "rating": 7.07,
+    "rating": 7.01,
     "pass": 37,
     "pass_pct": 81,
     "touches": 51,
@@ -1508,7 +1508,7 @@
    },
    "8585": {
     "min": 90,
-    "rating": 6.89,
+    "rating": 6.9,
     "pass": 90,
     "touches": 92,
     "pass_pct": 93,
@@ -1527,7 +1527,7 @@
     "int": 4,
     "clr": 5,
     "pass": 45,
-    "rating": 7.2,
+    "rating": 7.33,
     "duels_t": 11,
     "fouls": 1,
     "tkl": 5,
@@ -1538,7 +1538,7 @@
     "name": "Colby Donovan"
    },
    "172960": {
-    "rating": 7.49,
+    "rating": 7.45,
     "pass": 51,
     "min": 79,
     "touches": 78,
@@ -1556,7 +1556,7 @@
     "name": "Kieran Tierney"
    },
    "3179630": {
-    "rating": 6.51,
+    "rating": 6.52,
     "pass": 73,
     "pass_pct": 96,
     "touches": 87,
@@ -1616,7 +1616,7 @@
     "name": "Ewandro Costa"
    },
    "10275577": {
-    "rating": 6.76,
+    "rating": 6.88,
     "min": 90,
     "pass": 38,
     "touches": 50,
@@ -1643,7 +1643,7 @@
    },
    "4447": {
     "min": 74,
-    "rating": 8.38,
+    "rating": 8.34,
     "pass": 33,
     "kp": 3,
     "touches": 49,
@@ -1661,7 +1661,7 @@
    },
    "183013": {
     "min": 90,
-    "rating": 6.62,
+    "rating": 6.75,
     "pass": 73,
     "touches": 92,
     "pass_pct": 90,
@@ -1690,7 +1690,7 @@
     "name": "Fabiano"
    },
    "37658163": {
-    "rating": 7.05,
+    "rating": 7.16,
     "duels": 9,
     "pass_pct": 78,
     "duels_t": 12,
@@ -1745,7 +1745,7 @@
    },
    "96663": {
     "min": 74,
-    "rating": 6.9,
+    "rating": 6.45,
     "pass": 18,
     "touches": 35,
     "sh": 4,
@@ -2463,5 +2463,5 @@
    }
   ]
  },
- "updated_at": "2026-12-11T04:15:06.716981+00:00"
+ "updated_at": "2026-12-11T21:35:47.003429+00:00"
 }
