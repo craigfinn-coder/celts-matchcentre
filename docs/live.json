@@ -87,10 +87,10 @@
    "team": "Falkirk",
    "team_id": 770,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/770.png",
-   "pts": 25,
-   "p": 17,
+   "pts": 26,
+   "p": 18,
    "w": 7,
-   "d": 4,
+   "d": 5,
    "l": 6,
    "gf": 24,
    "ga": 19,
@@ -102,13 +102,13 @@
    "team_id": 282,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
    "pts": 23,
-   "p": 16,
+   "p": 17,
    "w": 6,
    "d": 5,
-   "l": 5,
+   "l": 6,
    "gf": 25,
-   "ga": 28,
-   "gd": -3
+   "ga": 30,
+   "gd": -5
   },
   {
    "pos": 6,
@@ -130,16 +130,58 @@
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
    "pts": 20,
-   "p": 17,
+   "p": 18,
    "w": 6,
    "d": 2,
-   "l": 9,
-   "gf": 21,
-   "ga": 30,
-   "gd": -9
+   "l": 10,
+   "gf": 22,
+   "ga": 33,
+   "gd": -11
   },
   {
    "pos": 8,
+   "team": "St. Mirren",
+   "team_id": 496,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
+   "pts": 20,
+   "p": 18,
+   "w": 6,
+   "d": 2,
+   "l": 10,
+   "gf": 20,
+   "ga": 36,
+   "gd": -16
+  },
+  {
+   "pos": 9,
+   "team": "Aberdeen",
+   "team_id": 273,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
+   "pts": 18,
+   "p": 18,
+   "w": 5,
+   "d": 3,
+   "l": 10,
+   "gf": 22,
+   "ga": 29,
+   "gd": -7
+  },
+  {
+   "pos": 10,
+   "team": "Kilmarnock",
+   "team_id": 180,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/180.png",
+   "pts": 18,
+   "p": 18,
+   "w": 5,
+   "d": 3,
+   "l": 10,
+   "gf": 24,
+   "ga": 37,
+   "gd": -13
+  },
+  {
+   "pos": 11,
    "team": "Motherwell",
    "team_id": 309,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
@@ -153,21 +195,7 @@
    "gd": -5
   },
   {
-   "pos": 9,
-   "team": "Aberdeen",
-   "team_id": 273,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-   "pts": 17,
-   "p": 17,
-   "w": 5,
-   "d": 2,
-   "l": 10,
-   "gf": 22,
-   "ga": 29,
-   "gd": -7
-  },
-  {
-   "pos": 10,
+   "pos": 12,
    "team": "Hibernian",
    "team_id": 66,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
@@ -179,34 +207,6 @@
    "gf": 20,
    "ga": 28,
    "gd": -8
-  },
-  {
-   "pos": 11,
-   "team": "St. Mirren",
-   "team_id": 496,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
-   "pts": 17,
-   "p": 17,
-   "w": 5,
-   "d": 2,
-   "l": 10,
-   "gf": 18,
-   "ga": 36,
-   "gd": -18
-  },
-  {
-   "pos": 12,
-   "team": "Kilmarnock",
-   "team_id": 180,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/20/180.png",
-   "pts": 15,
-   "p": 17,
-   "w": 4,
-   "d": 3,
-   "l": 10,
-   "gf": 21,
-   "ga": 36,
-   "gd": -15
   }
  ],
  "state_name": "Not started",
@@ -243,17 +243,6 @@
  "lineups_confirmed": false,
  "form": {
   "home": [
-   {
-    "r": "W",
-    "score": "2-4",
-    "home": "Kilmarnock",
-    "away": "Aberdeen",
-    "opp": "Kilmarnock",
-    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/20/180.png",
-    "date": "2026-11-21",
-    "league": "Premiership",
-    "ha": "A"
-   },
    {
     "r": "L",
     "score": "3-2",
@@ -297,6 +286,17 @@
     "date": "2026-12-05",
     "league": "Premiership",
     "ha": "H"
+   },
+   {
+    "r": "D",
+    "score": "0-0",
+    "home": "Falkirk",
+    "away": "Aberdeen",
+    "opp": "Falkirk",
+    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/2/770.png",
+    "date": "2026-12-12",
+    "league": "Premiership",
+    "ha": "A"
    }
   ],
   "away": [
@@ -471,35 +471,35 @@
   },
   {
    "pos": 6,
+   "player": "Greg Kiltie",
+   "team": "Kilmarnock",
+   "team_id": 180,
+   "goals": 7
+  },
+  {
+   "pos": 7,
    "player": "Josh Campbell",
    "team": "St. Johnstone",
    "team_id": 734,
    "goals": 7
   },
   {
-   "pos": 7,
+   "pos": 8,
    "player": "Benjamin Nygren",
    "team": "Celtic",
    "team_id": 53,
    "goals": 6
   },
   {
-   "pos": 8,
+   "pos": 9,
    "player": "Josh Fowler",
    "team": "St. Johnstone",
    "team_id": 734,
    "goals": 6
   },
   {
-   "pos": 9,
-   "player": "Josh McPake",
-   "team": "Hearts",
-   "team_id": 314,
-   "goals": 5
-  },
-  {
    "pos": 10,
-   "player": "Pierre Landry Kaboré",
+   "player": "Josh McPake",
    "team": "Hearts",
    "team_id": 314,
    "goals": 5
@@ -522,16 +522,16 @@
   },
   {
    "pos": 3,
-   "player": "Ryan Strain",
-   "team": "Falkirk",
-   "team_id": 770,
+   "player": "Kieran Tierney",
+   "team": "Celtic",
+   "team_id": 53,
    "assists": 5
   },
   {
    "pos": 4,
-   "player": "Kieran Tierney",
-   "team": "Celtic",
-   "team_id": 53,
+   "player": "Ryan Strain",
+   "team": "Falkirk",
+   "team_id": 770,
    "assists": 5
   },
   {
@@ -557,9 +557,9 @@
   },
   {
    "pos": 8,
-   "player": "Sabah Kerjota",
-   "team": "Hearts",
-   "team_id": 314,
+   "player": "Enes Alic",
+   "team": "St. Johnstone",
+   "team_id": 734,
    "assists": 4
   },
   {
@@ -571,9 +571,9 @@
   },
   {
    "pos": 10,
-   "player": "Enes Alic",
-   "team": "St. Johnstone",
-   "team_id": 734,
+   "player": "Sabah Kerjota",
+   "team": "Hearts",
+   "team_id": 314,
    "assists": 4
   }
  ],
@@ -586,15 +586,15 @@
  "season_stats": {
   "label": "Premiership",
   "home": {
-   "played": 17,
-   "goals_pg": 1.29,
-   "conceded_pg": 1.71,
-   "clean_sheet_pct": 17.65,
-   "btts_pct": 47.06,
-   "possession": 46.29,
-   "corners_pg": 5.53,
-   "fouls_pg": 13.18,
-   "yellows_pg": 2.41,
+   "played": 18,
+   "goals_pg": 1.22,
+   "conceded_pg": 1.61,
+   "clean_sheet_pct": 22.22,
+   "btts_pct": 44.44,
+   "possession": 46.5,
+   "corners_pg": 5.56,
+   "fouls_pg": 12.83,
+   "yellows_pg": 2.33,
    "rating": 6.79
   },
   "away": {
@@ -2463,5 +2463,5 @@
    }
   ]
  },
- "updated_at": "2026-12-11T21:35:47.003429+00:00"
+ "updated_at": "2026-12-13T03:34:29.855651+00:00"
 }
