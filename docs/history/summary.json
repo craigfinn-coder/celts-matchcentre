@@ -1,0 +1,167 @@
+{
+ "updated": "2026-12-14T10:24:21+00:00",
+ "team_id": 53,
+ "seasons": {
+  "2015-16": {
+   "matches": 12,
+   "played": 12,
+   "by_competition": {
+    "Champions League": 6,
+    "Europa League": 6
+   },
+   "with_goal_events": 12,
+   "with_stats": 10,
+   "with_team_sheet": 12,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2016-17": {
+   "matches": 12,
+   "played": 12,
+   "by_competition": {
+    "Champions League": 12
+   },
+   "with_goal_events": 12,
+   "with_stats": 12,
+   "with_team_sheet": 12,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2017-18": {
+   "matches": 14,
+   "played": 14,
+   "by_competition": {
+    "Champions League": 12,
+    "Europa League": 2
+   },
+   "with_goal_events": 14,
+   "with_stats": 14,
+   "with_team_sheet": 14,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2018-19": {
+   "matches": 16,
+   "played": 16,
+   "by_competition": {
+    "Champions League": 6,
+    "Europa League": 10
+   },
+   "with_goal_events": 16,
+   "with_stats": 16,
+   "with_team_sheet": 16,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2019-20": {
+   "matches": 16,
+   "played": 16,
+   "by_competition": {
+    "Champions League": 6,
+    "Europa League": 10
+   },
+   "with_goal_events": 16,
+   "with_stats": 16,
+   "with_team_sheet": 16,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2020-21": {
+   "matches": 10,
+   "played": 10,
+   "by_competition": {
+    "Champions League": 2,
+    "Europa League": 8
+   },
+   "with_goal_events": 10,
+   "with_stats": 10,
+   "with_team_sheet": 10,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2021-22": {
+   "matches": 14,
+   "played": 14,
+   "by_competition": {
+    "Champions League": 2,
+    "Europa League": 10,
+    "Europa Conference League": 2
+   },
+   "with_goal_events": 14,
+   "with_stats": 14,
+   "with_team_sheet": 14,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2022-23": {
+   "matches": 6,
+   "played": 6,
+   "by_competition": {
+    "Champions League": 6
+   },
+   "with_goal_events": 6,
+   "with_stats": 6,
+   "with_team_sheet": 6,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2023-24": {
+   "matches": 6,
+   "played": 6,
+   "by_competition": {
+    "Champions League": 6
+   },
+   "with_goal_events": 6,
+   "with_stats": 6,
+   "with_team_sheet": 6,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2024-25": {
+   "matches": 57,
+   "played": 57,
+   "by_competition": {
+    "Premiership": 38,
+    "League Cup": 4,
+    "Champions League": 10,
+    "Scottish Cup": 5
+   },
+   "with_goal_events": 57,
+   "with_stats": 57,
+   "with_team_sheet": 57,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2025-26": {
+   "matches": 59,
+   "played": 59,
+   "by_competition": {
+    "Premiership": 38,
+    "League Cup": 4,
+    "Champions League": 2,
+    "Europa League": 10,
+    "Scottish Cup": 5
+   },
+   "with_goal_events": 59,
+   "with_stats": 59,
+   "with_team_sheet": 59,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  },
+  "2026-27": {
+   "matches": 46,
+   "played": 27,
+   "by_competition": {
+    "Premiership": 17,
+    "League Cup": 2,
+    "Champions League": 2,
+    "Europa League": 6
+   },
+   "with_goal_events": 27,
+   "with_stats": 27,
+   "with_team_sheet": 27,
+   "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
+   "issues": {}
+  }
+ }
+}
