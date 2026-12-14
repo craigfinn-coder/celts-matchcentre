@@ -1,0 +1,38 @@
+name: Celtic match history
+
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Refetch every season (1) or only the current one (blank)"
+        required: false
+        default: ""
+  schedule:
+    # four times a day (UTC), a quarter of an hour after the players/fixtures job
+    - cron: "45 5,11,17,23 * * *"
+
+concurrency:
+  group: history
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull every Celtic match since 2015/16 and publish docs/history/
+        env:
+          SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: git pull --rebase -q && python history.py
