@@ -28,7 +28,7 @@ from datetime import datetime, timezone
 API = "https://api.sportmonks.com/v3/football"
 TOKEN = os.environ.get("SPORTMONKS_TOKEN", "").strip()
 TEAM_ID = int(os.environ.get("TEAM_ID", "53"))  # Celtic
-FIRST_SEASON = int(os.environ.get("FIRST_SEASON", "2015"))
+FIRST_SEASON = int(os.environ.get("FIRST_SEASON") or "2005")
 FORCE = os.environ.get("FORCE", "") == "1"
 OUT_DIR = "docs/history"
 SEASON_DIR = os.path.join(OUT_DIR, "seasons")

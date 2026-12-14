@@ -7,6 +7,10 @@ on:
         description: "Refetch every season (1) or only the current one (blank)"
         required: false
         default: ""
+      first_season:
+        description: "First season start year to fetch (default 2015)"
+        required: false
+        default: ""
   schedule:
     # four times a day (UTC), a quarter of an hour after the players/fixtures job
     - cron: "45 5,11,17,23 * * *"
@@ -35,4 +39,5 @@ jobs:
         env:
           SPORTMONKS_TOKEN: ${{ secrets.SPORTMONKS_TOKEN }}
           FORCE: ${{ github.event.inputs.force }}
+          FIRST_SEASON: ${{ github.event.inputs.first_season || '2005' }}
         run: git pull --rebase -q && python history.py
