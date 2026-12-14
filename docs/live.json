@@ -581,7 +581,10 @@
   "coaches": {
    "away": "Martin O'Neill",
    "home": "Mario Frick"
-  }
+  },
+  "tv": [
+   "Sky Sports Football"
+  ]
  },
  "season_stats": {
   "label": "Premiership",
@@ -2463,5 +2466,5 @@
    }
   ]
  },
- "updated_at": "2026-12-13T18:40:43.214982+00:00"
+ "updated_at": "2026-12-14T08:23:38.888224+00:00"
 }
