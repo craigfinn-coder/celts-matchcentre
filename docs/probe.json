@@ -1,221 +1,82 @@
 {
- "ran_at": "2026-10-06T08:10:57Z",
+ "ran_at": "2026-12-14T10:31:54Z",
  "lineups_details": {
   "http": 200,
   "type_ids_seen": {
-   "117172": "Cumulative Minutes Played",
-   "118": "Rating",
    "119": "Minutes Played",
-   "80": "Passes",
    "120": "Touches",
+   "101": "Clearances",
+   "117172": "Cumulative Minutes Played",
    "116": "Accurate Passes",
-   "123": "Long Balls Won",
+   "80": "Passes",
    "1584": "Accurate Passes Percentage",
-   "104": "Saves Insidebox",
-   "57": "Saves",
-   "122": "Long Balls",
-   "27273": "Possession Lost",
-   "27269": "Passes In Final Third",
+   "100": "Interceptions",
+   "118": "Rating",
    "88": "Goals Conceded",
    "27271": "Ball Recovery",
-   "1535": "Goalkeeper Goals Conceded",
-   "27270": "Long Balls Won Percentage",
-   "101": "Clearances",
-   "107": "Aerials Won",
-   "106": "Duels Won",
-   "105": "Total Duels",
-   "27276": "Duels Won Percentage",
-   "96": "Fouls Drawn",
-   "27266": "Aerials Lost",
-   "1491": "Duels Lost",
-   "51": "Offsides",
-   "100": "Interceptions",
-   "56": "Fouls",
-   "27275": "Aerials Won Percentage",
-   "27272": "Backward Passes",
-   "27274": "Aerials",
-   "78": "Tackles",
-   "98": "Total Crosses",
-   "27268": "Tacles Won Percentage",
-   "97": "Blocked Shots",
-   "27267": "Tackles Won",
-   "110": "Dribbled Past",
    "42": "Shots Total",
    "41": "Shots Off Target",
-   "108": "Dribble Attempts",
+   "27275": "Aerials Won Percentage",
+   "107": "Aerials Won",
+   "105": "Total Duels",
+   "27276": "Duels Won Percentage",
+   "27274": "Aerials",
+   "106": "Duels Won",
+   "56": "Fouls",
+   "1491": "Duels Lost",
+   "27272": "Backward Passes",
+   "172863": "Player Rating Breakdown",
+   "27273": "Possession Lost",
+   "122": "Long Balls",
+   "27269": "Passes In Final Third",
+   "27266": "Aerials Lost",
+   "86": "Shots On Target",
+   "97": "Blocked Shots",
+   "27267": "Tackles Won",
+   "27268": "Tacles Won Percentage",
+   "78": "Tackles",
+   "581": "Big Chances Missed",
    "94": "Dispossessed",
+   "110": "Dribbled Past",
+   "108": "Dribble Attempts",
+   "98": "Total Crosses",
+   "109": "Successful Dribbles",
+   "123": "Long Balls Won",
+   "27270": "Long Balls Won Percentage",
+   "51": "Offsides",
+   "58": "Shots Blocked",
+   "580": "Big Chances Created",
+   "79": "Assists",
    "9706": "Chances Created",
    "117": "Key Passes",
-   "84": "Yellowcards",
-   "582": "Clearance Offline",
-   "580": "Big Chances Created",
-   "99": "Accurate Crosses",
+   "96": "Fouls Drawn",
    "1533": "Successful Crosses Percentage",
-   "109": "Successful Dribbles",
+   "99": "Accurate Crosses",
+   "52": "Goals",
+   "111": "Penalties Scored",
+   "84": "Yellowcards",
+   "115": "Penalties Won",
+   "48997": "Error Lead To Shot",
+   "57": "Saves",
+   "104": "Saves Insidebox",
+   "1535": "Goalkeeper Goals Conceded",
+   "571": "Error Lead To Goal",
    "40": "Captain",
-   "58": "Shots Blocked",
-   "583": "Last Man Tackle",
-   "581": "Big Chances Missed",
-   "86": "Shots On Target",
    "64": "Hit Woodwork",
-   "584": "Good High Claim",
-   "103": "Punches",
-   "52": "Goals"
+   "1490": "Man of Match",
+   "582": "Clearance Offline",
+   "114": "Penalties Committed",
+   "584": "Good High Claim"
   },
   "rating_present": true,
   "example_players": [
-   {
-    "name": "Viljami Sinisalo",
-    "team_id": 53,
-    "type_id": 11,
-    "details": [
-     {
-      "type": "Cumulative Minutes Played",
-      "value": {
-       "value": 95
-      }
-     },
-     {
-      "type": "Rating",
-      "value": {
-       "value": 7.39
-      }
-     },
-     {
-      "type": "Minutes Played",
-      "value": {
-       "value": 90
-      }
-     },
-     {
-      "type": "Passes",
-      "value": {
-       "value": 31
-      }
-     },
-     {
-      "type": "Touches",
-      "value": {
-       "value": 44
-      }
-     },
-     {
-      "type": "Accurate Passes",
-      "value": {
-       "value": 18
-      }
-     },
-     {
-      "type": "Long Balls Won",
-      "value": {
-       "value": 3
-      }
-     },
-     {
-      "type": "Accurate Passes Percentage",
-      "value": {
-       "value": 58
-      }
-     },
-     {
-      "type": "Saves Insidebox",
-      "value": {
-       "value": 3
-      }
-     },
-     {
-      "type": "Saves",
-      "value": {
-       "value": 6
-      }
-     },
-     {
-      "type": "Long Balls",
-      "value": {
-       "value": 16
-      }
-     },
-     {
-      "type": "Possession Lost",
-      "value": {
-       "value": 14
-      }
-     },
-     {
-      "type": "Passes In Final Third",
-      "value": {
-       "value": 6
-      }
-     },
-     {
-      "type": "Goals Conceded",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Ball Recovery",
-      "value": {
-       "value": 8
-      }
-     },
-     {
-      "type": "Goalkeeper Goals Conceded",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Long Balls Won Percentage",
-      "value": {
-       "value": 19
-      }
-     },
-     {
-      "type": "Clearances",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Aerials Won",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Duels Won",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Total Duels",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Duels Won Percentage",
-      "value": {
-       "value": 100
-      }
-     }
-    ]
-   },
    {
     "name": "Liam Scales",
     "team_id": 53,
     "type_id": 11,
     "details": [
      {
-      "type": "Rating",
-      "value": {
-       "value": 6.71
-      }
-     },
-     {
-      "type": "Cumulative Minutes Played",
+      "type": "Minutes Played",
       "value": {
        "value": 90
       }
@@ -223,113 +84,71 @@
      {
       "type": "Touches",
       "value": {
-       "value": 75
-      }
-     },
-     {
-      "type": "Minutes Played",
-      "value": {
-       "value": 89
-      }
-     },
-     {
-      "type": "Possession Lost",
-      "value": {
-       "value": 18
-      }
-     },
-     {
-      "type": "Long Balls",
-      "value": {
-       "value": 12
-      }
-     },
-     {
-      "type": "Accurate Passes",
-      "value": {
-       "value": 35
-      }
-     },
-     {
-      "type": "Fouls Drawn",
-      "value": {
-       "value": 2
-      }
-     },
-     {
-      "type": "Aerials Lost",
-      "value": {
-       "value": 6
-      }
-     },
-     {
-      "type": "Duels Lost",
-      "value": {
-       "value": 9
-      }
-     },
-     {
-      "type": "Passes",
-      "value": {
-       "value": 51
-      }
-     },
-     {
-      "type": "Accurate Passes Percentage",
-      "value": {
-       "value": 71
-      }
-     },
-     {
-      "type": "Aerials Won",
-      "value": {
-       "value": 3
-      }
-     },
-     {
-      "type": "Duels Won",
-      "value": {
-       "value": 7
-      }
-     },
-     {
-      "type": "Offsides",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Total Duels",
-      "value": {
-       "value": 16
-      }
-     },
-     {
-      "type": "Interceptions",
-      "value": {
-       "value": 2
+       "value": 64
       }
      },
      {
       "type": "Clearances",
       "value": {
-       "value": 5
+       "value": 7
       }
      },
      {
-      "type": "Passes In Final Third",
+      "type": "Cumulative Minutes Played",
       "value": {
-       "value": 10
+       "value": 96
+      }
+     },
+     {
+      "type": "Accurate Passes",
+      "value": {
+       "value": 42
+      }
+     },
+     {
+      "type": "Passes",
+      "value": {
+       "value": 46
+      }
+     },
+     {
+      "type": "Accurate Passes Percentage",
+      "value": {
+       "value": 91
+      }
+     },
+     {
+      "type": "Interceptions",
+      "value": {
+       "value": 3
+      }
+     },
+     {
+      "type": "Rating",
+      "value": {
+       "value": 6.88
+      }
+     },
+     {
+      "type": "Goals Conceded",
+      "value": {
+       "value": 2
       }
      },
      {
       "type": "Ball Recovery",
       "value": {
-       "value": 4
+       "value": 5
       }
      },
      {
-      "type": "Fouls",
+      "type": "Shots Total",
+      "value": {
+       "value": 2
+      }
+     },
+     {
+      "type": "Shots Off Target",
       "value": {
        "value": 1
       }
@@ -337,49 +156,99 @@
      {
       "type": "Aerials Won Percentage",
       "value": {
-       "value": 38
+       "value": 80
       }
      },
      {
-      "type": "Backward Passes",
+      "type": "Aerials Won",
       "value": {
-       "value": 5
+       "value": 4
       }
      },
      {
-      "type": "Aerials",
+      "type": "Total Duels",
       "value": {
-       "value": 8
-      }
-     },
-     {
-      "type": "Goals Conceded",
-      "value": {
-       "value": 1
-      }
-     },
-     {
-      "type": "Tackles",
-      "value": {
-       "value": 2
-      }
-     },
-     {
-      "type": "Total Crosses",
-      "value": {
-       "value": 1
+       "value": 10
       }
      },
      {
       "type": "Duels Won Percentage",
       "value": {
-       "value": 47
+       "value": 50
       }
      },
      {
-      "type": "Tacles Won Percentage",
+      "type": "Aerials",
       "value": {
-       "value": 50
+       "value": 5
+      }
+     },
+     {
+      "type": "Duels Won",
+      "value": {
+       "value": 5
+      }
+     },
+     {
+      "type": "Fouls",
+      "value": {
+       "value": 3
+      }
+     },
+     {
+      "type": "Duels Lost",
+      "value": {
+       "value": 5
+      }
+     },
+     {
+      "type": "Backward Passes",
+      "value": {
+       "value": 4
+      }
+     },
+     {
+      "type": "Player Rating Breakdown",
+      "value": {
+       "value": {
+        "attacking": 0.11,
+        "passing": 0.06,
+        "defending": 0.22,
+        "duels": 0,
+        "possession": 0.02,
+        "goalkeeping": 0,
+        "discipline": -0.03
+       }
+      }
+     },
+     {
+      "type": "Possession Lost",
+      "value": {
+       "value": 6
+      }
+     },
+     {
+      "type": "Long Balls",
+      "value": {
+       "value": 1
+      }
+     },
+     {
+      "type": "Passes In Final Third",
+      "value": {
+       "value": 3
+      }
+     },
+     {
+      "type": "Aerials Lost",
+      "value": {
+       "value": 1
+      }
+     },
+     {
+      "type": "Shots On Target",
+      "value": {
+       "value": 1
       }
      },
      {
@@ -395,33 +264,120 @@
       }
      },
      {
-      "type": "Long Balls Won",
+      "type": "Tacles Won Percentage",
       "value": {
-       "value": 2
+       "value": 100
       }
      },
      {
-      "type": "Long Balls Won Percentage",
+      "type": "Tackles",
       "value": {
-       "value": 27
+       "value": 1
       }
      },
      {
-      "type": "Dribbled Past",
+      "type": "Big Chances Missed",
       "value": {
-       "value": 2
+       "value": 1
       }
      },
      {
-      "type": "Shots Total",
+      "type": "Dispossessed",
       "value": {
-       "value": 2
+       "value": 1
+      }
+     }
+    ]
+   },
+   {
+    "name": "Auston Trusty",
+    "team_id": 53,
+    "type_id": 12,
+    "details": [
+     {
+      "type": "Minutes Played",
+      "value": {
+       "value": 11
       }
      },
      {
-      "type": "Shots Off Target",
+      "type": "Cumulative Minutes Played",
       "value": {
-       "value": 2
+       "value": 15
+      }
+     },
+     {
+      "type": "Player Rating Breakdown",
+      "value": {
+       "value": {
+        "attacking": 0,
+        "passing": 0,
+        "defending": 0.02,
+        "duels": 0,
+        "possession": -0.04,
+        "goalkeeping": 0,
+        "discipline": -0.02
+       }
+      }
+     },
+     {
+      "type": "Rating",
+      "value": {
+       "value": 6.46
+      }
+     },
+     {
+      "type": "Passes",
+      "value": {
+       "value": 10
+      }
+     },
+     {
+      "type": "Accurate Passes",
+      "value": {
+       "value": 10
+      }
+     },
+     {
+      "type": "Touches",
+      "value": {
+       "value": 12
+      }
+     },
+     {
+      "type": "Accurate Passes Percentage",
+      "value": {
+       "value": 100
+      }
+     },
+     {
+      "type": "Duels Lost",
+      "value": {
+       "value": 1
+      }
+     },
+     {
+      "type": "Fouls",
+      "value": {
+       "value": 1
+      }
+     },
+     {
+      "type": "Total Duels",
+      "value": {
+       "value": 1
+      }
+     },
+     {
+      "type": "Clearances",
+      "value": {
+       "value": 1
+      }
+     },
+     {
+      "type": "Backward Passes",
+      "value": {
+       "value": 1
       }
      }
     ]
@@ -430,50 +386,15 @@
  },
  "tv_last": {
   "http": 200,
-  "count": 109,
+  "count": 92,
   "uk_or_scotland": [
    {
-    "channel": "Sky Ultra HD",
+    "channel": "HBO Max",
     "country": "England",
     "country_id": 462
    },
    {
-    "channel": "SKY GO Extra",
-    "country": "England",
-    "country_id": 462
-   },
-   {
-    "channel": "Sky Sports Main Event",
-    "country": "England",
-    "country_id": 462
-   },
-   {
-    "channel": "BBC Radio 5 Live",
-    "country": "England",
-    "country_id": 462
-   },
-   {
-    "channel": "NOW",
-    "country": "England",
-    "country_id": 462
-   },
-   {
-    "channel": "Sky Sports Football",
-    "country": "England",
-    "country_id": 462
-   },
-   {
-    "channel": "Sky Go UK",
-    "country": "England",
-    "country_id": 462
-   },
-   {
-    "channel": "Rangers TV",
-    "country": "Scotland",
-    "country_id": 1161
-   },
-   {
-    "channel": "Celtic TV",
+    "channel": "HBO Max",
     "country": "Scotland",
     "country_id": 1161
    }
@@ -481,8 +402,13 @@
   "first_10": [
    {
     "channel": "DAZN",
-    "country": "Germany",
-    "country_id": 11
+    "country": "Canada",
+    "country_id": 1004
+   },
+   {
+    "channel": "Sky Sports",
+    "country": "Austria",
+    "country_id": 143
    },
    {
     "channel": "Paramount+",
@@ -490,132 +416,148 @@
     "country_id": 3483
    },
    {
-    "channel": "Sport TV",
-    "country": "Belarus",
-    "country_id": 212
+    "channel": "Sky Go",
+    "country": "Austria",
+    "country_id": 143
    },
    {
-    "channel": "Sky Ultra HD",
-    "country": "Republic of Ireland",
-    "country_id": 455
+    "channel": "Sky Sport Austria 1",
+    "country": "Austria",
+    "country_id": 143
    },
    {
-    "channel": "Sky Ultra HD",
-    "country": "England",
-    "country_id": 462
+    "channel": "ViX",
+    "country": "United States",
+    "country_id": 3483
    },
    {
-    "channel": "SKY GO Extra",
-    "country": "Republic of Ireland",
-    "country_id": 455
-   },
-   {
-    "channel": "SKY GO Extra",
-    "country": "England",
-    "country_id": 462
-   },
-   {
-    "channel": "Sky Sports Main Event",
-    "country": "Republic of Ireland",
-    "country_id": 455
-   },
-   {
-    "channel": "Sky Sports Main Event",
-    "country": "England",
-    "country_id": 462
+    "channel": "ViX",
+    "country": "Puerto Rico",
+    "country_id": 77580
    },
    {
     "channel": "beIN SPORTS CONNECT",
-    "country": "Australia",
-    "country_id": 98
+    "country": "Iraq",
+    "country_id": 107
+   },
+   {
+    "channel": "beIN SPORTS CONNECT",
+    "country": "Iran",
+    "country_id": 488
+   },
+   {
+    "channel": "beIN SPORTS CONNECT",
+    "country": "Algeria",
+    "country_id": 614
    }
   ]
  },
  "tv_next": {
   "http": 200,
-  "count": 1,
-  "uk_or_scotland": [],
+  "count": 4,
+  "uk_or_scotland": [
+   {
+    "channel": "Sky Sports Football",
+    "country": "England",
+    "country_id": 462
+   }
+  ],
   "first_10": [
    {
-    "channel": "Paramount+",
-    "country": "United States",
-    "country_id": 3483
+    "channel": "Setanta Sports 1",
+    "country": "International",
+    "country_id": 190324
+   },
+   {
+    "channel": "Sky Sports Football",
+    "country": "England",
+    "country_id": 462
+   },
+   {
+    "channel": "CelticPlayer",
+    "country": "International",
+    "country_id": 190324
+   },
+   {
+    "channel": "Telekanal Futbol",
+    "country": "Russia",
+    "country_id": 227
    }
   ]
  },
  "comments": {
   "http": 200,
-  "count": 59,
+  "count": 100,
   "sample": [
    {
     "minute": 1,
     "extra": null,
     "goal": false,
     "important": false,
-    "text": "Kick-off! Referee\uff1aJohn Beaton"
+    "text": "First half begins."
    },
    {
-    "minute": 4,
+    "minute": 1,
     "extra": null,
     "goal": false,
     "important": false,
-    "text": "Yellow Card - Emmanuel Fernandez"
+    "text": "Attempt missed. Panagiotis Andreou from Omonia Nicosia has a right-footed shot from the right side of the box that goes to the left. He was assisted by Ewandro."
+   },
+   {
+    "minute": 1,
+    "extra": null,
+    "goal": false,
+    "important": false,
+    "text": "Attempt missed. Panagiotis Andreou from Omonia Nicosia takes a right-footed shot from a tough angle on the right but misses to the left."
+   },
+   {
+    "minute": 3,
+    "extra": null,
+    "goal": false,
+    "important": false,
+    "text": "Attempt saved. Lo\u00efs Diony from Omonia Nicosia has his right-footed shot from the right side of the box saved in the bottom left corner by Sam Johnstone of Celti"
    },
    {
     "minute": 6,
     "extra": null,
     "goal": false,
-    "important": true,
-    "text": "Goal 1-0"
+    "important": false,
+    "text": "Attempt saved. Ewandro from Omonia Nicosia has a left-footed shot from the center of the box, but it's saved in the bottom left corner by Sam Johnstone of Celti"
    },
    {
     "minute": 6,
     "extra": null,
     "goal": false,
     "important": false,
-    "text": "Offside"
+    "text": "Ewandro from Omonia Nicosia misses a right-footed shot from the center of the box, sending it to the right."
    },
    {
-    "minute": 9,
-    "extra": null,
-    "goal": false,
-    "important": false,
-    "text": "Offside"
-   },
-   {
-    "minute": 13,
-    "extra": null,
-    "goal": false,
-    "important": false,
-    "text": "Offside"
-   },
-   {
-    "minute": 6,
-    "extra": null,
-    "goal": false,
-    "important": true,
-    "text": "Goal 1-0"
-   },
-   {
-    "minute": 33,
+    "minute": 11,
     "extra": null,
     "goal": true,
     "important": true,
-    "text": "Goal - Ryan Don Naderi 0-1"
+    "text": "Goal! Omonia Nicosia leads 1-0 against Celtic as Muamer Tankovic scores with a right-footed shot from the left side of the box into the top right corner."
    },
    {
-    "minute": 33,
+    "minute": 23,
     "extra": null,
     "goal": false,
     "important": true,
-    "text": "Shot - Ryan Don Naderi Right Footed Shot Goal"
+    "text": "Jure Balkovec from Omonia Nicosia receives a yellow card."
    },
    {
-    "minute": 74,
+    "minute": 23,
     "extra": null,
     "goal": true,
     "important": true,
-    "text": "Goal - Olwethu Makhanya 0-2"
+    "text": "Goal! The score is now 1-1 as Camilo Dur\u00e1n equalizes for Celtic with a left-footed shot from the center of the box, assisted by Benjamin Nygren."
+   },
+   {
+    "minute": 34,
+    "extra": null,
+    "goal": true,
+    "important": true,
+    "text": "Goal! Omonia Nicosia 2, Celtic 1. Ewandro scores for Omonia Nicosia with a left-footed shot from outside the box into the high center of the goal."
    }
   ]
  },
@@ -626,56 +568,64 @@
    {
     "type": "Corners",
     "value": {
-     "count": 66,
-     "average": 9.43
+     "count": 150,
+     "average": 8.82
     }
    },
    {
     "type": "Attacks",
     "value": {
-     "count": 803,
-     "average": 114.71
+     "count": 2032,
+     "average": 119.53
     }
    },
    {
     "type": "Dangerous Attacks",
     "value": {
-     "count": 475,
-     "average": 67.86
+     "count": 1220,
+     "average": 71.76
     }
    },
    {
     "type": "Ball Possession %",
     "value": {
-     "count": 428,
-     "average": 61.14
+     "count": 1039,
+     "average": 61.12
+    }
+   },
+   {
+    "type": "Penalties",
+    "value": {
+     "scored": 3,
+     "missed": 1,
+     "conversion_rate": 75
     }
    },
    {
     "type": "Offsides",
     "value": {
-     "count": 10,
-     "average": 1.43
+     "count": 28,
+     "average": 1.65
     }
    },
    {
     "type": "Goals",
     "value": {
      "all": {
-      "count": 14,
-      "average": 2,
+      "count": 41,
+      "average": 2.41,
       "first_goal": 2
      },
      "home": {
-      "count": 6,
-      "percentage": 42.86,
-      "average": 1.5,
+      "count": 25,
+      "percentage": 60.98,
+      "average": 2.78,
       "first_goal": 4
      },
      "away": {
-      "count": 8,
-      "percentage": 57.14,
-      "average": 2.67,
+      "count": 16,
+      "percentage": 39.02,
+      "average": 2,
       "first_goal": 2
      }
     }
@@ -683,56 +633,56 @@
    {
     "type": "Fouls",
     "value": {
-     "count": 75,
-     "average": 10.71
+     "count": 192,
+     "average": 11.29
     }
    },
    {
     "type": "Tackles",
     "value": {
-     "count": 113,
-     "average": 16.14,
-     "tackles_per_foul": 1.49,
-     "tackles_per_card": 14.13
+     "count": 269,
+     "average": 15.82,
+     "tackles_per_foul": 1.39,
+     "tackles_per_card": 9.28
     }
    },
    {
     "type": "Yellowcards",
     "value": {
-     "count": 8,
-     "average": 1.14,
+     "count": 30,
+     "average": 1.76,
      "player_id": 37732189,
      "player_name": "Colby Donovan",
-     "coach": 0,
-     "coach_average": 0
+     "coach": 1,
+     "coach_average": 0.06
     }
    },
    {
     "type": "Goals Conceded",
     "value": {
      "all": {
-      "count": 4,
-      "average": 0.57,
-      "first": 22
+      "count": 16,
+      "average": 0.94,
+      "first": 3
      },
      "home": {
-      "count": 2,
-      "percentage": 50,
-      "average": 0.5,
-      "first": 22
+      "count": 7,
+      "percentage": 43.75,
+      "average": 0.78,
+      "first": 3
      },
      "away": {
-      "count": 2,
-      "percentage": 50,
-      "average": 0.67,
-      "first": 33
+      "count": 9,
+      "percentage": 56.25,
+      "average": 1.13,
+      "first": 28
      }
     }
    },
    {
     "type": "Rating",
     "value": {
-     "value": "7.13"
+     "value": "7.06"
     }
    },
    {
@@ -740,62 +690,62 @@
     "value": {
      "over_0_5": {
       "matches": {
-       "count": 7,
+       "count": 17,
        "percentage": 100
       },
       "team": {
-       "count": 6,
-       "percentage": 85.71
+       "count": 15,
+       "percentage": 88.24
       }
      },
      "over_1_5": {
       "matches": {
-       "count": 4,
-       "percentage": 57.14
+       "count": 13,
+       "percentage": 76.47
       },
       "team": {
-       "count": 4,
-       "percentage": 57.14
+       "count": 11,
+       "percentage": 64.71
       }
      },
      "over_2_5": {
       "matches": {
-       "count": 4,
-       "percentage": 57.14
+       "count": 11,
+       "percentage": 64.71
       },
       "team": {
-       "count": 2,
-       "percentage": 28.57
+       "count": 6,
+       "percentage": 35.29
       }
      },
      "over_3_5": {
       "matches": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 7,
+       "percentage": 41.18
       },
       "team": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 4,
+       "percentage": 23.53
       }
      },
      "over_4_5": {
       "matches": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 4,
+       "percentage": 23.53
       },
       "team": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 3,
+       "percentage": 17.65
       }
      },
      "over_5_5": {
       "matches": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 3,
+       "percentage": 17.65
       },
       "team": {
-       "count": 0,
-       "percentage": 0
+       "count": 1,
+       "percentage": 5.88
       }
      }
     }
@@ -804,16 +754,16 @@
     "type": "Both Teams To Score",
     "value": {
      "all": {
-      "count": 3,
-      "percentage": 42.86
+      "count": 10,
+      "percentage": 58.82
      },
      "home": {
-      "count": 1,
-      "percentage": 33.33
+      "count": 5,
+      "percentage": 50
      },
      "away": {
-      "count": 2,
-      "percentage": 66.67
+      "count": 5,
+      "percentage": 50
      }
     }
    },
@@ -821,16 +771,16 @@
     "type": "Cleansheets",
     "value": {
      "all": {
-      "count": 3,
-      "percentage": 42.86
+      "count": 5,
+      "percentage": 29.41
      },
      "home": {
-      "count": 2,
-      "percentage": 66.67
+      "count": 3,
+      "percentage": 60
      },
      "away": {
-      "count": 1,
-      "percentage": 33.33
+      "count": 2,
+      "percentage": 40
      }
     }
    },
@@ -838,65 +788,65 @@
     "type": "Scoring Minutes",
     "value": {
      "0-15": {
-      "count": 3,
-      "percentage": 21.43
+      "count": 7,
+      "percentage": 17.07
      },
      "15-30": {
-      "count": 1,
-      "percentage": 7.14
+      "count": 4,
+      "percentage": 9.76
      },
      "30-45": {
-      "count": 4,
-      "percentage": 28.57
+      "count": 11,
+      "percentage": 26.83
      },
      "45-60": {
-      "count": 4,
-      "percentage": 28.57
+      "count": 9,
+      "percentage": 21.95
      },
      "60-75": {
-      "count": 1,
-      "percentage": 7.14
+      "count": 4,
+      "percentage": 9.76
      },
      "75-90": {
-      "count": 1,
-      "percentage": 7.14
+      "count": 6,
+      "percentage": 14.63
      }
     }
    },
    {
     "type": "Highest Rated Player",
     "value": {
-     "rating": 7.64,
-     "player_id": 37337212,
-     "player_name": "Arne Engels"
+     "rating": 8.45,
+     "player_id": 37582048,
+     "player_name": "Mika Joel Baur"
     }
    },
    {
     "type": "Conceded Scoring Minutes",
     "value": {
      "0-15": {
-      "count": 0,
-      "percentage": 0
+      "count": 2,
+      "percentage": 12.5
      },
      "15-30": {
-      "count": 1,
-      "percentage": 25
+      "count": 3,
+      "percentage": 18.75
      },
      "30-45": {
-      "count": 1,
+      "count": 4,
       "percentage": 25
      },
      "45-60": {
-      "count": 1,
-      "percentage": 25
+      "count": 2,
+      "percentage": 12.5
      },
      "60-75": {
-      "count": 1,
+      "count": 4,
       "percentage": 25
      },
      "75-90": {
-      "count": 0,
-      "percentage": 0
+      "count": 1,
+      "percentage": 6.25
      }
     }
    },
@@ -904,16 +854,16 @@
     "type": "Team Wins",
     "value": {
      "all": {
-      "count": 6,
-      "percentage": 85.71
+      "count": 13,
+      "percentage": 76.47
      },
      "home": {
-      "count": 3,
-      "percentage": 50
+      "count": 7,
+      "percentage": 53.85
      },
      "away": {
-      "count": 3,
-      "percentage": 50
+      "count": 6,
+      "percentage": 46.15
      }
     }
    },
@@ -921,25 +871,8 @@
     "type": "Team Draws",
     "value": {
      "all": {
-      "count": 0,
-      "percentage": 0
-     },
-     "home": {
-      "count": 0,
-      "percentage": 0
-     },
-     "away": {
-      "count": 0,
-      "percentage": 0
-     }
-    }
-   },
-   {
-    "type": "Team Lost",
-    "value": {
-     "all": {
       "count": 1,
-      "percentage": 14.29
+      "percentage": 5.88
      },
      "home": {
       "count": 1,
@@ -952,54 +885,71 @@
     }
    },
    {
-    "type": "Failed To Score",
+    "type": "Team Lost",
     "value": {
      "all": {
-      "count": 1,
-      "percentage": 14.29
+      "count": 3,
+      "percentage": 17.65
      },
      "home": {
       "count": 1,
-      "percentage": 100,
-      "overall_percentage": 14.29
+      "percentage": 33.33
      },
      "away": {
-      "count": 0,
-      "percentage": 0,
-      "overall_percentage": 0
+      "count": 2,
+      "percentage": 66.67
+     }
+    }
+   },
+   {
+    "type": "Failed To Score",
+    "value": {
+     "all": {
+      "count": 2,
+      "percentage": 11.76
+     },
+     "home": {
+      "count": 1,
+      "percentage": 50,
+      "overall_percentage": 5.88
+     },
+     "away": {
+      "count": 1,
+      "percentage": 50,
+      "overall_percentage": 5.88
      }
     }
    },
    {
     "type": "Shots",
     "value": {
-     "total": 140,
-     "on_target": 58,
+     "total": 353,
+     "on_target": 137,
      "on_target_pct": null,
-     "off_target": 51,
-     "inside_box": 104,
-     "outside_box": 36,
-     "blocked": 30,
-     "average": 20,
+     "off_target": 125,
+     "inside_box": 246,
+     "outside_box": 107,
+     "blocked": 91,
+     "average": 20.76,
      "shot_frequency": null,
-     "shot_conversion_rate_pct": 1
+     "shot_conversion_rate_pct": 3
     }
    },
    {
     "type": "Average Player Height",
     "value": {
-     "avg_defender_height": 183.78,
-     "avg_midfielder_height": 178.14,
+     "avg_defender_height": 183.4,
+     "avg_midfielder_height": 178.5,
      "avg_goalkeeper_height": 191.67,
-     "avg_attacker_height": 181.75,
-     "avg_total_height": 181.67
+     "avg_attacker_height": 179.4,
+     "avg_total_height": 181.41
     }
    },
    {
     "type": "Players Footing",
     "value": {
-     "left": 9,
-     "right": 20,
+     "left": 10,
+     "right": 21,
      "unknown": 1
     }
    },
@@ -1008,46 +958,46 @@
     "value": {
      "most_appearing_players": [
       {
-       "player_id": 172104,
-       "matches": 7
-      },
-      {
-       "player_id": 262280,
-       "matches": 7
-      },
-      {
-       "player_id": 15169863,
-       "matches": 7
-      },
-      {
-       "player_id": 19979885,
-       "matches": 7
-      },
-      {
        "player_id": 37709508,
-       "matches": 7
+       "matches": 17
+      },
+      {
+       "player_id": 8585,
+       "matches": 16
+      },
+      {
+       "player_id": 123659,
+       "matches": 15
+      },
+      {
+       "player_id": 172960,
+       "matches": 15
+      },
+      {
+       "player_id": 37732189,
+       "matches": 15
       }
      ],
      "longest_appearing_players": [
       {
-       "player_id": 262280,
-       "minutes": 560
-      },
-      {
-       "player_id": 1712,
-       "minutes": 540
-      },
-      {
        "player_id": 8585,
-       "minutes": 540
+       "minutes": 1410
       },
       {
-       "player_id": 529045,
-       "minutes": 540
+       "player_id": 123659,
+       "minutes": 1346
+      },
+      {
+       "player_id": 37709508,
+       "minutes": 1222
       },
       {
        "player_id": 37732189,
-       "minutes": 498
+       "minutes": 1161
+      },
+      {
+       "player_id": 172960,
+       "minutes": 1129
       }
      ]
     }
@@ -1057,34 +1007,34 @@
     "value": {
      "most_substituted_players": [
       {
+       "player_id": 37709508,
+       "in": 1,
+       "out": 14,
+       "total": 15
+      },
+      {
        "player_id": 172104,
-       "in": 7,
-       "out": 0,
-       "total": 7
+       "in": 13,
+       "out": 1,
+       "total": 14
+      },
+      {
+       "player_id": 172960,
+       "in": 1,
+       "out": 9,
+       "total": 10
       },
       {
        "player_id": 15169863,
-       "in": 6,
-       "out": 1,
-       "total": 7
-      },
-      {
-       "player_id": 37709508,
-       "in": 1,
-       "out": 6,
-       "total": 7
+       "in": 8,
+       "out": 2,
+       "total": 10
       },
       {
        "player_id": 18584306,
-       "in": 1,
-       "out": 4,
-       "total": 5
-      },
-      {
-       "player_id": 19979885,
-       "in": 1,
-       "out": 4,
-       "total": 5
+       "in": 4,
+       "out": 6,
+       "total": 10
       }
      ]
     }
@@ -1096,6 +1046,22 @@
       {
        "player_id": 37563550,
        "total": 2
+      },
+      {
+       "player_id": 35659846,
+       "total": 1
+      },
+      {
+       "player_id": 37342595,
+       "total": 1
+      },
+      {
+       "player_id": 37582048,
+       "total": 1
+      },
+      {
+       "player_id": 37598290,
+       "total": 1
       }
      ]
     }
@@ -1103,35 +1069,35 @@
    {
     "type": "Fouls Per Card",
     "value": {
-     "fouls_per_card": "9.50",
-     "cards_per_foul": "0.11"
+     "fouls_per_card": "6.23",
+     "cards_per_foul": "0.16"
     }
    },
    {
     "type": "Scoring Frequency",
     "value": {
-     "scoring_frequency": 45
+     "scoring_frequency": 37.32
     }
    },
    {
     "type": "Total Minutes Played",
     "value": {
-     "total_minutes_played": 630
+     "total_minutes_played": 1530
     }
    },
    {
     "type": "Most Scored Half",
     "value": {
      "most_scored_half": "1st-half",
-     "most_scored_half_goals": 10,
+     "most_scored_half_goals": 31,
      "details": {
       "1st-half": {
        "period": "1st-half",
-       "total": 10
+       "total": 31
       },
       "2nd-half": {
        "period": "2nd-half",
-       "total": 8
+       "total": 26
       }
      }
     }
@@ -1146,33 +1112,33 @@
    {
     "type": "Interception Stats",
     "value": {
-     "total_interceptions": 58,
-     "interceptions_per_game": 8.29
+     "total_interceptions": 133,
+     "interceptions_per_game": 7.82
     }
    },
    {
     "type": "Pass Stats",
     "value": {
-     "passes_per_game": 599.43,
-     "passes_per_goal": 299.71,
-     "total_passes": 4196,
-     "passes_per_shot": 29.97
+     "passes_per_game": 603.71,
+     "passes_per_goal": 293.23,
+     "total_passes": 10263,
+     "passes_per_shot": 29.07
     }
    },
    {
     "type": "Assist Stats",
     "value": {
-     "minutes_per_assist": 63,
-     "assists_per_game": 1.43,
-     "total_assists": 10
+     "minutes_per_assist": 61.2,
+     "assists_per_game": 1.47,
+     "total_assists": 25
     }
    },
    {
     "type": "Half Results",
     "value": {
-     "won_both_halves": 1,
-     "scored_both_halves": 1,
-     "comebacks": 0
+     "won_both_halves": 4,
+     "scored_both_halves": 5,
+     "comebacks": 1
     }
    },
    {
@@ -1188,20 +1154,8 @@
        "player": 172960
       },
       {
-       "team": "United States",
-       "player": 262280
-      },
-      {
        "team": "Finland",
        "player": 529045
-      },
-      {
-       "team": "Denmark",
-       "player": 15061513
-      },
-      {
-       "team": "Tunisia",
-       "player": 15169863
       },
       {
        "team": "Egypt",
@@ -1212,48 +1166,24 @@
        "player": 19979885
       },
       {
-       "team": "Denmark U21",
-       "player": 23698076
-      },
-      {
-       "team": "Korea Republic",
+       "team": "Korea Republic U23",
        "player": 37563550
       },
       {
-       "team": "Germany",
+       "team": "Germany U21",
        "player": 37582048
-      },
-      {
-       "team": "Netherlands U19",
-       "player": 37709264
       },
       {
        "team": "Colombia",
        "player": 37709508
       },
       {
-       "team": "England U19",
-       "player": 37714106
-      },
-      {
        "team": "England U20",
        "player": 37714106
       },
       {
-       "team": "England U18",
+       "team": "England U19",
        "player": 37721324
-      },
-      {
-       "team": "USA U17",
-       "player": 37721324
-      },
-      {
-       "team": "Scotland",
-       "player": 37732189
-      },
-      {
-       "team": "Scotland U21",
-       "player": 37732189
       }
      ]
     }
@@ -1261,21 +1191,21 @@
    {
     "type": "Injury Time Goals",
     "value": {
-     "total": 1,
-     "average": 0.14
+     "total": 2,
+     "average": 0.12
     }
    },
    {
     "type": "Goal Results",
     "value": {
-     "gf_over_0_5": 6,
-     "gf_over_1_5": 4,
-     "gf_over_2_5": 2,
-     "gf_over_3_5": 1,
-     "gf_over_4_5": 1,
-     "ga_over_0_5": 4,
-     "ga_over_1_5": 0,
-     "ga_over_2_5": 0,
+     "gf_over_0_5": 15,
+     "gf_over_1_5": 11,
+     "gf_over_2_5": 6,
+     "gf_over_3_5": 4,
+     "gf_over_4_5": 3,
+     "ga_over_0_5": 12,
+     "ga_over_1_5": 3,
+     "ga_over_2_5": 1,
      "ga_over_3_5": 0,
      "ga_over_4_5": 0
     }
@@ -1283,9 +1213,9 @@
    {
     "type": "Games Played",
     "value": {
-     "total": 7,
-     "home": 4,
-     "away": 3
+     "total": 17,
+     "home": 9,
+     "away": 8
     }
    }
   ],
@@ -1300,56 +1230,64 @@
    {
     "type": 34,
     "value": {
-     "count": 66,
-     "average": 9.43
+     "count": 150,
+     "average": 8.82
     }
    },
    {
     "type": 43,
     "value": {
-     "count": 803,
-     "average": 114.71
+     "count": 2032,
+     "average": 119.53
     }
    },
    {
     "type": 44,
     "value": {
-     "count": 475,
-     "average": 67.86
+     "count": 1220,
+     "average": 71.76
     }
    },
    {
     "type": 45,
     "value": {
-     "count": 428,
-     "average": 61.14
+     "count": 1039,
+     "average": 61.12
+    }
+   },
+   {
+    "type": 47,
+    "value": {
+     "scored": 3,
+     "missed": 1,
+     "conversion_rate": 75
     }
    },
    {
     "type": 51,
     "value": {
-     "count": 10,
-     "average": 1.43
+     "count": 28,
+     "average": 1.65
     }
    },
    {
     "type": 52,
     "value": {
      "all": {
-      "count": 14,
-      "average": 2,
+      "count": 41,
+      "average": 2.41,
       "first_goal": 2
      },
      "home": {
-      "count": 6,
-      "percentage": 42.86,
-      "average": 1.5,
+      "count": 25,
+      "percentage": 60.98,
+      "average": 2.78,
       "first_goal": 4
      },
      "away": {
-      "count": 8,
-      "percentage": 57.14,
-      "average": 2.67,
+      "count": 16,
+      "percentage": 39.02,
+      "average": 2,
       "first_goal": 2
      }
     }
@@ -1357,56 +1295,56 @@
    {
     "type": 56,
     "value": {
-     "count": 75,
-     "average": 10.71
+     "count": 192,
+     "average": 11.29
     }
    },
    {
     "type": 78,
     "value": {
-     "count": 113,
-     "average": 16.14,
-     "tackles_per_foul": 1.49,
-     "tackles_per_card": 14.13
+     "count": 269,
+     "average": 15.82,
+     "tackles_per_foul": 1.39,
+     "tackles_per_card": 9.28
     }
    },
    {
     "type": 84,
     "value": {
-     "count": 8,
-     "average": 1.14,
+     "count": 30,
+     "average": 1.76,
      "player_id": 37732189,
      "player_name": "Colby Donovan",
-     "coach": 0,
-     "coach_average": 0
+     "coach": 1,
+     "coach_average": 0.06
     }
    },
    {
     "type": 88,
     "value": {
      "all": {
-      "count": 4,
-      "average": 0.57,
-      "first": 22
+      "count": 16,
+      "average": 0.94,
+      "first": 3
      },
      "home": {
-      "count": 2,
-      "percentage": 50,
-      "average": 0.5,
-      "first": 22
+      "count": 7,
+      "percentage": 43.75,
+      "average": 0.78,
+      "first": 3
      },
      "away": {
-      "count": 2,
-      "percentage": 50,
-      "average": 0.67,
-      "first": 33
+      "count": 9,
+      "percentage": 56.25,
+      "average": 1.13,
+      "first": 28
      }
     }
    },
    {
     "type": 118,
     "value": {
-     "value": "7.13"
+     "value": "7.06"
     }
    },
    {
@@ -1414,62 +1352,62 @@
     "value": {
      "over_0_5": {
       "matches": {
-       "count": 7,
+       "count": 17,
        "percentage": 100
       },
       "team": {
-       "count": 6,
-       "percentage": 85.71
+       "count": 15,
+       "percentage": 88.24
       }
      },
      "over_1_5": {
       "matches": {
-       "count": 4,
-       "percentage": 57.14
+       "count": 13,
+       "percentage": 76.47
       },
       "team": {
-       "count": 4,
-       "percentage": 57.14
+       "count": 11,
+       "percentage": 64.71
       }
      },
      "over_2_5": {
       "matches": {
-       "count": 4,
-       "percentage": 57.14
+       "count": 11,
+       "percentage": 64.71
       },
       "team": {
-       "count": 2,
-       "percentage": 28.57
+       "count": 6,
+       "percentage": 35.29
       }
      },
      "over_3_5": {
       "matches": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 7,
+       "percentage": 41.18
       },
       "team": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 4,
+       "percentage": 23.53
       }
      },
      "over_4_5": {
       "matches": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 4,
+       "percentage": 23.53
       },
       "team": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 3,
+       "percentage": 17.65
       }
      },
      "over_5_5": {
       "matches": {
-       "count": 1,
-       "percentage": 14.29
+       "count": 3,
+       "percentage": 17.65
       },
       "team": {
-       "count": 0,
-       "percentage": 0
+       "count": 1,
+       "percentage": 5.88
       }
      }
     }
@@ -1478,16 +1416,16 @@
     "type": 192,
     "value": {
      "all": {
-      "count": 3,
-      "percentage": 42.86
+      "count": 10,
+      "percentage": 58.82
      },
      "home": {
-      "count": 1,
-      "percentage": 33.33
+      "count": 5,
+      "percentage": 50
      },
      "away": {
-      "count": 2,
-      "percentage": 66.67
+      "count": 5,
+      "percentage": 50
      }
     }
    },
@@ -1495,16 +1433,16 @@
     "type": 194,
     "value": {
      "all": {
-      "count": 3,
-      "percentage": 42.86
+      "count": 5,
+      "percentage": 29.41
      },
      "home": {
-      "count": 2,
-      "percentage": 66.67
+      "count": 3,
+      "percentage": 60
      },
      "away": {
-      "count": 1,
-      "percentage": 33.33
+      "count": 2,
+      "percentage": 40
      }
     }
    },
@@ -1512,65 +1450,65 @@
     "type": 196,
     "value": {
      "0-15": {
-      "count": 3,
-      "percentage": 21.43
+      "count": 7,
+      "percentage": 17.07
      },
      "15-30": {
-      "count": 1,
-      "percentage": 7.14
+      "count": 4,
+      "percentage": 9.76
      },
      "30-45": {
-      "count": 4,
-      "percentage": 28.57
+      "count": 11,
+      "percentage": 26.83
      },
      "45-60": {
-      "count": 4,
-      "percentage": 28.57
+      "count": 9,
+      "percentage": 21.95
      },
      "60-75": {
-      "count": 1,
-      "percentage": 7.14
+      "count": 4,
+      "percentage": 9.76
      },
      "75-90": {
-      "count": 1,
-      "percentage": 7.14
+      "count": 6,
+      "percentage": 14.63
      }
     }
    },
    {
     "type": 211,
     "value": {
-     "rating": 7.64,
-     "player_id": 37337212,
-     "player_name": "Arne Engels"
+     "rating": 8.45,
+     "player_id": 37582048,
+     "player_name": "Mika Joel Baur"
     }
    },
    {
     "type": 213,
     "value": {
      "0-15": {
-      "count": 0,
-      "percentage": 0
+      "count": 2,
+      "percentage": 12.5
      },
      "15-30": {
-      "count": 1,
-      "percentage": 25
+      "count": 3,
+      "percentage": 18.75
      },
      "30-45": {
-      "count": 1,
+      "count": 4,
       "percentage": 25
      },
      "45-60": {
-      "count": 1,
-      "percentage": 25
+      "count": 2,
+      "percentage": 12.5
      },
      "60-75": {
-      "count": 1,
+      "count": 4,
       "percentage": 25
      },
      "75-90": {
-      "count": 0,
-      "percentage": 0
+      "count": 1,
+      "percentage": 6.25
      }
     }
    },
@@ -1578,16 +1516,16 @@
     "type": 214,
     "value": {
      "all": {
-      "count": 6,
-      "percentage": 85.71
+      "count": 13,
+      "percentage": 76.47
      },
      "home": {
-      "count": 3,
-      "percentage": 50
+      "count": 7,
+      "percentage": 53.85
      },
      "away": {
-      "count": 3,
-      "percentage": 50
+      "count": 6,
+      "percentage": 46.15
      }
     }
    },
@@ -1595,25 +1533,8 @@
     "type": 215,
     "value": {
      "all": {
-      "count": 0,
-      "percentage": 0
-     },
-     "home": {
-      "count": 0,
-      "percentage": 0
-     },
-     "away": {
-      "count": 0,
-      "percentage": 0
-     }
-    }
-   },
-   {
-    "type": 216,
-    "value": {
-     "all": {
       "count": 1,
-      "percentage": 14.29
+      "percentage": 5.88
      },
      "home": {
       "count": 1,
@@ -1626,54 +1547,71 @@
     }
    },
    {
-    "type": 575,
+    "type": 216,
     "value": {
      "all": {
-      "count": 1,
-      "percentage": 14.29
+      "count": 3,
+      "percentage": 17.65
      },
      "home": {
       "count": 1,
-      "percentage": 100,
-      "overall_percentage": 14.29
+      "percentage": 33.33
      },
      "away": {
-      "count": 0,
-      "percentage": 0,
-      "overall_percentage": 0
+      "count": 2,
+      "percentage": 66.67
+     }
+    }
+   },
+   {
+    "type": 575,
+    "value": {
+     "all": {
+      "count": 2,
+      "percentage": 11.76
+     },
+     "home": {
+      "count": 1,
+      "percentage": 50,
+      "overall_percentage": 5.88
+     },
+     "away": {
+      "count": 1,
+      "percentage": 50,
+      "overall_percentage": 5.88
      }
     }
    },
    {
     "type": 1677,
     "value": {
-     "total": 140,
-     "on_target": 58,
+     "total": 353,
+     "on_target": 137,
      "on_target_pct": null,
-     "off_target": 51,
-     "inside_box": 104,
-     "outside_box": 36,
-     "blocked": 30,
-     "average": 20,
+     "off_target": 125,
+     "inside_box": 246,
+     "outside_box": 107,
+     "blocked": 91,
+     "average": 20.76,
      "shot_frequency": null,
-     "shot_conversion_rate_pct": 1
+     "shot_conversion_rate_pct": 3
     }
    },
    {
     "type": 9672,
     "value": {
-     "avg_defender_height": 183.78,
-     "avg_midfielder_height": 178.14,
+     "avg_defender_height": 183.4,
+     "avg_midfielder_height": 178.5,
      "avg_goalkeeper_height": 191.67,
-     "avg_attacker_height": 181.75,
-     "avg_total_height": 181.67
+     "avg_attacker_height": 179.4,
+     "avg_total_height": 181.41
     }
    },
    {
     "type": 9675,
     "value": {
-     "left": 9,
-     "right": 20,
+     "left": 10,
+     "right": 21,
      "unknown": 1
     }
    },
@@ -1682,46 +1620,46 @@
     "value": {
      "most_appearing_players": [
       {
-       "player_id": 172104,
-       "matches": 7
-      },
-      {
-       "player_id": 262280,
-       "matches": 7
-      },
-      {
-       "player_id": 15169863,
-       "matches": 7
-      },
-      {
-       "player_id": 19979885,
-       "matches": 7
-      },
-      {
        "player_id": 37709508,
-       "matches": 7
+       "matches": 17
+      },
+      {
+       "player_id": 8585,
+       "matches": 16
+      },
+      {
+       "player_id": 123659,
+       "matches": 15
+      },
+      {
+       "player_id": 172960,
+       "matches": 15
+      },
+      {
+       "player_id": 37732189,
+       "matches": 15
       }
      ],
      "longest_appearing_players": [
       {
-       "player_id": 262280,
-       "minutes": 560
-      },
-      {
-       "player_id": 1712,
-       "minutes": 540
-      },
-      {
        "player_id": 8585,
-       "minutes": 540
+       "minutes": 1410
       },
       {
-       "player_id": 529045,
-       "minutes": 540
+       "player_id": 123659,
+       "minutes": 1346
+      },
+      {
+       "player_id": 37709508,
+       "minutes": 1222
       },
       {
        "player_id": 37732189,
-       "minutes": 498
+       "minutes": 1161
+      },
+      {
+       "player_id": 172960,
+       "minutes": 1129
       }
      ]
     }
@@ -1731,34 +1669,34 @@
     "value": {
      "most_substituted_players": [
       {
+       "player_id": 37709508,
+       "in": 1,
+       "out": 14,
+       "total": 15
+      },
+      {
        "player_id": 172104,
-       "in": 7,
-       "out": 0,
-       "total": 7
+       "in": 13,
+       "out": 1,
+       "total": 14
+      },
+      {
+       "player_id": 172960,
+       "in": 1,
+       "out": 9,
+       "total": 10
       },
       {
        "player_id": 15169863,
-       "in": 6,
-       "out": 1,
-       "total": 7
-      },
-      {
-       "player_id": 37709508,
-       "in": 1,
-       "out": 6,
-       "total": 7
+       "in": 8,
+       "out": 2,
+       "total": 10
       },
       {
        "player_id": 18584306,
-       "in": 1,
-       "out": 4,
-       "total": 5
-      },
-      {
-       "player_id": 19979885,
-       "in": 1,
-       "out": 4,
-       "total": 5
+       "in": 4,
+       "out": 6,
+       "total": 10
       }
      ]
     }
@@ -1770,6 +1708,22 @@
       {
        "player_id": 37563550,
        "total": 2
+      },
+      {
+       "player_id": 35659846,
+       "total": 1
+      },
+      {
+       "player_id": 37342595,
+       "total": 1
+      },
+      {
+       "player_id": 37582048,
+       "total": 1
+      },
+      {
+       "player_id": 37598290,
+       "total": 1
       }
      ]
     }
@@ -1777,35 +1731,35 @@
    {
     "type": 9683,
     "value": {
-     "fouls_per_card": "9.50",
-     "cards_per_foul": "0.11"
+     "fouls_per_card": "6.23",
+     "cards_per_foul": "0.16"
     }
    },
    {
     "type": 27248,
     "value": {
-     "scoring_frequency": 45
+     "scoring_frequency": 37.32
     }
    },
    {
     "type": 27249,
     "value": {
-     "total_minutes_played": 630
+     "total_minutes_played": 1530
     }
    },
    {
     "type": 27250,
     "value": {
      "most_scored_half": "1st-half",
-     "most_scored_half_goals": 10,
+     "most_scored_half_goals": 31,
      "details": {
       "1st-half": {
        "period": "1st-half",
-       "total": 10
+       "total": 31
       },
       "2nd-half": {
        "period": "2nd-half",
-       "total": 8
+       "total": 26
       }
      }
     }
@@ -1820,33 +1774,33 @@
    {
     "type": 27252,
     "value": {
-     "total_interceptions": 58,
-     "interceptions_per_game": 8.29
+     "total_interceptions": 133,
+     "interceptions_per_game": 7.82
     }
    },
    {
     "type": 27253,
     "value": {
-     "passes_per_game": 599.43,
-     "passes_per_goal": 299.71,
-     "total_passes": 4196,
-     "passes_per_shot": 29.97
+     "passes_per_game": 603.71,
+     "passes_per_goal": 293.23,
+     "total_passes": 10263,
+     "passes_per_shot": 29.07
     }
    },
    {
     "type": 27254,
     "value": {
-     "minutes_per_assist": 63,
-     "assists_per_game": 1.43,
-     "total_assists": 10
+     "minutes_per_assist": 61.2,
+     "assists_per_game": 1.47,
+     "total_assists": 25
     }
    },
    {
     "type": 27256,
     "value": {
-     "won_both_halves": 1,
-     "scored_both_halves": 1,
-     "comebacks": 0
+     "won_both_halves": 4,
+     "scored_both_halves": 5,
+     "comebacks": 1
     }
    },
    {
@@ -1862,20 +1816,8 @@
        "player": 172960
       },
       {
-       "team": "United States",
-       "player": 262280
-      },
-      {
        "team": "Finland",
        "player": 529045
-      },
-      {
-       "team": "Denmark",
-       "player": 15061513
-      },
-      {
-       "team": "Tunisia",
-       "player": 15169863
       },
       {
        "team": "Egypt",
@@ -1886,48 +1828,24 @@
        "player": 19979885
       },
       {
-       "team": "Denmark U21",
-       "player": 23698076
-      },
-      {
-       "team": "Korea Republic",
+       "team": "Korea Republic U23",
        "player": 37563550
       },
       {
-       "team": "Germany",
+       "team": "Germany U21",
        "player": 37582048
-      },
-      {
-       "team": "Netherlands U19",
-       "player": 37709264
       },
       {
        "team": "Colombia",
        "player": 37709508
       },
       {
-       "team": "England U19",
-       "player": 37714106
-      },
-      {
        "team": "England U20",
        "player": 37714106
       },
       {
-       "team": "England U18",
+       "team": "England U19",
        "player": 37721324
-      },
-      {
-       "team": "USA U17",
-       "player": 37721324
-      },
-      {
-       "team": "Scotland",
-       "player": 37732189
-      },
-      {
-       "team": "Scotland U21",
-       "player": 37732189
       }
      ]
     }
@@ -1935,21 +1853,21 @@
    {
     "type": 27260,
     "value": {
-     "total": 1,
-     "average": 0.14
+     "total": 2,
+     "average": 0.12
     }
    },
    {
     "type": 27261,
     "value": {
-     "gf_over_0_5": 6,
-     "gf_over_1_5": 4,
-     "gf_over_2_5": 2,
-     "gf_over_3_5": 1,
-     "gf_over_4_5": 1,
-     "ga_over_0_5": 4,
-     "ga_over_1_5": 0,
-     "ga_over_2_5": 0,
+     "gf_over_0_5": 15,
+     "gf_over_1_5": 11,
+     "gf_over_2_5": 6,
+     "gf_over_3_5": 4,
+     "gf_over_4_5": 3,
+     "ga_over_0_5": 12,
+     "ga_over_1_5": 3,
+     "ga_over_2_5": 1,
      "ga_over_3_5": 0,
      "ga_over_4_5": 0
     }
@@ -1957,9 +1875,9 @@
    {
     "type": 27263,
     "value": {
-     "total": 7,
-     "home": 4,
-     "away": 3
+     "total": 17,
+     "home": 9,
+     "away": 8
     }
    }
   ],
@@ -1969,7 +1887,7 @@
  },
  "stats_plain": {
   "http": 200,
-  "seasons": 59,
+  "seasons": 58,
   "first_season_stats": [],
   "season_ids": [
    718,
@@ -2003,7 +1921,6 @@
    20922,
    21638,
    23026,
-   23031,
    23565,
    23619,
    23690,
