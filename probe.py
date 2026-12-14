@@ -1,10 +1,11 @@
-"""Probe round 2: ratings in lineups.details, TV channel names, team season stats, commentary sample.
+"""Probe: which seasons Sportmonks lists for Celtic's domestic competitions, and whether
+an older season's fixtures can be reached on the current plan.
 Writes docs/probe.json (no secrets). Safe to delete after use."""
 import json, os, time, urllib.parse, urllib.request, urllib.error
 
 TOKEN = os.environ["SPORTMONKS_TOKEN"]
 BASE = "https://api.sportmonks.com/v3/football/"
-TEAM = 53
+LEAGUES = {501: "Premiership", 510: "League Cup", 507: "Scottish Cup"}
 
 
 def get(path, **params):
@@ -24,95 +25,24 @@ def get(path, **params):
         return 0, {"error": str(e)}
 
 
-out = {"ran_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
-fx = json.load(open("docs/fixtures.json"))["fixtures"]
-done = sorted([x for x in fx if x.get("finished") and not x.get("void")], key=lambda x: x["ts"])
-nxt = sorted([x for x in fx if not x.get("finished")], key=lambda x: x["ts"])
-LAST = done[-1]["id"]
-NEXT = nxt[0]["id"] if nxt else None
-
-# 1. Player match stats + ratings
-code, b = get(f"fixtures/{LAST}", include="lineups.details.type")
-out["lineups_details"] = {"http": code}
-if code == 200:
-    lu = b["data"].get("lineups", [])
-    names = {}
-    for p in lu:
-        for d in p.get("details", []):
-            t = d.get("type") or {}
-            names[d.get("type_id")] = t.get("name")
-    out["lineups_details"]["type_ids_seen"] = names
-    out["lineups_details"]["rating_present"] = any(
-        (d.get("type") or {}).get("name", "").lower() == "rating" or d.get("type_id") == 118
-        for p in lu for d in p.get("details", [])
-    )
-    ex = [p for p in lu if p.get("details")][:2]
-    out["lineups_details"]["example_players"] = [
-        {"name": p.get("player_name"), "team_id": p.get("team_id"), "type_id": p.get("type_id"),
-         "details": [{"type": (d.get("type") or {}).get("name"), "value": d.get("data")} for d in p["details"]][:40]}
-        for p in ex
-    ]
-else:
-    out["lineups_details"]["error"] = b.get("message") or b
-
-# 2. TV channels with names (last + next)
-for tag, fid in (("last", LAST), ("next", NEXT)):
-    if not fid:
-        continue
-    code, b = get(f"fixtures/{fid}", include="tvStations.tvStation;tvStations.country")
-    e = {"http": code}
+out = {"ran_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "leagues": {}}
+for lid, name in LEAGUES.items():
+    code, b = get(f"leagues/{lid}", include="seasons")
+    e = {"name": name, "http": code}
     if code == 200:
-        rows = []
-        for t in b["data"].get("tvstations", b["data"].get("tvStations", [])):
-            rows.append({"channel": (t.get("tvstation") or {}).get("name"),
-                         "country": (t.get("country") or {}).get("name"),
-                         "country_id": t.get("country_id")})
-        e["count"] = len(rows)
-        e["uk_or_scotland"] = [r for r in rows if (r.get("country") or "").lower() in ("united kingdom", "scotland", "england", "uk", "ireland")]
-        e["first_10"] = rows[:10]
+        seasons = sorted((s.get("name") for s in (b["data"].get("seasons") or []) if s.get("name")))
+        e["seasons_listed"] = len(seasons)
+        e["oldest"] = seasons[0] if seasons else None
+        e["newest"] = seasons[-1] if seasons else None
+        e["all"] = seasons
     else:
         e["error"] = b.get("message") or b
-    out[f"tv_{tag}"] = e
+    out["leagues"][str(lid)] = e
 
-# 3. Commentary sample
-code, b = get(f"fixtures/{LAST}", include="comments")
-out["comments"] = {"http": code}
-if code == 200:
-    cs = b["data"].get("comments", [])
-    out["comments"]["count"] = len(cs)
-    out["comments"]["sample"] = [{"minute": c.get("minute"), "extra": c.get("extra_minute"), "goal": c.get("is_goal"),
-                                  "important": c.get("is_important"), "text": (c.get("comment") or "")[:160]}
-                                 for c in cs[:6] + [c for c in cs if c.get("is_important")][:4]]
-
-# 4. Team season stats
-code, lg = get("leagues/501", include="currentSeason")
-sid = None
-if code == 200:
-    sid = (lg["data"].get("currentseason") or lg["data"].get("currentSeason") or {}).get("id")
-for name, params in (
-    ("stats_details_type", dict(include="statistics.details.type", filters=f"teamStatisticSeasons:{sid}")),
-    ("stats_details", dict(include="statistics.details", filters=f"teamStatisticSeasons:{sid}")),
-    ("stats_plain", dict(include="statistics")),
-):
-    code, b = get(f"teams/{TEAM}", **params)
-    e = {"http": code}
-    if code == 200:
-        st = b["data"].get("statistics", [])
-        e["seasons"] = len(st)
-        rows = []
-        for s in st[:1]:
-            for d in s.get("details", [])[:60]:
-                rows.append({"type": (d.get("type") or {}).get("name") or d.get("type_id"), "value": d.get("value")})
-        e["first_season_stats"] = rows
-        e["season_ids"] = [s.get("season_id") for s in st]
-    else:
-        e["error"] = b.get("message") or b
-    out[name] = e
-
-# 5. Topscorer types
-for flt in ("seasontopscorerTypes:208", "seasontopscorerTypes:209", "seasontopscorerTypes:83,84,208,209"):
-    code, b = get(f"topscorers/seasons/{sid}", include="player", filters=flt)
-    out["topscorers " + flt] = {"http": code, "rows": len(b.get("data", [])) if code == 200 else b.get("message")}
+# Can we reach an old Premiership season's fixtures today (expect a plan restriction)?
+code, b = get("fixtures/between/2019-08-01/2019-08-31/53")
+out["reach_2019_fixtures"] = {"http": code, "count": len(b.get("data") or []) if code == 200 else None,
+                              "message": b.get("message") if isinstance(b, dict) else None}
 
 json.dump(out, open("docs/probe.json", "w"), indent=1)
-print("done")
+print(json.dumps({k: (v if k != "leagues" else {i: {x: y for x, y in l.items() if x != "all"} for i, l in v.items()}) for k, v in out.items()}, indent=1))
