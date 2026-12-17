@@ -415,7 +415,15 @@
   }
  ],
  "sidelined": {
-  "home": [],
+  "home": [
+   {
+    "player": "Connor Ronan",
+    "type": "Inner Ligament Injury",
+    "since": "2026-11-07",
+    "until": null,
+    "missed": 7
+   }
+  ],
   "away": [
    {
     "player": "Alistair Johnston",
@@ -2467,5 +2475,5 @@
    }
   ]
  },
- "updated_at": "2026-12-16T01:45:11.495187+00:00"
+ "updated_at": "2026-12-17T15:29:53.262825+00:00"
 }
