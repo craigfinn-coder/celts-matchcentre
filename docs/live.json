@@ -591,6 +591,10 @@
    "away": "Martin O'Neill",
    "home": "Mario Frick"
   },
+  "weather": {
+   "temp_c": 5,
+   "desc": "moderate rain"
+  },
   "tv": [
    "Sky Sports Football"
   ]
@@ -2475,5 +2479,5 @@
    }
   ]
  },
- "updated_at": "2026-12-17T15:29:53.262825+00:00"
+ "updated_at": "2026-12-18T00:02:05.641514+00:00"
 }
