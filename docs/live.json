@@ -596,7 +596,9 @@
    "desc": "moderate rain"
   },
   "tv": [
-   "Sky Sports Football"
+   "Sky Sports Football",
+   "Celtic TV",
+   "RedTV"
   ]
  },
  "season_stats": {
@@ -2479,5 +2481,5 @@
    }
   ]
  },
- "updated_at": "2026-12-18T18:31:17.521121+00:00"
+ "updated_at": "2026-12-19T13:43:15.594303+00:00"
 }
