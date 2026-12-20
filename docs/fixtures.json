@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T10:57:49+00:00",
+ "updated": "2026-12-20T16:15:02+00:00",
  "season": "2026/27",
  "team_id": 53,
  "record": {
-  "p": 27,
-  "w": 18,
+  "p": 28,
+  "w": 19,
   "d": 1,
   "l": 8,
-  "gf": 60,
+  "gf": 63,
   "ga": 38
  },
  "fixtures": [
@@ -865,18 +865,18 @@
    "ha": "A",
    "opp": "Aberdeen",
    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-   "state": "NS",
-   "finished": false,
+   "state": "FT",
+   "finished": true,
    "void": false,
    "score": {
     "home": 0,
-    "away": 0
+    "away": 3
    },
    "half_time": {
     "home": 0,
-    "away": 0
+    "away": 2
    },
-   "result": null,
+   "result": "W",
    "tv": []
   },
   {
