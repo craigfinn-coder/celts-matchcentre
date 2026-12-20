@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:11:16+00:00",
+ "updated": "2026-12-20T16:20:27+00:00",
  "team_id": 53,
  "seasons": {
   "2005-06": {
@@ -596,16 +596,16 @@
   },
   "2026-27": {
    "matches": 46,
-   "played": 27,
+   "played": 28,
    "by_competition": {
-    "Premiership": 17,
+    "Premiership": 18,
     "League Cup": 2,
     "Champions League": 2,
     "Europa League": 6
    },
-   "with_goal_events": 27,
-   "with_stats": 27,
-   "with_team_sheet": 27,
+   "with_goal_events": 28,
+   "with_stats": 28,
+   "with_team_sheet": 28,
    "include": "participants;scores;state;league;venue;round;stage;events.type;statistics.type;lineups",
    "issues": {}
   }
