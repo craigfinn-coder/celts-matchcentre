@@ -421,14 +421,14 @@
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
-    "missed": 6
+    "missed": 7
    },
    {
     "player": "Alistair Johnston",
     "type": "Leg Injury",
     "since": "2026-08-10",
     "until": null,
-    "missed": 25
+    "missed": 26
    }
   ],
   "away": []
@@ -2148,5 +2148,5 @@
    }
   ]
  },
- "updated_at": "2026-12-20T19:05:03.769147+00:00"
+ "updated_at": "2026-12-21T01:48:46.450162+00:00"
 }
