@@ -868,8 +868,8 @@
     "away": 22
    },
    "Long Passes": {
-    "home": 55,
-    "away": 37
+    "home": 54,
+    "away": 36
    },
    "Successful Headers": {
     "home": 7,
@@ -877,23 +877,23 @@
    },
    "Tackles": {
     "home": 23,
-    "away": 21
+    "away": 20
    },
    "Assists": {
     "home": 0,
     "away": 2
    },
    "Passes": {
-    "home": 345,
-    "away": 520
+    "home": 343,
+    "away": 524
    },
    "Successful Passes": {
-    "home": 261,
-    "away": 450
+    "home": 260,
+    "away": 451
    },
    "Successful Passes Percentage": {
     "home": 76,
-    "away": 87
+    "away": 86
    },
    "Shots On Target": {
     "home": 3,
@@ -905,7 +905,7 @@
    },
    "Total Crosses": {
     "home": 24,
-    "away": 22
+    "away": 21
    },
    "Accurate Crosses": {
     "home": 3,
@@ -913,18 +913,18 @@
    },
    "Interceptions": {
     "home": 9,
-    "away": 10
+    "away": 11
    },
    "Duels Won": {
-    "home": 46,
-    "away": 43
+    "home": 48,
+    "away": 42
    },
    "Dribble Attempts": {
-    "home": 15,
-    "away": 19
+    "home": 16,
+    "away": 18
    },
    "Successful Dribbles": {
-    "home": 4,
+    "home": 6,
     "away": 4
    },
    "Key Passes": {
@@ -940,20 +940,20 @@
     "away": 3
    },
    "Successful Dribbles Percentage": {
-    "home": 27,
-    "away": 21
+    "home": 38,
+    "away": 22
    },
    "Successful Long Passes": {
-    "home": 24,
-    "away": 15
+    "home": 23,
+    "away": 14
    },
    "Successful Long Passes Percentage": {
-    "home": 44,
-    "away": 41
+    "home": 43,
+    "away": 39
    },
    "Tackles Won": {
-    "home": 13,
-    "away": 8
+    "home": 14,
+    "away": 10
    }
   },
   "lineups": {
@@ -1255,11 +1255,11 @@
   "lineups_confirmed": true,
   "player_stats": {
    "123659": {
-    "rating": 7.04,
-    "pass_pct": 94,
+    "rating": 7.02,
+    "pass_pct": 92,
     "min": 90,
-    "pass": 62,
-    "touches": 76,
+    "pass": 64,
+    "touches": 78,
     "duels_t": 7,
     "duels": 5,
     "clr": 7,
@@ -1269,10 +1269,10 @@
     "name": "Liam Scales"
    },
    "19979885": {
-    "rating": 7.3,
-    "pass_pct": 81,
+    "rating": 7.47,
+    "pass_pct": 80,
     "touches": 65,
-    "pass": 43,
+    "pass": 44,
     "min": 70,
     "duels_t": 10,
     "sot": 2,
@@ -1288,7 +1288,7 @@
    },
    "15061513": {
     "pass": 2,
-    "touches": 9,
+    "touches": 8,
     "pass_pct": 100,
     "min": 21,
     "duels_t": 4,
@@ -1302,9 +1302,9 @@
     "name": "Kasper Høgh"
    },
    "37709508": {
-    "rating": 7.42,
-    "pass_pct": 83,
-    "pass": 12,
+    "rating": 7.41,
+    "pass_pct": 77,
+    "pass": 13,
     "touches": 27,
     "min": 69,
     "sot": 2,
@@ -1318,19 +1318,20 @@
     "name": "Camilo Durán"
    },
    "37563550": {
-    "rating": 6.87,
-    "pass_pct": 72,
+    "rating": 6.92,
+    "pass_pct": 71,
     "min": 84,
     "fouls": 1,
     "duels_t": 10,
     "touches": 53,
-    "pass": 32,
+    "pass": 31,
     "clr": 1,
     "a": 1,
     "duels": 4,
     "kp": 2,
     "tkl": 2,
     "sh": 2,
+    "int": 1,
     "side": "away",
     "name": "Hyun-jun Yang"
    },
@@ -1341,7 +1342,7 @@
     "min": 20,
     "sh": 2,
     "touches": 18,
-    "rating": 7.25,
+    "rating": 7.23,
     "pass": 11,
     "sot": 1,
     "duels_t": 1,
@@ -1349,19 +1350,19 @@
     "name": "Luke McCowan"
    },
    "15169863": {
-    "rating": 7.01,
+    "rating": 6.94,
     "pass": 35,
     "pass_pct": 89,
-    "touches": 53,
+    "touches": 52,
     "min": 90,
-    "duels_t": 10,
+    "duels_t": 11,
     "clr": 2,
     "fouls": 2,
     "sh": 2,
     "kp": 2,
-    "tkl": 3,
+    "tkl": 2,
     "int": 1,
-    "duels": 5,
+    "duels": 4,
     "side": "away",
     "name": "Sebastian Tounekti"
    },
@@ -1376,14 +1377,14 @@
    },
    "1712": {
     "pass_pct": 95,
-    "rating": 7.32,
+    "rating": 7.29,
     "pass": 57,
     "min": 90,
-    "touches": 73,
+    "touches": 72,
     "duels_t": 9,
     "duels": 5,
     "tkl": 3,
-    "clr": 9,
+    "clr": 8,
     "fouls": 1,
     "side": "away",
     "name": "Cameron Carter-Vickers"
@@ -1446,25 +1447,25 @@
    },
    "172104": {
     "duels_t": 2,
-    "pass": 12,
-    "touches": 13,
+    "pass": 11,
+    "touches": 12,
     "duels": 1,
-    "pass_pct": 75,
+    "pass_pct": 73,
     "tkl": 1,
-    "rating": 6.52,
+    "rating": 6.51,
     "fouls": 1,
     "min": 6,
     "side": "away",
     "name": "James Forrest"
    },
    "37732189": {
-    "touches": 92,
-    "rating": 7.09,
+    "touches": 93,
+    "rating": 7.11,
     "pass_pct": 92,
     "clr": 6,
     "min": 90,
     "duels": 5,
-    "pass": 59,
+    "pass": 61,
     "duels_t": 11,
     "kp": 1,
     "int": 2,
@@ -1478,7 +1479,7 @@
     "pass_pct": 78,
     "rating": 6.77,
     "pass": 46,
-    "touches": 67,
+    "touches": 66,
     "duels_t": 7,
     "min": 73,
     "clr": 3,
@@ -1489,13 +1490,13 @@
     "name": "Kieran Tierney"
    },
    "173891": {
-    "rating": 6.07,
+    "rating": 6.26,
     "touches": 46,
     "pass_pct": 71,
     "pass": 24,
     "min": 90,
-    "clr": 2,
-    "duels": 2,
+    "clr": 3,
+    "duels": 3,
     "duels_t": 7,
     "kp": 1,
     "fouls": 1,
@@ -1513,14 +1514,15 @@
    },
    "37614769": {
     "min": 45,
-    "duels_t": 7,
-    "touches": 24,
+    "duels_t": 8,
+    "touches": 25,
     "pass_pct": 91,
     "pass": 11,
-    "duels": 4,
-    "rating": 6.77,
+    "duels": 5,
+    "rating": 6.92,
     "bcc": 1,
     "kp": 1,
+    "tkl": 1,
     "side": "home",
     "name": "Tony Yogane"
    },
@@ -1530,7 +1532,7 @@
     "pass": 20,
     "duels_t": 11,
     "min": 90,
-    "touches": 37,
+    "touches": 38,
     "pass_pct": 65,
     "tkl": 5,
     "sot": 1,
@@ -1540,16 +1542,16 @@
     "name": "Ayoub Mouloua"
    },
    "37336936": {
-    "rating": 6.8,
-    "pass": 38,
-    "pass_pct": 79,
+    "rating": 6.82,
+    "pass": 37,
+    "pass_pct": 81,
     "duels": 4,
     "min": 90,
-    "touches": 59,
+    "touches": 60,
     "duels_t": 9,
     "int": 2,
     "tkl": 1,
-    "clr": 1,
+    "clr": 2,
     "sh": 1,
     "side": "home",
     "name": "Alexander Briedl"
@@ -1570,15 +1572,14 @@
    },
    "173059": {
     "min": 45,
-    "pass": 13,
-    "touches": 19,
-    "pass_pct": 85,
-    "tkl": 1,
+    "pass": 12,
+    "touches": 17,
+    "pass_pct": 83,
     "sh": 1,
     "sot": 1,
-    "duels_t": 5,
-    "rating": 6.77,
-    "duels": 2,
+    "duels_t": 4,
+    "rating": 6.64,
+    "duels": 1,
     "side": "home",
     "name": "Kevin Nisbet"
    },
@@ -1597,13 +1598,13 @@
     "name": "Stuart Armstrong"
    },
    "3568421": {
-    "rating": 7.0,
+    "rating": 6.92,
     "min": 77,
-    "pass": 37,
+    "pass": 38,
     "touches": 59,
-    "pass_pct": 81,
+    "pass_pct": 79,
     "clr": 7,
-    "int": 4,
+    "int": 3,
     "duels": 4,
     "tkl": 3,
     "duels_t": 6,
@@ -1612,10 +1613,10 @@
     "name": "Ante Palaversa"
    },
    "37328091": {
-    "rating": 6.51,
+    "rating": 6.48,
     "min": 77,
     "pass": 44,
-    "clr": 6,
+    "clr": 5,
     "touches": 54,
     "pass_pct": 89,
     "duels_t": 3,
@@ -1643,14 +1644,16 @@
    },
    "24436866": {
     "pass": 31,
-    "rating": 6.96,
+    "rating": 7.03,
     "tkl": 7,
     "pass_pct": 81,
     "duels_t": 14,
     "min": 90,
-    "touches": 70,
+    "touches": 72,
     "duels": 11,
     "kp": 1,
+    "clr": 1,
+    "int": 1,
     "side": "home",
     "name": "Nesta Guinness-Walker"
    },
@@ -1658,20 +1661,20 @@
     "rating": 6.33,
     "pass": 40,
     "pass_pct": 55,
-    "touches": 48,
+    "touches": 47,
     "saves": 3,
-    "clr": 4,
+    "clr": 3,
     "min": 90,
     "side": "home",
     "name": "Marius Müller"
    },
    "172828": {
-    "rating": 6.4,
+    "rating": 6.56,
     "touches": 20,
     "tkl": 1,
-    "duels": 2,
+    "duels": 3,
     "min": 45,
-    "duels_t": 3,
+    "duels_t": 4,
     "clr": 1,
     "pass_pct": 57,
     "kp": 1,
@@ -1680,12 +1683,12 @@
     "name": "Chris Cadden"
    },
    "37648502": {
-    "pass": 12,
+    "pass": 11,
     "rating": 6.22,
-    "pass_pct": 67,
+    "pass_pct": 73,
     "min": 45,
     "duels": 1,
-    "touches": 22,
+    "touches": 21,
     "fouls": 1,
     "clr": 2,
     "duels_t": 4,
@@ -2148,5 +2151,5 @@
    }
   ]
  },
- "updated_at": "2026-12-21T01:48:46.450162+00:00"
+ "updated_at": "2026-12-22T01:05:56.799294+00:00"
 }
