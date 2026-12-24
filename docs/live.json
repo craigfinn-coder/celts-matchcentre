@@ -582,6 +582,10 @@
   "coaches": {
    "home": "Martin O'Neill",
    "away": "Alfred Johansson"
+  },
+  "weather": {
+   "temp_c": 6,
+   "desc": "moderate rain"
   }
  },
  "season_stats": {
@@ -2152,5 +2156,5 @@
    }
   ]
  },
- "updated_at": "2026-12-23T16:07:57.353596+00:00"
+ "updated_at": "2026-12-24T02:04:32.203865+00:00"
 }
