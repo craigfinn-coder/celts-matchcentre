@@ -1274,7 +1274,7 @@
     "name": "Liam Scales"
    },
    "19979885": {
-    "rating": 7.46,
+    "rating": 7.39,
     "pass_pct": 80,
     "touches": 65,
     "pass": 44,
@@ -1299,7 +1299,7 @@
     "duels_t": 4,
     "sh": 2,
     "duels": 2,
-    "rating": 6.31,
+    "rating": 6.33,
     "kp": 1,
     "fouls": 1,
     "tkl": 1,
@@ -1323,7 +1323,7 @@
     "name": "Camilo Durán"
    },
    "37563550": {
-    "rating": 6.92,
+    "rating": 6.88,
     "pass_pct": 71,
     "min": 84,
     "fouls": 1,
@@ -1395,7 +1395,7 @@
     "name": "Cameron Carter-Vickers"
    },
    "850": {
-    "rating": 7.19,
+    "rating": 7.24,
     "pass_pct": 90,
     "pass": 52,
     "touches": 66,
@@ -1423,7 +1423,7 @@
     "name": "Sam Johnstone"
    },
    "37709264": {
-    "rating": 8.15,
+    "rating": 8.16,
     "pass": 40,
     "duels_t": 6,
     "min": 84,
@@ -1465,7 +1465,7 @@
    },
    "37732189": {
     "touches": 93,
-    "rating": 7.11,
+    "rating": 7.15,
     "pass_pct": 92,
     "clr": 6,
     "min": 90,
@@ -1482,7 +1482,7 @@
    },
    "172960": {
     "pass_pct": 78,
-    "rating": 6.77,
+    "rating": 6.82,
     "pass": 46,
     "touches": 66,
     "duels_t": 7,
@@ -1495,7 +1495,7 @@
     "name": "Kieran Tierney"
    },
    "173891": {
-    "rating": 6.26,
+    "rating": 6.28,
     "touches": 46,
     "pass_pct": 71,
     "pass": 24,
@@ -1524,7 +1524,7 @@
     "pass_pct": 91,
     "pass": 11,
     "duels": 5,
-    "rating": 6.92,
+    "rating": 6.97,
     "bcc": 1,
     "kp": 1,
     "tkl": 1,
@@ -1532,7 +1532,7 @@
     "name": "Tony Yogane"
    },
    "37560947": {
-    "rating": 6.87,
+    "rating": 6.88,
     "duels": 7,
     "pass": 20,
     "duels_t": 11,
@@ -1649,7 +1649,7 @@
    },
    "24436866": {
     "pass": 31,
-    "rating": 7.03,
+    "rating": 7.05,
     "tkl": 7,
     "pass_pct": 81,
     "duels_t": 14,
@@ -1674,7 +1674,7 @@
     "name": "Marius Müller"
    },
    "172828": {
-    "rating": 6.56,
+    "rating": 6.59,
     "touches": 20,
     "tkl": 1,
     "duels": 3,
@@ -2156,5 +2156,5 @@
    }
   ]
  },
- "updated_at": "2026-12-24T02:04:32.203865+00:00"
+ "updated_at": "2026-12-25T01:59:24.465009+00:00"
 }
