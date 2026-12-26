@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:32:30.575989+00:00",
+ "updated_at": "2026-12-26T16:33:00.535621+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -407,6 +407,30 @@
    "related": "Joël van den Berg",
    "result": null,
    "info": null
+  },
+  {
+   "id": 159059018,
+   "minute": 76,
+   "extra": null,
+   "type": "Substitution",
+   "side": "away",
+   "team": "Motherwell",
+   "player": "Jordan McGhee",
+   "related": "Emmanuel Longelo",
+   "result": null,
+   "info": null
+  },
+  {
+   "id": 159059034,
+   "minute": 76,
+   "extra": null,
+   "type": "Substitution",
+   "side": "away",
+   "team": "Motherwell",
+   "player": "Dylan Levitt",
+   "related": "Regan Charles-Cook",
+   "result": null,
+   "info": null
   }
  ],
  "stats": {
@@ -488,14 +512,14 @@
   },
   "Tackles": {
    "home": 12,
-   "away": 18
+   "away": 19
   },
   "Passes": {
-   "home": 575,
+   "home": 578,
    "away": 299
   },
   "Successful Passes": {
-   "home": 526,
+   "home": 528,
    "away": 248
   },
   "Successful Passes Percentage": {
@@ -511,7 +535,7 @@
    "away": 1
   },
   "Total Crosses": {
-   "home": 29,
+   "home": 31,
    "away": 9
   },
   "Accurate Crosses": {
@@ -1152,7 +1176,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.37,
+   "rating": 7.36,
    "pass": 94,
    "min": 74,
    "pass_pct": 96,
@@ -1200,7 +1224,7 @@
    "tkl": 2,
    "duels_t": 13,
    "touches": 49,
-   "rating": 7.0,
+   "rating": 7.02,
    "pass": 34,
    "pass_pct": 88,
    "kp": 2,
@@ -1347,7 +1371,7 @@
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.89,
+   "rating": 6.87,
    "min": 74,
    "pass": 35,
    "touches": 46,
@@ -1372,6 +1396,11 @@
    "duels_t": 1,
    "side": "away",
    "name": "Martin Moormann"
+  },
+  "172695": {
+   "min": 1,
+   "side": "away",
+   "name": "Jordan McGhee"
   },
   "28912717": {
    "rating": 7.27,
@@ -1695,48 +1724,6 @@
    "key": false
   },
   {
-   "m": 51,
-   "x": null,
-   "t": "Camilo Duran attempts a header but misses the shot.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 52,
-   "x": null,
-   "t": "Yang Hyun-Jun takes a right-footed shot but misses.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 52,
-   "x": null,
-   "t": "Camilo Duran takes a left-footed shot but misses.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 55,
-   "x": null,
-   "t": "Tom Sparrow takes a shot with his head but misses.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 57,
-   "x": null,
-   "t": "Corner awarded.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 57,
-   "x": null,
-   "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
-   "goal": true,
-   "key": true
-  },
-  {
    "m": 57,
    "x": null,
    "t": "VAR decision: Goal disallowed for offside against Yang Hyun-Jun.",
@@ -1753,20 +1740,6 @@
   {
    "m": 57,
    "x": null,
-   "t": "Camilo Duran takes a left-footed shot, but it's saved.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 57,
-   "x": null,
-   "t": "Offside.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 57,
-   "x": null,
    "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
    "goal": true,
    "key": true
@@ -1777,83 +1750,6 @@
    "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
    "goal": true,
    "key": true
-  },
-  {
-   "m": 57,
-   "x": null,
-   "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
-   "goal": true,
-   "key": true
-  },
-  {
-   "m": 60,
-   "x": null,
-   "t": "Seb Palmer-Houlden replaces Callum Hendry.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 64,
-   "x": null,
-   "t": "On comes James Forrest, off goes Joao Pedro Neves Filipe.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 64,
-   "x": null,
-   "t": "Sean McArdle is on, and Luke McCowan is off.",
-   "goal": false,
-   "key": true
-  },
-  {
-   "m": 64,
-   "x": null,
-   "t": "Tawanda Maswanhise is on, and Alex Lowry is off.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 68,
-   "x": null,
-   "t": "Kieran Tierney's left-footed shot is blocked.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 68,
-   "x": null,
-   "t": "Yang Hyun-Jun takes a left-footed shot, but it is saved.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 69,
-   "x": null,
-   "t": "Sean Mcardle takes a shot with his head but misses.",
-   "goal": false,
-   "key": true
-  },
-  {
-   "m": 71,
-   "x": null,
-   "t": "Oliver Sorensen is substituted for Joel van den Berg.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 71,
-   "x": null,
-   "t": "Colby Donovan replaces Anthony Ralston.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 74,
-   "x": null,
-   "t": "Emmanuel Longelo takes a left-footed shot but misses.",
-   "goal": false,
-   "key": false
   },
   {
    "m": 75,
@@ -1861,7 +1757,14 @@
    "t": "Corner awarded.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 76,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2353
+ "rate_remaining": 2352
 }
