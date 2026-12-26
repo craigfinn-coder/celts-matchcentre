@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:16:00.479720+00:00",
+ "updated_at": "2026-12-26T16:17:00.480775+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 59,
+ "minute": 60,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -325,18 +325,6 @@
  },
  "events": [
   {
-   "id": 159058166,
-   "minute": 57,
-   "extra": null,
-   "type": "Goal",
-   "side": "home",
-   "team": "Celtic",
-   "player": "Hyun-jun Yang",
-   "related": null,
-   "result": "1-0",
-   "info": "Right foot shot"
-  },
-  {
    "id": 159058240,
    "minute": 57,
    "extra": null,
@@ -346,11 +334,11 @@
    "player": "Hyun-jun Yang",
    "related": null,
    "result": null,
-   "info": "Video review"
+   "info": null
   },
   {
    "id": 159058239,
-   "minute": 59,
+   "minute": 60,
    "extra": null,
    "type": "Substitution",
    "side": "away",
@@ -367,19 +355,19 @@
    "away": 3
   },
   "Shots Off Target": {
-   "home": 8,
+   "home": 10,
    "away": 4
   },
   "Shots Total": {
-   "home": 11,
+   "home": 13,
    "away": 7
   },
   "Attacks": {
    "home": 109,
-   "away": 44
+   "away": 45
   },
   "Dangerous Attacks": {
-   "home": 84,
+   "home": 85,
    "away": 16
   },
   "Ball Possession %": {
@@ -387,11 +375,11 @@
    "away": 32
   },
   "Ball Safe": {
-   "home": 30,
-   "away": 40
+   "home": 38,
+   "away": 47
   },
   "Shots Insidebox": {
-   "home": 6,
+   "home": 8,
    "away": 5
   },
   "Shots Outsidebox": {
@@ -399,11 +387,7 @@
    "away": 2
   },
   "Offsides": {
-   "home": 3,
-   "away": 0
-  },
-  "Goals": {
-   "home": 1,
+   "home": 4,
    "away": 0
   },
   "Goal Kicks": {
@@ -411,8 +395,8 @@
    "away": 10
   },
   "Goal Attempts": {
-   "home": 7,
-   "away": 4
+   "home": 8,
+   "away": 5
   },
   "Free Kicks": {
    "home": 3,
@@ -435,7 +419,7 @@
    "away": 1
   },
   "Throwins": {
-   "home": 14,
+   "home": 15,
    "away": 7
   },
   "Long Passes": {
@@ -447,12 +431,12 @@
    "away": 14
   },
   "Passes": {
-   "home": 475,
-   "away": 226
+   "home": 483,
+   "away": 230
   },
   "Successful Passes": {
-   "home": 432,
-   "away": 185
+   "home": 441,
+   "away": 188
   },
   "Successful Passes Percentage": {
    "home": 91,
@@ -487,7 +471,7 @@
    "away": 4
   },
   "Key Passes": {
-   "home": 8,
+   "home": 9,
    "away": 7
   },
   "Big Chances Created": {
@@ -1104,7 +1088,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.08,
+   "rating": 7.1,
    "pass": 72,
    "min": 59,
    "pass_pct": 97,
@@ -1120,7 +1104,7 @@
   "163711": {
    "min": 59,
    "pass": 34,
-   "rating": 6.68,
+   "rating": 6.91,
    "pass_pct": 85,
    "duels_t": 12,
    "touches": 61,
@@ -1133,7 +1117,7 @@
    "name": "Jota"
   },
   "37709508": {
-   "rating": 6.96,
+   "rating": 6.75,
    "min": 59,
    "touches": 9,
    "pass": 2,
@@ -1151,13 +1135,12 @@
    "tkl": 2,
    "duels_t": 11,
    "touches": 40,
-   "rating": 7.11,
+   "rating": 7.15,
    "pass": 29,
    "pass_pct": 86,
    "kp": 1,
    "sh": 2,
    "fouls": 1,
-   "g": 1,
    "side": "home",
    "name": "Hyun-jun Yang"
   },
@@ -1167,7 +1150,7 @@
    "min": 59,
    "duels_t": 8,
    "pass_pct": 84,
-   "rating": 6.71,
+   "rating": 6.68,
    "duels": 4,
    "tkl": 2,
    "side": "home",
@@ -1176,7 +1159,7 @@
   "1712": {
    "pass": 76,
    "touches": 84,
-   "rating": 7.49,
+   "rating": 7.52,
    "duels": 5,
    "duels_t": 5,
    "tkl": 4,
@@ -1189,7 +1172,7 @@
    "min": 59,
    "pass": 45,
    "touches": 53,
-   "rating": 7.16,
+   "rating": 7.19,
    "int": 1,
    "sh": 1,
    "pass_pct": 93,
@@ -1202,7 +1185,7 @@
    "name": "Alex Oxlade-Chamberlain"
   },
   "1008": {
-   "rating": 6.75,
+   "rating": 6.72,
    "pass": 18,
    "min": 59,
    "pass_pct": 94,
@@ -1215,7 +1198,7 @@
    "min": 59,
    "pass": 33,
    "pass_pct": 79,
-   "rating": 6.73,
+   "rating": 6.75,
    "touches": 45,
    "duels": 2,
    "duels_t": 5,
@@ -1227,7 +1210,7 @@
    "name": "Joël van den Berg"
   },
   "173129": {
-   "rating": 7.08,
+   "rating": 7.13,
    "min": 59,
    "pass_pct": 92,
    "pass": 62,
@@ -1240,7 +1223,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.2,
+   "rating": 7.23,
    "pass": 66,
    "min": 59,
    "pass_pct": 94,
@@ -1256,7 +1239,7 @@
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 6.71,
+   "rating": 6.86,
    "pass": 26,
    "min": 59,
    "pass_pct": 65,
@@ -1267,7 +1250,7 @@
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.59,
+   "rating": 6.58,
    "min": 59,
    "pass": 21,
    "touches": 29,
@@ -1283,7 +1266,7 @@
   },
   "21036704": {
    "min": 59,
-   "rating": 6.49,
+   "rating": 6.51,
    "clr": 8,
    "pass_pct": 81,
    "int": 1,
@@ -1311,7 +1294,7 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 6.99,
+   "rating": 7.03,
    "min": 59,
    "touches": 36,
    "pass_pct": 92,
@@ -1353,7 +1336,7 @@
    "name": "Oscar Priestman"
   },
   "1481494": {
-   "rating": 6.29,
+   "rating": 6.28,
    "min": 59,
    "pass_pct": 67,
    "pass": 6,
@@ -1369,7 +1352,7 @@
    "name": "Callum Hendry"
   },
   "9510": {
-   "rating": 6.52,
+   "rating": 6.57,
    "min": 59,
    "pass": 33,
    "touches": 41,
@@ -1381,7 +1364,7 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.04,
+   "rating": 5.88,
    "min": 59,
    "pass_pct": 69,
    "fouls": 1,
@@ -1394,7 +1377,7 @@
    "name": "Regan Charles-Cook"
   },
   "4969690": {
-   "rating": 6.58,
+   "rating": 6.88,
    "pass": 21,
    "clr": 5,
    "pass_pct": 81,
@@ -1405,6 +1388,11 @@
    "kp": 2,
    "side": "away",
    "name": "Emmanuel Longelo"
+  },
+  "37550449": {
+   "min": 2,
+   "side": "away",
+   "name": "Seb Palmer-Houlden"
   }
  },
  "commentary": [
@@ -1591,25 +1579,11 @@
    "key": false
   },
   {
-   "m": 52,
-   "x": null,
-   "t": "Camilo Duran takes a left-footed shot but misses.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 55,
-   "x": null,
-   "t": "Tom Sparrow takes a shot with his head, but it misses the target.",
-   "goal": false,
-   "key": false
-  },
-  {
    "m": 57,
    "x": null,
-   "t": "Corner awarded.",
+   "t": "VAR decision results in a disallowed goal for Yang Hyun-Jun.",
    "goal": false,
-   "key": false
+   "key": true
   },
   {
    "m": 57,
@@ -1619,19 +1593,12 @@
    "key": true
   },
   {
-   "m": 57,
+   "m": 60,
    "x": null,
-   "t": "Camilo Duran takes a left-footed shot, but it is saved.",
+   "t": "Seb Palmer-Houlden replaces Callum Hendry.",
    "goal": false,
    "key": false
-  },
-  {
-   "m": 57,
-   "x": null,
-   "t": "Yang Hyun-Jun scores with a left-footed shot.",
-   "goal": false,
-   "key": true
   }
  ],
- "rate_remaining": 2403
+ "rate_remaining": 2400
 }
