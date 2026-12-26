@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:17:00.480775+00:00",
+ "updated_at": "2026-12-26T16:17:30.482561+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 60,
+ "minute": 61,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -338,7 +338,7 @@
   },
   {
    "id": 159058239,
-   "minute": 60,
+   "minute": 59,
    "extra": null,
    "type": "Substitution",
    "side": "away",
@@ -363,11 +363,11 @@
    "away": 7
   },
   "Attacks": {
-   "home": 109,
+   "home": 110,
    "away": 45
   },
   "Dangerous Attacks": {
-   "home": 85,
+   "home": 86,
    "away": 16
   },
   "Ball Possession %": {
@@ -471,7 +471,7 @@
    "away": 4
   },
   "Key Passes": {
-   "home": 9,
+   "home": 10,
    "away": 7
   },
   "Big Chances Created": {
@@ -540,20 +540,6 @@
  "standings": [
   {
    "pos": 1,
-   "team": "Celtic",
-   "team_id": 53,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 46,
-   "p": 18,
-   "w": 14,
-   "d": 1,
-   "l": 3,
-   "gf": 44,
-   "ga": 16,
-   "gd": 28
-  },
-  {
-   "pos": 2,
    "team": "Rangers",
    "team_id": 62,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
@@ -565,6 +551,20 @@
    "gf": 37,
    "ga": 15,
    "gd": 22
+  },
+  {
+   "pos": 2,
+   "team": "Celtic",
+   "team_id": 53,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "pts": 44,
+   "p": 18,
+   "w": 14,
+   "d": 1,
+   "l": 3,
+   "gf": 44,
+   "ga": 16,
+   "gd": 28
   },
   {
    "pos": 3,
@@ -638,6 +638,20 @@
   },
   {
    "pos": 8,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 21,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
+  },
+  {
+   "pos": 9,
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
@@ -649,20 +663,6 @@
    "gf": 22,
    "ga": 35,
    "gd": -13
-  },
-  {
-   "pos": 9,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 20,
-   "p": 19,
-   "w": 5,
-   "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
   },
   {
    "pos": 10,
@@ -1600,5 +1600,5 @@
    "key": false
   }
  ],
- "rate_remaining": 2400
+ "rate_remaining": 2398
 }
