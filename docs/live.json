@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T14:57:00.492215+00:00",
- "live": false,
+ "updated_at": "2026-12-26T15:00:00.626480+00:00",
+ "live": true,
  "fixture": {
   "id": 19722709,
   "kickoff_utc": "2026-12-26 15:00:00",
@@ -309,10 +309,10 @@
    "formation": "4-2-3-1"
   }
  },
- "lineups_confirmed": false,
- "state": "NS",
- "state_name": "Not Started",
- "minute": null,
+ "lineups_confirmed": true,
+ "state": "INPLAY_1ST_HALF",
+ "state_name": "1st Half",
+ "minute": 0,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -324,7 +324,12 @@
   "away": 0
  },
  "events": [],
- "stats": {},
+ "stats": {
+  "Ball Possession %": {
+   "home": 100,
+   "away": 0
+  }
+ },
  "next_fixtures": [
   {
    "id": 19722709,
@@ -533,7 +538,7 @@
    "gd": -14
   }
  ],
- "live_table": false,
+ "live_table": true,
  "form": {
   "home": [
    {
@@ -912,5 +917,5 @@
    "rating": 6.81
   }
  },
- "rate_remaining": 2491
+ "rate_remaining": 2482
 }
