@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:21:30.459734+00:00",
+ "updated_at": "2026-12-26T15:24:00.512315+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_1ST_HALF",
  "state_name": "1st Half",
- "minute": 22,
+ "minute": 24,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -327,27 +327,27 @@
  "stats": {
   "Corners": {
    "home": 3,
-   "away": 0
+   "away": 2
   },
   "Shots Off Target": {
    "home": 1,
-   "away": 0
+   "away": 1
   },
   "Shots Total": {
    "home": 1,
-   "away": 1
+   "away": 2
   },
   "Attacks": {
    "home": 42,
-   "away": 9
+   "away": 12
   },
   "Dangerous Attacks": {
    "home": 29,
-   "away": 1
+   "away": 4
   },
   "Ball Possession %": {
-   "home": 72,
-   "away": 28
+   "home": 70,
+   "away": 30
   },
   "Ball Safe": {
    "home": 10,
@@ -355,7 +355,7 @@
   },
   "Shots Insidebox": {
    "home": 1,
-   "away": 0
+   "away": 1
   },
   "Shots Outsidebox": {
    "home": 0,
@@ -383,11 +383,11 @@
   },
   "Throwins": {
    "home": 6,
-   "away": 4
+   "away": 5
   },
   "Long Passes": {
    "home": 7,
-   "away": 8
+   "away": 9
   },
   "Tackles": {
    "home": 5,
@@ -395,11 +395,11 @@
   },
   "Passes": {
    "home": 177,
-   "away": 71
+   "away": 76
   },
   "Successful Passes": {
    "home": 166,
-   "away": 59
+   "away": 63
   },
   "Successful Passes Percentage": {
    "home": 94,
@@ -411,15 +411,19 @@
   },
   "Total Crosses": {
    "home": 9,
-   "away": 0
+   "away": 2
+  },
+  "Accurate Crosses": {
+   "home": 0,
+   "away": 1
   },
   "Interceptions": {
-   "home": 3,
+   "home": 2,
    "away": 1
   },
   "Duels Won": {
-   "home": 12,
-   "away": 7
+   "home": 13,
+   "away": 6
   },
   "Dribble Attempts": {
    "home": 6,
@@ -431,7 +435,7 @@
   },
   "Key Passes": {
    "home": 1,
-   "away": 0
+   "away": 1
   },
   "Successful Dribbles Percentage": {
    "home": 50,
@@ -443,7 +447,7 @@
   },
   "Successful Long Passes Percentage": {
    "home": 29,
-   "away": 50
+   "away": 44
   },
   "Tackles Won": {
    "home": 1,
@@ -1039,7 +1043,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 6.56,
+   "rating": 6.64,
    "pass": 30,
    "min": 21,
    "pass_pct": 97,
@@ -1048,6 +1052,7 @@
    "touches": 32,
    "fouls": 1,
    "duels": 2,
+   "clr": 1,
    "side": "home",
    "name": "Liam Scales"
   },
@@ -1060,6 +1065,7 @@
    "touches": 24,
    "duels": 2,
    "int": 1,
+   "clr": 1,
    "side": "home",
    "name": "Jota"
   },
@@ -1098,7 +1104,7 @@
   "1712": {
    "pass": 31,
    "touches": 34,
-   "rating": 6.61,
+   "rating": 6.69,
    "duels": 3,
    "duels_t": 3,
    "tkl": 3,
@@ -1111,10 +1117,11 @@
    "min": 21,
    "pass": 17,
    "touches": 20,
-   "rating": 6.65,
+   "rating": 6.7,
    "int": 1,
    "sh": 1,
    "pass_pct": 88,
+   "clr": 1,
    "side": "home",
    "name": "Alex Oxlade-Chamberlain"
   },
@@ -1138,17 +1145,18 @@
    "name": "Joël van den Berg"
   },
   "173129": {
-   "rating": 6.57,
+   "rating": 6.58,
    "min": 21,
    "pass_pct": 95,
    "pass": 21,
    "kp": 1,
    "touches": 25,
+   "clr": 1,
    "side": "home",
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 6.51,
+   "rating": 6.52,
    "pass": 26,
    "min": 21,
    "pass_pct": 96,
@@ -1190,7 +1198,7 @@
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 6.52,
+   "rating": 6.56,
    "min": 21,
    "duels_t": 2,
    "pass": 3,
@@ -1203,7 +1211,7 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 6.62,
+   "rating": 6.66,
    "min": 21,
    "touches": 10,
    "pass_pct": 100,
@@ -1218,7 +1226,7 @@
   "37260641": {
    "min": 21,
    "touches": 10,
-   "rating": 6.58,
+   "rating": 6.61,
    "duels_t": 3,
    "pass_pct": 80,
    "sot": 1,
@@ -1229,13 +1237,12 @@
    "name": "Alex Lowry"
   },
   "37562138": {
-   "rating": 6.7,
+   "rating": 6.73,
    "min": 21,
    "tkl": 2,
    "duels_t": 3,
    "duels": 3,
    "pass": 9,
-   "clr": 1,
    "touches": 12,
    "pass_pct": 78,
    "side": "away",
@@ -1262,18 +1269,19 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.21,
+   "rating": 6.23,
    "min": 21,
    "pass_pct": 33,
    "fouls": 1,
    "duels_t": 3,
    "pass": 3,
    "touches": 5,
+   "sh": 1,
    "side": "away",
    "name": "Regan Charles-Cook"
   },
   "4969690": {
-   "rating": 6.41,
+   "rating": 6.44,
    "pass": 7,
    "clr": 2,
    "pass_pct": 86,
@@ -1341,7 +1349,28 @@
    "t": "Alex Lowry's left-footed shot is saved.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 21,
+   "x": null,
+   "t": "Offside.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 23,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 23,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2417
+ "rate_remaining": 2410
 }
