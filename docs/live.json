@@ -586,7 +586,11 @@
   "weather": {
    "temp_c": 6,
    "desc": "moderate rain"
-  }
+  },
+  "tv": [
+   "Motherwell TV",
+   "Celtic TV"
+  ]
  },
  "season_stats": {
   "label": "Premiership",
@@ -2156,5 +2160,5 @@
    }
   ]
  },
- "updated_at": "2026-12-25T01:59:24.465009+00:00"
+ "updated_at": "2026-12-26T07:59:04.589379+00:00"
 }
