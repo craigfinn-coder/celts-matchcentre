@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:08:00.531097+00:00",
+ "updated_at": "2026-12-26T15:10:00.521382+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_1ST_HALF",
  "state_name": "1st Half",
- "minute": 8,
+ "minute": 10,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -330,16 +330,20 @@
    "away": 0
   },
   "Attacks": {
-   "home": 12,
-   "away": 3
+   "home": 23,
+   "away": 4
   },
   "Dangerous Attacks": {
-   "home": 11,
+   "home": 13,
    "away": 0
   },
   "Ball Possession %": {
    "home": 86,
    "away": 14
+  },
+  "Ball Safe": {
+   "home": 6,
+   "away": 9
   },
   "Offsides": {
    "home": 2,
@@ -374,6 +378,10 @@
    "away": 58
   },
   "Total Crosses": {
+   "home": 1,
+   "away": 0
+  },
+  "Interceptions": {
    "home": 1,
    "away": 0
   },
@@ -517,20 +525,6 @@
   },
   {
    "pos": 6,
-   "team": "St. Johnstone",
-   "team_id": 734,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
-   "pts": 22,
-   "p": 18,
-   "w": 5,
-   "d": 6,
-   "l": 7,
-   "gf": 29,
-   "ga": 35,
-   "gd": -6
-  },
-  {
-   "pos": 7,
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
@@ -544,7 +538,7 @@
    "gd": -16
   },
   {
-   "pos": 8,
+   "pos": 7,
    "team": "Motherwell",
    "team_id": 309,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
@@ -558,7 +552,35 @@
    "gd": -6
   },
   {
+   "pos": 8,
+   "team": "St. Johnstone",
+   "team_id": 734,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
+   "pts": 21,
+   "p": 18,
+   "w": 5,
+   "d": 6,
+   "l": 7,
+   "gf": 29,
+   "ga": 35,
+   "gd": -6
+  },
+  {
    "pos": 9,
+   "team": "Aberdeen",
+   "team_id": 273,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
+   "pts": 21,
+   "p": 19,
+   "w": 5,
+   "d": 3,
+   "l": 11,
+   "gf": 22,
+   "ga": 32,
+   "gd": -10
+  },
+  {
+   "pos": 10,
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
@@ -570,20 +592,6 @@
    "gf": 22,
    "ga": 35,
    "gd": -13
-  },
-  {
-   "pos": 10,
-   "team": "Aberdeen",
-   "team_id": 273,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-   "pts": 19,
-   "p": 19,
-   "w": 5,
-   "d": 3,
-   "l": 11,
-   "gf": 22,
-   "ga": 32,
-   "gd": -10
   },
   {
    "pos": 11,
@@ -1217,7 +1225,14 @@
    "t": "Corner awarded.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 8,
+   "x": null,
+   "t": "Offside.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2458
+ "rate_remaining": 2452
 }
