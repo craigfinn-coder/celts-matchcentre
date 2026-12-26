@@ -1,8 +1,6 @@
 {
- "updated_at": "2026-12-26T14:44:04.068474+00:00",
+ "updated_at": "2026-12-26T14:57:00.492215+00:00",
  "live": false,
- "state": "NS",
- "state_name": "Not started",
  "fixture": {
   "id": 19722709,
   "kickoff_utc": "2026-12-26 15:00:00",
@@ -15,12 +13,6 @@
   "home_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
   "away_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png"
  },
- "score": {
-  "home": 0,
-  "away": 0
- },
- "events": [],
- "stats": {},
  "lineups": {
   "home": {
    "xi": [
@@ -317,7 +309,22 @@
    "formation": "4-2-3-1"
   }
  },
- "lineups_confirmed": true,
+ "lineups_confirmed": false,
+ "state": "NS",
+ "state_name": "Not Started",
+ "minute": null,
+ "minute_estimated": false,
+ "added_time": null,
+ "score": {
+  "home": 0,
+  "away": 0
+ },
+ "half_time": {
+  "home": 0,
+  "away": 0
+ },
+ "events": [],
+ "stats": {},
  "next_fixtures": [
   {
    "id": 19722709,
@@ -526,6 +533,7 @@
    "gd": -14
   }
  ],
+ "live_table": false,
  "form": {
   "home": [
    {
@@ -903,5 +911,6 @@
    "yellows_pg": 1.79,
    "rating": 6.81
   }
- }
+ },
+ "rate_remaining": 2491
 }
