@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:20:00.534098+00:00",
+ "updated_at": "2026-12-26T16:21:00.549621+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 63,
+ "minute": 64,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -345,6 +345,42 @@
    "team": "Motherwell",
    "player": "Seb Palmer-Houlden",
    "related": "Callum Hendry",
+   "result": null,
+   "info": null
+  },
+  {
+   "id": 159058471,
+   "minute": 64,
+   "extra": null,
+   "type": "Substitution",
+   "side": "home",
+   "team": "Celtic",
+   "player": "James Forrest",
+   "related": "Jota",
+   "result": null,
+   "info": null
+  },
+  {
+   "id": 159058472,
+   "minute": 64,
+   "extra": null,
+   "type": "Substitution",
+   "side": "away",
+   "team": "Motherwell",
+   "player": "Tawanda Jethro Maswanhise",
+   "related": "Alex Lowry",
+   "result": null,
+   "info": null
+  },
+  {
+   "id": 159058473,
+   "minute": 64,
+   "extra": null,
+   "type": "Substitution",
+   "side": "home",
+   "team": "Celtic",
+   "player": "Sean McArdle",
+   "related": "Luke McCowan",
    "result": null,
    "info": null
   }
@@ -415,8 +451,8 @@
    "away": 2
   },
   "Substitutions": {
-   "home": 0,
-   "away": 1
+   "home": 2,
+   "away": 2
   },
   "Throwins": {
    "home": 16,
@@ -1089,12 +1125,12 @@
  "player_stats": {
   "123659": {
    "rating": 7.11,
-   "pass": 72,
-   "min": 59,
+   "pass": 79,
+   "min": 64,
    "pass_pct": 97,
    "int": 1,
    "duels_t": 9,
-   "touches": 79,
+   "touches": 86,
    "fouls": 1,
    "clr": 3,
    "duels": 6,
@@ -1102,54 +1138,54 @@
    "name": "Liam Scales"
   },
   "163711": {
-   "min": 59,
-   "pass": 34,
+   "min": 64,
+   "pass": 37,
    "rating": 6.9,
-   "pass_pct": 85,
-   "duels_t": 12,
-   "touches": 61,
+   "pass_pct": 86,
+   "duels_t": 13,
+   "touches": 66,
    "duels": 5,
    "clr": 1,
-   "kp": 2,
+   "kp": 3,
    "sh": 2,
    "bcc": 1,
    "side": "home",
    "name": "Jota"
   },
   "37709508": {
-   "rating": 6.75,
-   "min": 59,
-   "touches": 9,
+   "rating": 6.74,
+   "min": 64,
+   "touches": 11,
    "pass": 2,
    "pass_pct": 50,
    "sot": 2,
-   "sh": 4,
+   "sh": 5,
    "duels": 2,
    "duels_t": 3,
    "side": "home",
    "name": "Camilo Durán"
   },
   "37563550": {
-   "min": 59,
+   "min": 64,
    "duels": 5,
    "tkl": 2,
-   "duels_t": 11,
-   "touches": 40,
-   "rating": 6.91,
-   "pass": 29,
-   "pass_pct": 86,
+   "duels_t": 12,
+   "touches": 43,
+   "rating": 6.92,
+   "pass": 31,
+   "pass_pct": 87,
    "kp": 1,
-   "sh": 2,
-   "fouls": 1,
+   "sh": 3,
+   "fouls": 2,
    "side": "home",
    "name": "Hyun-jun Yang"
   },
   "1548366": {
-   "pass": 38,
-   "touches": 50,
-   "min": 59,
+   "pass": 39,
+   "touches": 51,
+   "min": 64,
    "duels_t": 8,
-   "pass_pct": 84,
+   "pass_pct": 85,
    "rating": 6.68,
    "duels": 4,
    "tkl": 2,
@@ -1157,19 +1193,19 @@
    "name": "Luke McCowan"
   },
   "1712": {
-   "pass": 76,
-   "touches": 84,
+   "pass": 83,
+   "touches": 93,
    "rating": 7.53,
-   "duels": 5,
-   "duels_t": 5,
+   "duels": 6,
+   "duels_t": 6,
    "tkl": 4,
-   "pass_pct": 93,
-   "min": 59,
+   "pass_pct": 94,
+   "min": 64,
    "side": "home",
    "name": "Cameron Carter-Vickers"
   },
   "850": {
-   "min": 59,
+   "min": 64,
    "pass": 45,
    "touches": 53,
    "rating": 7.19,
@@ -1186,36 +1222,46 @@
   },
   "1008": {
    "rating": 6.72,
-   "pass": 18,
-   "min": 59,
-   "pass_pct": 94,
+   "pass": 20,
+   "min": 64,
+   "pass_pct": 95,
    "saves": 1,
-   "touches": 21,
+   "touches": 23,
    "side": "home",
    "name": "Sam Johnstone"
   },
+  "37723147": {
+   "min": 1,
+   "side": "home",
+   "name": "Sean McArdle"
+  },
   "37709264": {
-   "min": 59,
-   "pass": 33,
-   "pass_pct": 79,
-   "rating": 6.77,
-   "touches": 45,
+   "min": 64,
+   "pass": 35,
+   "pass_pct": 80,
+   "rating": 6.78,
+   "touches": 47,
    "duels": 2,
-   "duels_t": 5,
+   "duels_t": 6,
    "sh": 1,
    "sot": 1,
    "kp": 1,
-   "fouls": 1,
+   "fouls": 2,
    "side": "home",
    "name": "Joël van den Berg"
   },
+  "172104": {
+   "min": 1,
+   "side": "home",
+   "name": "James Forrest"
+  },
   "173129": {
    "rating": 7.13,
-   "min": 59,
-   "pass_pct": 92,
-   "pass": 62,
+   "min": 64,
+   "pass_pct": 93,
+   "pass": 67,
    "kp": 2,
-   "touches": 76,
+   "touches": 81,
    "duels_t": 6,
    "duels": 4,
    "tkl": 1,
@@ -1224,10 +1270,10 @@
   },
   "172960": {
    "rating": 7.24,
-   "pass": 66,
-   "min": 59,
+   "pass": 72,
+   "min": 64,
    "pass_pct": 94,
-   "touches": 84,
+   "touches": 91,
    "clr": 1,
    "sh": 1,
    "int": 1,
@@ -1240,10 +1286,10 @@
   },
   "24469041": {
    "rating": 6.86,
-   "pass": 26,
-   "min": 59,
-   "pass_pct": 65,
-   "touches": 35,
+   "pass": 29,
+   "min": 64,
+   "pass_pct": 66,
+   "touches": 38,
    "clr": 1,
    "saves": 3,
    "side": "away",
@@ -1251,12 +1297,12 @@
   },
   "37532994": {
    "rating": 6.58,
-   "min": 59,
-   "pass": 21,
-   "touches": 29,
+   "min": 64,
+   "pass": 25,
+   "touches": 33,
    "clr": 2,
    "duels_t": 4,
-   "pass_pct": 90,
+   "pass_pct": 92,
    "kp": 1,
    "int": 1,
    "tkl": 1,
@@ -1265,27 +1311,27 @@
    "name": "Jake Girdwood-Reich"
   },
   "21036704": {
-   "min": 59,
+   "min": 64,
    "rating": 6.51,
    "clr": 8,
-   "pass_pct": 81,
+   "pass_pct": 82,
    "int": 1,
-   "pass": 31,
-   "touches": 42,
+   "pass": 33,
+   "touches": 44,
    "duels_t": 1,
    "side": "away",
    "name": "Martin Moormann"
   },
   "28912717": {
    "rating": 7.1,
-   "min": 59,
-   "duels_t": 9,
-   "pass": 10,
-   "duels": 5,
-   "pass_pct": 80,
-   "tkl": 3,
+   "min": 64,
+   "duels_t": 11,
+   "pass": 11,
+   "duels": 7,
+   "pass_pct": 82,
+   "tkl": 4,
    "clr": 3,
-   "touches": 24,
+   "touches": 27,
    "kp": 1,
    "sh": 1,
    "bcc": 1,
@@ -1295,11 +1341,11 @@
   },
   "2823438": {
    "rating": 7.03,
-   "min": 59,
-   "touches": 36,
+   "min": 64,
+   "touches": 37,
    "pass_pct": 92,
    "tkl": 3,
-   "pass": 25,
+   "pass": 26,
    "duels_t": 6,
    "duels": 4,
    "clr": 5,
@@ -1309,7 +1355,7 @@
    "name": "Lukas Fadinger"
   },
   "37260641": {
-   "min": 59,
+   "min": 64,
    "touches": 33,
    "rating": 6.93,
    "duels_t": 7,
@@ -1325,7 +1371,7 @@
   },
   "37562138": {
    "rating": 6.7,
-   "min": 59,
+   "min": 64,
    "tkl": 4,
    "duels_t": 6,
    "duels": 5,
@@ -1353,9 +1399,9 @@
   },
   "9510": {
    "rating": 6.57,
-   "min": 59,
-   "pass": 33,
-   "touches": 41,
+   "min": 64,
+   "pass": 35,
+   "touches": 43,
    "pass_pct": 97,
    "clr": 7,
    "duels": 1,
@@ -1365,7 +1411,7 @@
   },
   "6234": {
    "rating": 5.88,
-   "min": 59,
+   "min": 64,
    "pass_pct": 69,
    "fouls": 1,
    "duels_t": 9,
@@ -1381,16 +1427,20 @@
    "pass": 21,
    "clr": 5,
    "pass_pct": 81,
-   "duels_t": 10,
-   "duels": 5,
-   "min": 59,
-   "touches": 39,
+   "duels_t": 11,
+   "duels": 6,
+   "min": 64,
+   "touches": 40,
    "kp": 2,
    "side": "away",
    "name": "Emmanuel Longelo"
   },
   "37550449": {
    "min": 5,
+   "pass": 2,
+   "duels_t": 1,
+   "touches": 2,
+   "rating": 6.5,
    "side": "away",
    "name": "Seb Palmer-Houlden"
   }
@@ -1579,6 +1629,41 @@
    "key": false
   },
   {
+   "m": 52,
+   "x": null,
+   "t": "Camilo Duran attempts a header but misses the shot.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 52,
+   "x": null,
+   "t": "Yang Hyun-Jun takes a right-footed shot but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 52,
+   "x": null,
+   "t": "Camilo Duran takes a left-footed shot but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 55,
+   "x": null,
+   "t": "Tom Sparrow takes a shot with his head but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
+  },
+  {
    "m": 57,
    "x": null,
    "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
@@ -1586,12 +1671,54 @@
    "key": true
   },
   {
+   "m": 57,
+   "x": null,
+   "t": "VAR decision: Goal disallowed for offside against Yang Hyun-Jun.",
+   "goal": false,
+   "key": true
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
+   "goal": true,
+   "key": true
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Camilo Duran takes a left-footed shot, but it's saved.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Offside.",
+   "goal": false,
+   "key": false
+  },
+  {
    "m": 60,
    "x": null,
    "t": "Seb Palmer-Houlden replaces Callum Hendry.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 64,
+   "x": null,
+   "t": "On comes James Forrest, off goes Joao Pedro Neves Filipe.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 64,
+   "x": null,
+   "t": "Sean McArdle replaces Luke McCowan.",
+   "goal": false,
+   "key": true
   }
  ],
- "rate_remaining": 2391
+ "rate_remaining": 2388
 }
