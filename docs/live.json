@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:21:00.549621+00:00",
+ "updated_at": "2026-12-26T16:23:30.530233+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 64,
+ "minute": 67,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -399,11 +399,11 @@
    "away": 7
   },
   "Attacks": {
-   "home": 110,
-   "away": 45
+   "home": 114,
+   "away": 47
   },
   "Dangerous Attacks": {
-   "home": 86,
+   "home": 91,
    "away": 16
   },
   "Ball Possession %": {
@@ -460,30 +460,30 @@
   },
   "Long Passes": {
    "home": 17,
-   "away": 33
+   "away": 34
   },
   "Tackles": {
-   "home": 11,
-   "away": 15
+   "home": 12,
+   "away": 17
   },
   "Passes": {
-   "home": 510,
-   "away": 241
+   "home": 527,
+   "away": 246
   },
   "Successful Passes": {
-   "home": 467,
-   "away": 197
+   "home": 483,
+   "away": 200
   },
   "Successful Passes Percentage": {
    "home": 92,
-   "away": 82
+   "away": 81
   },
   "Shots On Target": {
    "home": 3,
    "away": 1
   },
   "Total Crosses": {
-   "home": 23,
+   "home": 24,
    "away": 8
   },
   "Accurate Crosses": {
@@ -495,11 +495,11 @@
    "away": 5
   },
   "Duels Won": {
-   "home": 37,
-   "away": 32
+   "home": 38,
+   "away": 35
   },
   "Dribble Attempts": {
-   "home": 16,
+   "home": 17,
    "away": 10
   },
   "Successful Dribbles": {
@@ -519,20 +519,20 @@
    "away": 1
   },
   "Successful Dribbles Percentage": {
-   "home": 50,
+   "home": 47,
    "away": 40
   },
   "Successful Long Passes": {
    "home": 6,
-   "away": 17
+   "away": 18
   },
   "Successful Long Passes Percentage": {
    "home": 35,
-   "away": 52
+   "away": 53
   },
   "Tackles Won": {
-   "home": 6,
-   "away": 9
+   "home": 7,
+   "away": 11
   }
  },
  "next_fixtures": [
@@ -646,10 +646,24 @@
   },
   {
    "pos": 6,
+   "team": "Dundee",
+   "team_id": 284,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
+   "pts": 23,
+   "p": 19,
+   "w": 6,
+   "d": 2,
+   "l": 11,
+   "gf": 22,
+   "ga": 35,
+   "gd": -13
+  },
+  {
+   "pos": 7,
    "team": "St. Johnstone",
    "team_id": 734,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
-   "pts": 24,
+   "pts": 22,
    "p": 18,
    "w": 5,
    "d": 6,
@@ -657,20 +671,6 @@
    "gf": 29,
    "ga": 35,
    "gd": -6
-  },
-  {
-   "pos": 7,
-   "team": "St. Mirren",
-   "team_id": 496,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
-   "pts": 22,
-   "p": 19,
-   "w": 6,
-   "d": 3,
-   "l": 10,
-   "gf": 22,
-   "ga": 38,
-   "gd": -16
   },
   {
    "pos": 8,
@@ -688,20 +688,34 @@
   },
   {
    "pos": 9,
-   "team": "Dundee",
-   "team_id": 284,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
+   "team": "St. Mirren",
+   "team_id": 496,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
    "pts": 21,
    "p": 19,
    "w": 6,
-   "d": 2,
-   "l": 11,
+   "d": 3,
+   "l": 10,
    "gf": 22,
-   "ga": 35,
-   "gd": -13
+   "ga": 38,
+   "gd": -16
   },
   {
    "pos": 10,
+   "team": "Aberdeen",
+   "team_id": 273,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
+   "pts": 19,
+   "p": 19,
+   "w": 5,
+   "d": 3,
+   "l": 11,
+   "gf": 22,
+   "ga": 32,
+   "gd": -10
+  },
+  {
+   "pos": 11,
    "team": "Hibernian",
    "team_id": 66,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
@@ -713,20 +727,6 @@
    "gf": 22,
    "ga": 30,
    "gd": -8
-  },
-  {
-   "pos": 11,
-   "team": "Aberdeen",
-   "team_id": 273,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-   "pts": 18,
-   "p": 19,
-   "w": 5,
-   "d": 3,
-   "l": 11,
-   "gf": 22,
-   "ga": 32,
-   "gd": -10
   },
   {
    "pos": 12,
@@ -1124,7 +1124,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.11,
+   "rating": 7.12,
    "pass": 79,
    "min": 64,
    "pass_pct": 97,
@@ -1140,7 +1140,7 @@
   "163711": {
    "min": 64,
    "pass": 37,
-   "rating": 6.9,
+   "rating": 6.95,
    "pass_pct": 86,
    "duels_t": 13,
    "touches": 66,
@@ -1153,7 +1153,7 @@
    "name": "Jota"
   },
   "37709508": {
-   "rating": 6.74,
+   "rating": 6.88,
    "min": 64,
    "touches": 11,
    "pass": 2,
@@ -1171,7 +1171,7 @@
    "tkl": 2,
    "duels_t": 12,
    "touches": 43,
-   "rating": 6.92,
+   "rating": 6.98,
    "pass": 31,
    "pass_pct": 87,
    "kp": 1,
@@ -1195,7 +1195,7 @@
   "1712": {
    "pass": 83,
    "touches": 93,
-   "rating": 7.53,
+   "rating": 7.65,
    "duels": 6,
    "duels_t": 6,
    "tkl": 4,
@@ -1221,7 +1221,7 @@
    "name": "Alex Oxlade-Chamberlain"
   },
   "1008": {
-   "rating": 6.72,
+   "rating": 6.73,
    "pass": 20,
    "min": 64,
    "pass_pct": 95,
@@ -1231,7 +1231,7 @@
    "name": "Sam Johnstone"
   },
   "37723147": {
-   "min": 1,
+   "min": 2,
    "side": "home",
    "name": "Sean McArdle"
   },
@@ -1239,7 +1239,7 @@
    "min": 64,
    "pass": 35,
    "pass_pct": 80,
-   "rating": 6.78,
+   "rating": 6.73,
    "touches": 47,
    "duels": 2,
    "duels_t": 6,
@@ -1251,12 +1251,12 @@
    "name": "Joël van den Berg"
   },
   "172104": {
-   "min": 1,
+   "min": 2,
    "side": "home",
    "name": "James Forrest"
   },
   "173129": {
-   "rating": 7.13,
+   "rating": 7.19,
    "min": 64,
    "pass_pct": 93,
    "pass": 67,
@@ -1269,7 +1269,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.24,
+   "rating": 7.28,
    "pass": 72,
    "min": 64,
    "pass_pct": 94,
@@ -1285,7 +1285,7 @@
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 6.86,
+   "rating": 6.84,
    "pass": 29,
    "min": 64,
    "pass_pct": 66,
@@ -1296,7 +1296,7 @@
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.58,
+   "rating": 6.6,
    "min": 64,
    "pass": 25,
    "touches": 33,
@@ -1312,7 +1312,7 @@
   },
   "21036704": {
    "min": 64,
-   "rating": 6.51,
+   "rating": 6.52,
    "clr": 8,
    "pass_pct": 82,
    "int": 1,
@@ -1323,7 +1323,7 @@
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 7.1,
+   "rating": 7.21,
    "min": 64,
    "duels_t": 11,
    "pass": 11,
@@ -1340,7 +1340,7 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 7.03,
+   "rating": 7.04,
    "min": 64,
    "touches": 37,
    "pass_pct": 92,
@@ -1398,7 +1398,7 @@
    "name": "Callum Hendry"
   },
   "9510": {
-   "rating": 6.57,
+   "rating": 6.59,
    "min": 64,
    "pass": 35,
    "touches": 43,
@@ -1410,7 +1410,7 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 5.88,
+   "rating": 5.96,
    "min": 64,
    "pass_pct": 69,
    "fouls": 1,
@@ -1421,6 +1421,11 @@
    "clr": 1,
    "side": "away",
    "name": "Regan Charles-Cook"
+  },
+  "33991811": {
+   "min": 2,
+   "side": "away",
+   "name": "Tawanda Jethro Maswanhise"
   },
   "4969690": {
    "rating": 6.88,
@@ -1440,7 +1445,7 @@
    "pass": 2,
    "duels_t": 1,
    "touches": 2,
-   "rating": 6.5,
+   "rating": 6.47,
    "side": "away",
    "name": "Seb Palmer-Houlden"
   }
@@ -1699,26 +1704,19 @@
    "key": false
   },
   {
-   "m": 60,
-   "x": null,
-   "t": "Seb Palmer-Houlden replaces Callum Hendry.",
-   "goal": false,
-   "key": false
-  },
-  {
    "m": 64,
    "x": null,
-   "t": "On comes James Forrest, off goes Joao Pedro Neves Filipe.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 64,
-   "x": null,
-   "t": "Sean McArdle replaces Luke McCowan.",
+   "t": "Substitution: Sean McArdle comes on for Luke McCowan.",
    "goal": false,
    "key": true
+  },
+  {
+   "m": 64,
+   "x": null,
+   "t": "Tawanda Maswanhise is on, and Alex Lowry is off.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2388
+ "rate_remaining": 2380
 }
