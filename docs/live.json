@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:42:00.523981+00:00",
+ "updated_at": "2026-12-26T16:44:30.484974+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 85,
+ "minute": 88,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -459,8 +459,8 @@
    "away": 9
   },
   "Attacks": {
-   "home": 144,
-   "away": 61
+   "home": 146,
+   "away": 63
   },
   "Dangerous Attacks": {
    "home": 123,
@@ -535,11 +535,11 @@
    "away": 21
   },
   "Passes": {
-   "home": 627,
+   "home": 628,
    "away": 323
   },
   "Successful Passes": {
-   "home": 569,
+   "home": 570,
    "away": 262
   },
   "Successful Passes Percentage": {
@@ -567,7 +567,7 @@
    "away": 6
   },
   "Duels Won": {
-   "home": 47,
+   "home": 49,
    "away": 44
   },
   "Dribble Attempts": {
@@ -665,7 +665,7 @@
    "team": "Celtic",
    "team_id": 53,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 44,
+   "pts": 43,
    "p": 18,
    "w": 14,
    "d": 1,
@@ -690,24 +690,10 @@
   },
   {
    "pos": 4,
-   "team": "Dundee United",
-   "team_id": 282,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
-   "pts": 29,
-   "p": 18,
-   "w": 7,
-   "d": 5,
-   "l": 6,
-   "gf": 26,
-   "ga": 30,
-   "gd": -4
-  },
-  {
-   "pos": 5,
    "team": "Falkirk",
    "team_id": 770,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/770.png",
-   "pts": 27,
+   "pts": 28,
    "p": 19,
    "w": 7,
    "d": 6,
@@ -717,7 +703,35 @@
    "gd": 5
   },
   {
+   "pos": 5,
+   "team": "Dundee United",
+   "team_id": 282,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
+   "pts": 27,
+   "p": 18,
+   "w": 7,
+   "d": 5,
+   "l": 6,
+   "gf": 26,
+   "ga": 30,
+   "gd": -4
+  },
+  {
    "pos": 6,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 23,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
+  },
+  {
+   "pos": 7,
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
@@ -729,20 +743,6 @@
    "gf": 22,
    "ga": 35,
    "gd": -13
-  },
-  {
-   "pos": 7,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 21,
-   "p": 19,
-   "w": 5,
-   "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
   },
   {
    "pos": 8,
@@ -1196,7 +1196,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.37,
+   "rating": 7.13,
    "pass": 105,
    "min": 84,
    "pass_pct": 94,
@@ -1226,7 +1226,7 @@
    "name": "Jota"
   },
   "37709508": {
-   "rating": 6.83,
+   "rating": 6.79,
    "min": 84,
    "touches": 15,
    "pass": 6,
@@ -1245,7 +1245,7 @@
    "tkl": 3,
    "duels_t": 16,
    "touches": 60,
-   "rating": 7.58,
+   "rating": 7.5,
    "pass": 41,
    "pass_pct": 83,
    "kp": 2,
@@ -1270,14 +1270,14 @@
   },
   "23698076": {
    "min": 13,
-   "rating": 6.5,
+   "rating": 6.37,
    "side": "home",
    "name": "Oliver Sørensen"
   },
   "1712": {
    "pass": 101,
    "touches": 113,
-   "rating": 7.81,
+   "rating": 7.52,
    "duels": 7,
    "duels_t": 8,
    "tkl": 5,
@@ -1291,7 +1291,7 @@
    "min": 84,
    "pass": 56,
    "touches": 71,
-   "rating": 7.7,
+   "rating": 7.62,
    "int": 1,
    "sh": 2,
    "pass_pct": 91,
@@ -1305,7 +1305,7 @@
    "name": "Alex Oxlade-Chamberlain"
   },
   "1008": {
-   "rating": 6.73,
+   "rating": 6.44,
    "pass": 24,
    "min": 84,
    "pass_pct": 96,
@@ -1320,7 +1320,7 @@
    "sh": 2,
    "duels_t": 1,
    "pass_pct": 80,
-   "rating": 6.37,
+   "rating": 6.26,
    "touches": 8,
    "sot": 1,
    "side": "home",
@@ -1346,7 +1346,7 @@
    "min": 20,
    "touches": 16,
    "pass_pct": 100,
-   "rating": 6.53,
+   "rating": 6.43,
    "pass": 12,
    "duels": 1,
    "duels_t": 2,
@@ -1355,7 +1355,7 @@
   },
   "37732189": {
    "min": 13,
-   "rating": 6.68,
+   "rating": 6.42,
    "pass_pct": 89,
    "duels_t": 1,
    "touches": 10,
@@ -1379,7 +1379,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.31,
+   "rating": 7.04,
    "pass": 79,
    "min": 84,
    "pass_pct": 95,
@@ -1584,10 +1584,13 @@
    "name": "Seb Palmer-Houlden"
   },
   "7742181": {
-   "rating": 6.51,
+   "rating": 7.25,
    "min": 8,
    "touches": 1,
+   "g": 1,
+   "sot": 1,
    "clr": 1,
+   "sh": 1,
    "side": "away",
    "name": "Dylan Levitt"
   }
@@ -1991,7 +1994,21 @@
    "t": "Corner awarded.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 85,
+   "x": null,
+   "t": "Goal! Dylan Levitt scores to make it 0-1.",
+   "goal": true,
+   "key": true
+  },
+  {
+   "m": 85,
+   "x": null,
+   "t": "Dylan Levitt takes a shot with his right foot and scores.",
+   "goal": false,
+   "key": true
   }
  ],
- "rate_remaining": 2325
+ "rate_remaining": 2497
 }
