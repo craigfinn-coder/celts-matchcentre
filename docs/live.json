@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T16:52:30.469260+00:00",
- "live": true,
+ "updated_at": "2026-12-26T16:53:00.526219+00:00",
+ "live": false,
  "fixture": {
   "id": 19722709,
   "kickoff_utc": "2026-12-26 15:00:00",
@@ -310,11 +310,11 @@
   }
  },
  "lineups_confirmed": true,
- "state": "INPLAY_2ND_HALF",
- "state_name": "2nd Half",
- "minute": 96,
+ "state": "FT",
+ "state_name": "Full Time",
+ "minute": null,
  "minute_estimated": false,
- "added_time": 5,
+ "added_time": null,
  "score": {
   "home": 1,
   "away": 1
@@ -487,19 +487,19 @@
    "away": 4
   },
   "Shots Off Target": {
-   "home": 13,
+   "home": 14,
    "away": 5
   },
   "Shots Total": {
-   "home": 20,
+   "home": 22,
    "away": 9
   },
   "Attacks": {
-   "home": 156,
-   "away": 67
+   "home": 159,
+   "away": 68
   },
   "Dangerous Attacks": {
-   "home": 131,
+   "home": 134,
    "away": 23
   },
   "Ball Possession %": {
@@ -511,11 +511,11 @@
    "away": 55
   },
   "Shots Insidebox": {
-   "home": 14,
+   "home": 15,
    "away": 7
   },
   "Shots Outsidebox": {
-   "home": 6,
+   "home": 7,
    "away": 2
   },
   "Offsides": {
@@ -544,7 +544,7 @@
   },
   "Saves": {
    "home": 1,
-   "away": 5
+   "away": 6
   },
   "Shots Blocked": {
    "home": 1,
@@ -555,12 +555,12 @@
    "away": 4
   },
   "Throwins": {
-   "home": 22,
+   "home": 23,
    "away": 13
   },
   "Long Passes": {
    "home": 19,
-   "away": 52
+   "away": 54
   },
   "Successful Headers": {
    "home": 18,
@@ -575,23 +575,23 @@
    "away": 0
   },
   "Passes": {
-   "home": 682,
-   "away": 346
+   "home": 690,
+   "away": 349
   },
   "Successful Passes": {
-   "home": 612,
-   "away": 271
+   "home": 618,
+   "away": 272
   },
   "Successful Passes Percentage": {
    "home": 90,
    "away": 78
   },
   "Yellowcards": {
-   "home": 0,
+   "home": 1,
    "away": 1
   },
   "Shots On Target": {
-   "home": 6,
+   "home": 7,
    "away": 2
   },
   "Injuries": {
@@ -607,7 +607,7 @@
    "away": 5
   },
   "Interceptions": {
-   "home": 5,
+   "home": 6,
    "away": 7
   },
   "Duels Won": {
@@ -615,15 +615,15 @@
    "away": 53
   },
   "Dribble Attempts": {
-   "home": 24,
+   "home": 25,
    "away": 13
   },
   "Successful Dribbles": {
-   "home": 11,
+   "home": 12,
    "away": 4
   },
   "Key Passes": {
-   "home": 15,
+   "home": 16,
    "away": 8
   },
   "Big Chances Created": {
@@ -635,7 +635,7 @@
    "away": 1
   },
   "Successful Dribbles Percentage": {
-   "home": 46,
+   "home": 48,
    "away": 31
   },
   "Successful Long Passes": {
@@ -644,7 +644,7 @@
   },
   "Successful Long Passes Percentage": {
    "home": 32,
-   "away": 48
+   "away": 46
   },
   "Tackles Won": {
    "home": 10,
@@ -1320,6 +1320,7 @@
    "touches": 3,
    "pass_pct": 67,
    "pass": 3,
+   "a": 1,
    "side": "home",
    "name": "Oliver Sørensen"
   },
@@ -1418,6 +1419,9 @@
    "duels": 2,
    "kp": 1,
    "fouls": 1,
+   "g": 1,
+   "sh": 1,
+   "sot": 1,
    "side": "home",
    "name": "Colby Donovan"
   },
@@ -1496,7 +1500,7 @@
    "min": 18,
    "pass_pct": 50,
    "pass": 2,
-   "rating": 6.34,
+   "rating": 6.1,
    "side": "away",
    "name": "Jordan McGhee"
   },
@@ -1606,7 +1610,7 @@
   },
   "33991811": {
    "min": 30,
-   "rating": 6.44,
+   "rating": 6.4,
    "pass": 5,
    "duels_t": 9,
    "duels": 2,
@@ -1638,7 +1642,7 @@
    "pass": 11,
    "duels_t": 7,
    "touches": 15,
-   "rating": 6.49,
+   "rating": 6.46,
    "duels": 4,
    "tkl": 1,
    "pass_pct": 18,
@@ -1647,7 +1651,7 @@
    "name": "Seb Palmer-Houlden"
   },
   "7742181": {
-   "rating": 7.26,
+   "rating": 7.15,
    "min": 18,
    "g": 1,
    "sot": 1,
@@ -2091,18 +2095,18 @@
   },
   {
    "m": 90,
-   "x": 4,
-   "t": "Goal! Colby Donovan scores, making it 1-1.",
-   "goal": true,
-   "key": true
+   "x": 5,
+   "t": "Yellow card shown to Alex Paulsen.",
+   "goal": false,
+   "key": false
   },
   {
    "m": 90,
    "x": 5,
-   "t": "Yellow card issued to Alex Paulsen.",
+   "t": "Liam Scales receives a yellow card.",
    "goal": false,
    "key": false
   }
  ],
- "rate_remaining": 2473
+ "rate_remaining": 2472
 }
