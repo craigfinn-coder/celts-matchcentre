@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:00:00.626480+00:00",
+ "updated_at": "2026-12-26T15:02:30.449357+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_1ST_HALF",
  "state_name": "1st Half",
- "minute": 0,
+ "minute": 3,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -325,7 +325,47 @@
  },
  "events": [],
  "stats": {
+  "Attacks": {
+   "home": 3,
+   "away": 0
+  },
+  "Dangerous Attacks": {
+   "home": 2,
+   "away": 0
+  },
   "Ball Possession %": {
+   "home": 95,
+   "away": 5
+  },
+  "Offsides": {
+   "home": 1,
+   "away": 0
+  },
+  "Throwins": {
+   "home": 1,
+   "away": 0
+  },
+  "Long Passes": {
+   "home": 1,
+   "away": 0
+  },
+  "Passes": {
+   "home": 18,
+   "away": 1
+  },
+  "Successful Passes": {
+   "home": 18,
+   "away": 1
+  },
+  "Successful Passes Percentage": {
+   "home": 100,
+   "away": 100
+  },
+  "Successful Long Passes": {
+   "home": 1,
+   "away": 0
+  },
+  "Successful Long Passes Percentage": {
    "home": 100,
    "away": 0
   }
@@ -388,7 +428,7 @@
    "team": "Celtic",
    "team_id": 53,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 43,
+   "pts": 44,
    "p": 18,
    "w": 14,
    "d": 1,
@@ -416,7 +456,7 @@
    "team": "Falkirk",
    "team_id": 770,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/770.png",
-   "pts": 27,
+   "pts": 28,
    "p": 19,
    "w": 7,
    "d": 6,
@@ -430,7 +470,7 @@
    "team": "Dundee United",
    "team_id": 282,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
-   "pts": 26,
+   "pts": 27,
    "p": 18,
    "w": 7,
    "d": 5,
@@ -441,6 +481,20 @@
   },
   {
    "pos": 6,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 21,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
+  },
+  {
+   "pos": 7,
    "team": "St. Johnstone",
    "team_id": 734,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
@@ -454,7 +508,7 @@
    "gd": -6
   },
   {
-   "pos": 7,
+   "pos": 8,
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
@@ -466,20 +520,6 @@
    "gf": 22,
    "ga": 38,
    "gd": -16
-  },
-  {
-   "pos": 8,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 20,
-   "p": 19,
-   "w": 5,
-   "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
   },
   {
    "pos": 9,
@@ -917,5 +957,136 @@
    "rating": 6.81
   }
  },
- "rate_remaining": 2482
+ "player_stats": {
+  "123659": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Liam Scales"
+  },
+  "163711": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Jota"
+  },
+  "37709508": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Camilo Durán"
+  },
+  "37563550": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Hyun-jun Yang"
+  },
+  "1548366": {
+   "pass": 1,
+   "touches": 1,
+   "rating": 6.52,
+   "pass_pct": 100,
+   "side": "home",
+   "name": "Luke McCowan"
+  },
+  "1712": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Cameron Carter-Vickers"
+  },
+  "850": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Alex Oxlade-Chamberlain"
+  },
+  "1008": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Sam Johnstone"
+  },
+  "37709264": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Joël van den Berg"
+  },
+  "173129": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Anthony Ralston"
+  },
+  "172960": {
+   "rating": 6.5,
+   "side": "home",
+   "name": "Kieran Tierney"
+  },
+  "24469041": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Alex Paulsen"
+  },
+  "37532994": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Jake Girdwood-Reich"
+  },
+  "21036704": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Martin Moormann"
+  },
+  "28912717": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Tom Sparrow"
+  },
+  "2823438": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Lukas Fadinger"
+  },
+  "37260641": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Alex Lowry"
+  },
+  "37562138": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Oscar Priestman"
+  },
+  "1481494": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Callum Hendry"
+  },
+  "9510": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Paul McGinn"
+  },
+  "6234": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Regan Charles-Cook"
+  },
+  "4969690": {
+   "rating": 6.5,
+   "side": "away",
+   "name": "Emmanuel Longelo"
+  }
+ },
+ "commentary": [
+  {
+   "m": 1,
+   "x": null,
+   "t": "Kick-off! The referee is Kevin Clancy.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 2,
+   "x": null,
+   "t": "Offside.",
+   "goal": false,
+   "key": false
+  }
+ ],
+ "rate_remaining": 2474
 }
