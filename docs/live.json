@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:17:30.482561+00:00",
+ "updated_at": "2026-12-26T16:20:00.534098+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 61,
+ "minute": 63,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -392,7 +392,7 @@
   },
   "Goal Kicks": {
    "home": 4,
-   "away": 10
+   "away": 11
   },
   "Goal Attempts": {
    "home": 8,
@@ -400,10 +400,10 @@
   },
   "Free Kicks": {
    "home": 3,
-   "away": 3
+   "away": 5
   },
   "Fouls": {
-   "home": 3,
+   "home": 5,
    "away": 3
   },
   "Saves": {
@@ -419,27 +419,27 @@
    "away": 1
   },
   "Throwins": {
-   "home": 15,
+   "home": 16,
    "away": 7
   },
   "Long Passes": {
    "home": 17,
-   "away": 31
+   "away": 33
   },
   "Tackles": {
    "home": 11,
-   "away": 14
+   "away": 15
   },
   "Passes": {
-   "home": 483,
-   "away": 230
+   "home": 510,
+   "away": 241
   },
   "Successful Passes": {
-   "home": 441,
-   "away": 188
+   "home": 467,
+   "away": 197
   },
   "Successful Passes Percentage": {
-   "home": 91,
+   "home": 92,
    "away": 82
   },
   "Shots On Target": {
@@ -459,11 +459,11 @@
    "away": 5
   },
   "Duels Won": {
-   "home": 36,
-   "away": 29
+   "home": 37,
+   "away": 32
   },
   "Dribble Attempts": {
-   "home": 15,
+   "home": 16,
    "away": 10
   },
   "Successful Dribbles": {
@@ -483,12 +483,12 @@
    "away": 1
   },
   "Successful Dribbles Percentage": {
-   "home": 53,
+   "home": 50,
    "away": 40
   },
   "Successful Long Passes": {
    "home": 6,
-   "away": 16
+   "away": 17
   },
   "Successful Long Passes Percentage": {
    "home": 35,
@@ -496,7 +496,7 @@
   },
   "Tackles Won": {
    "home": 6,
-   "away": 8
+   "away": 9
   }
  },
  "next_fixtures": [
@@ -1088,7 +1088,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.1,
+   "rating": 7.11,
    "pass": 72,
    "min": 59,
    "pass_pct": 97,
@@ -1104,7 +1104,7 @@
   "163711": {
    "min": 59,
    "pass": 34,
-   "rating": 6.91,
+   "rating": 6.9,
    "pass_pct": 85,
    "duels_t": 12,
    "touches": 61,
@@ -1135,7 +1135,7 @@
    "tkl": 2,
    "duels_t": 11,
    "touches": 40,
-   "rating": 7.15,
+   "rating": 6.91,
    "pass": 29,
    "pass_pct": 86,
    "kp": 1,
@@ -1159,7 +1159,7 @@
   "1712": {
    "pass": 76,
    "touches": 84,
-   "rating": 7.52,
+   "rating": 7.53,
    "duels": 5,
    "duels_t": 5,
    "tkl": 4,
@@ -1198,7 +1198,7 @@
    "min": 59,
    "pass": 33,
    "pass_pct": 79,
-   "rating": 6.75,
+   "rating": 6.77,
    "touches": 45,
    "duels": 2,
    "duels_t": 5,
@@ -1223,7 +1223,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.23,
+   "rating": 7.24,
    "pass": 66,
    "min": 59,
    "pass_pct": 94,
@@ -1277,7 +1277,7 @@
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 7.03,
+   "rating": 7.1,
    "min": 59,
    "duels_t": 9,
    "pass": 10,
@@ -1390,7 +1390,7 @@
    "name": "Emmanuel Longelo"
   },
   "37550449": {
-   "min": 2,
+   "min": 5,
    "side": "away",
    "name": "Seb Palmer-Houlden"
   }
@@ -1581,13 +1581,6 @@
   {
    "m": 57,
    "x": null,
-   "t": "VAR decision results in a disallowed goal for Yang Hyun-Jun.",
-   "goal": false,
-   "key": true
-  },
-  {
-   "m": 57,
-   "x": null,
    "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
    "goal": true,
    "key": true
@@ -1600,5 +1593,5 @@
    "key": false
   }
  ],
- "rate_remaining": 2398
+ "rate_remaining": 2391
 }
