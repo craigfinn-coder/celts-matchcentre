@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:36:30.511065+00:00",
+ "updated_at": "2026-12-26T15:39:00.497964+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_1ST_HALF",
  "state_name": "1st Half",
- "minute": 37,
+ "minute": 39,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -338,16 +338,16 @@
    "away": 4
   },
   "Attacks": {
-   "home": 69,
-   "away": 20
+   "home": 70,
+   "away": 22
   },
   "Dangerous Attacks": {
    "home": 48,
-   "away": 8
+   "away": 10
   },
   "Ball Possession %": {
-   "home": 69,
-   "away": 31
+   "home": 68,
+   "away": 32
   },
   "Ball Safe": {
    "home": 10,
@@ -367,14 +367,14 @@
   },
   "Goal Kicks": {
    "home": 2,
-   "away": 6
+   "away": 7
   },
   "Free Kicks": {
    "home": 1,
-   "away": 1
+   "away": 2
   },
   "Fouls": {
-   "home": 1,
+   "home": 2,
    "away": 1
   },
   "Saves": {
@@ -386,24 +386,24 @@
    "away": 1
   },
   "Throwins": {
-   "home": 10,
+   "home": 11,
    "away": 6
   },
   "Long Passes": {
-   "home": 10,
-   "away": 20
+   "home": 12,
+   "away": 22
   },
   "Tackles": {
-   "home": 7,
+   "home": 8,
    "away": 8
   },
   "Passes": {
-   "home": 285,
-   "away": 127
+   "home": 296,
+   "away": 141
   },
   "Successful Passes": {
-   "home": 263,
-   "away": 102
+   "home": 272,
+   "away": 113
   },
   "Successful Passes Percentage": {
    "home": 92,
@@ -426,19 +426,19 @@
    "away": 5
   },
   "Duels Won": {
-   "home": 21,
-   "away": 11
+   "home": 22,
+   "away": 13
   },
   "Dribble Attempts": {
    "home": 10,
-   "away": 3
+   "away": 4
   },
   "Successful Dribbles": {
    "home": 6,
    "away": 1
   },
   "Key Passes": {
-   "home": 5,
+   "home": 7,
    "away": 4
   },
   "Big Chances Created": {
@@ -451,18 +451,18 @@
   },
   "Successful Dribbles Percentage": {
    "home": 60,
-   "away": 33
+   "away": 25
   },
   "Successful Long Passes": {
    "home": 3,
-   "away": 9
+   "away": 10
   },
   "Successful Long Passes Percentage": {
-   "home": 30,
+   "home": 25,
    "away": 45
   },
   "Tackles Won": {
-   "home": 3,
+   "home": 4,
    "away": 4
   }
  },
@@ -580,7 +580,7 @@
    "team": "St. Johnstone",
    "team_id": 734,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
-   "pts": 22,
+   "pts": 24,
    "p": 18,
    "w": 5,
    "d": 6,
@@ -633,20 +633,6 @@
   },
   {
    "pos": 10,
-   "team": "Aberdeen",
-   "team_id": 273,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-   "pts": 19,
-   "p": 19,
-   "w": 5,
-   "d": 3,
-   "l": 11,
-   "gf": 22,
-   "ga": 32,
-   "gd": -10
-  },
-  {
-   "pos": 11,
    "team": "Hibernian",
    "team_id": 66,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
@@ -658,6 +644,20 @@
    "gf": 22,
    "ga": 30,
    "gd": -8
+  },
+  {
+   "pos": 11,
+   "team": "Aberdeen",
+   "team_id": 273,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
+   "pts": 18,
+   "p": 19,
+   "w": 5,
+   "d": 3,
+   "l": 11,
+   "gf": 22,
+   "ga": 32,
+   "gd": -10
   },
   {
    "pos": 12,
@@ -1055,7 +1055,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 6.71,
+   "rating": 6.74,
    "pass": 42,
    "min": 35,
    "pass_pct": 98,
@@ -1071,7 +1071,7 @@
   "163711": {
    "min": 35,
    "pass": 19,
-   "rating": 6.51,
+   "rating": 6.46,
    "pass_pct": 89,
    "duels_t": 7,
    "touches": 33,
@@ -1083,7 +1083,7 @@
    "name": "Jota"
   },
   "37709508": {
-   "rating": 6.65,
+   "rating": 6.76,
    "min": 35,
    "touches": 5,
    "pass": 2,
@@ -1099,7 +1099,7 @@
    "tkl": 2,
    "duels_t": 8,
    "touches": 22,
-   "rating": 6.79,
+   "rating": 6.82,
    "pass": 13,
    "pass_pct": 100,
    "kp": 1,
@@ -1113,7 +1113,7 @@
    "min": 35,
    "duels_t": 2,
    "pass_pct": 95,
-   "rating": 6.61,
+   "rating": 6.72,
    "duels": 1,
    "side": "home",
    "name": "Luke McCowan"
@@ -1121,7 +1121,7 @@
   "1712": {
    "pass": 43,
    "touches": 48,
-   "rating": 6.95,
+   "rating": 7.09,
    "duels": 4,
    "duels_t": 4,
    "tkl": 4,
@@ -1134,7 +1134,7 @@
    "min": 35,
    "pass": 23,
    "touches": 29,
-   "rating": 6.81,
+   "rating": 7.03,
    "int": 1,
    "sh": 1,
    "pass_pct": 91,
@@ -1147,7 +1147,7 @@
    "name": "Alex Oxlade-Chamberlain"
   },
   "1008": {
-   "rating": 6.76,
+   "rating": 6.74,
    "pass": 11,
    "min": 35,
    "pass_pct": 100,
@@ -1160,7 +1160,7 @@
    "min": 35,
    "pass": 20,
    "pass_pct": 90,
-   "rating": 6.8,
+   "rating": 6.83,
    "touches": 25,
    "duels": 1,
    "duels_t": 1,
@@ -1170,7 +1170,7 @@
    "name": "Joël van den Berg"
   },
   "173129": {
-   "rating": 6.63,
+   "rating": 6.65,
    "min": 35,
    "pass_pct": 94,
    "pass": 33,
@@ -1180,7 +1180,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 6.62,
+   "rating": 6.78,
    "pass": 36,
    "min": 35,
    "pass_pct": 94,
@@ -1193,7 +1193,7 @@
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 7.17,
+   "rating": 7.11,
    "pass": 19,
    "min": 35,
    "pass_pct": 63,
@@ -1218,7 +1218,7 @@
   },
   "21036704": {
    "min": 35,
-   "rating": 6.58,
+   "rating": 6.63,
    "clr": 5,
    "pass_pct": 87,
    "int": 1,
@@ -1228,7 +1228,7 @@
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 6.63,
+   "rating": 6.59,
    "min": 35,
    "duels_t": 3,
    "pass": 4,
@@ -1258,7 +1258,7 @@
   "37260641": {
    "min": 35,
    "touches": 19,
-   "rating": 6.89,
+   "rating": 7.01,
    "duels_t": 4,
    "pass_pct": 78,
    "sot": 1,
@@ -1271,7 +1271,7 @@
    "name": "Alex Lowry"
   },
   "37562138": {
-   "rating": 6.57,
+   "rating": 6.64,
    "min": 35,
    "tkl": 4,
    "duels_t": 5,
@@ -1283,7 +1283,7 @@
    "name": "Oscar Priestman"
   },
   "1481494": {
-   "rating": 6.46,
+   "rating": 6.38,
    "min": 35,
    "pass_pct": 100,
    "pass": 2,
@@ -1295,7 +1295,7 @@
    "name": "Callum Hendry"
   },
   "9510": {
-   "rating": 6.46,
+   "rating": 6.49,
    "min": 35,
    "pass": 20,
    "touches": 22,
@@ -1305,7 +1305,7 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.27,
+   "rating": 6.21,
    "min": 35,
    "pass_pct": 50,
    "fouls": 1,
@@ -1317,7 +1317,7 @@
    "name": "Regan Charles-Cook"
   },
   "4969690": {
-   "rating": 6.54,
+   "rating": 6.55,
    "pass": 13,
    "clr": 2,
    "pass_pct": 77,
@@ -1476,7 +1476,14 @@
    "t": "Camilo Duran takes a left-footed shot but misses.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 37,
+   "x": null,
+   "t": "Joao Pedro Neves Filipe takes a right-footed shot but misses.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2372
+ "rate_remaining": 2365
 }
