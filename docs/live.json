@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:58:00.494599+00:00",
+ "updated_at": "2026-12-26T16:01:30.571188+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -310,8 +310,8 @@
   }
  },
  "lineups_confirmed": true,
- "state": "HT",
- "state_name": "Half Time",
+ "state": "INPLAY_2ND_HALF",
+ "state_name": "2nd Half",
  "minute": 45,
  "minute_estimated": false,
  "added_time": null,
@@ -1523,5 +1523,5 @@
    "key": false
   }
  ],
- "rate_remaining": 2457
+ "rate_remaining": 2446
 }
