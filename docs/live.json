@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:28:00.634121+00:00",
+ "updated_at": "2026-12-26T16:30:00.300546+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 71,
+ "minute": 73,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -431,8 +431,8 @@
    "away": 17
   },
   "Ball Possession %": {
-   "home": 67,
-   "away": 33
+   "home": 66,
+   "away": 34
   },
   "Ball Safe": {
    "home": 43,
@@ -451,7 +451,7 @@
    "away": 0
   },
   "Goal Kicks": {
-   "home": 4,
+   "home": 5,
    "away": 12
   },
   "Goal Attempts": {
@@ -484,23 +484,23 @@
   },
   "Long Passes": {
    "home": 17,
-   "away": 36
+   "away": 39
   },
   "Tackles": {
    "home": 12,
    "away": 18
   },
   "Passes": {
-   "home": 558,
-   "away": 273
+   "home": 566,
+   "away": 295
   },
   "Successful Passes": {
-   "home": 511,
-   "away": 225
+   "home": 518,
+   "away": 244
   },
   "Successful Passes Percentage": {
    "home": 92,
-   "away": 82
+   "away": 83
   },
   "Shots On Target": {
    "home": 4,
@@ -552,11 +552,11 @@
   },
   "Successful Long Passes": {
    "home": 6,
-   "away": 19
+   "away": 21
   },
   "Successful Long Passes Percentage": {
    "home": 35,
-   "away": 53
+   "away": 54
   },
   "Tackles Won": {
    "home": 7,
@@ -1220,10 +1220,15 @@
    "side": "home",
    "name": "Luke McCowan"
   },
+  "23698076": {
+   "min": 3,
+   "side": "home",
+   "name": "Oliver Sørensen"
+  },
   "1712": {
    "pass": 91,
    "touches": 101,
-   "rating": 7.68,
+   "rating": 7.64,
    "duels": 6,
    "duels_t": 6,
    "tkl": 4,
@@ -1293,6 +1298,11 @@
    "side": "home",
    "name": "James Forrest"
   },
+  "37732189": {
+   "min": 3,
+   "side": "home",
+   "name": "Colby Donovan"
+  },
   "173129": {
    "rating": 7.23,
    "min": 69,
@@ -1334,7 +1344,7 @@
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.85,
+   "rating": 6.87,
    "min": 69,
    "pass": 25,
    "touches": 36,
@@ -1487,7 +1497,7 @@
    "pass": 4,
    "duels_t": 3,
    "touches": 6,
-   "rating": 6.51,
+   "rating": 6.52,
    "duels": 1,
    "pass_pct": 25,
    "tkl": 1,
@@ -1763,54 +1773,26 @@
    "key": true
   },
   {
-   "m": 60,
-   "x": null,
-   "t": "Seb Palmer-Houlden replaces Callum Hendry.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 64,
-   "x": null,
-   "t": "On comes James Forrest, off goes Joao Pedro Neves Filipe.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 64,
-   "x": null,
-   "t": "Substitution: Sean McArdle comes on for Luke McCowan.",
-   "goal": false,
-   "key": true
-  },
-  {
-   "m": 64,
-   "x": null,
-   "t": "Tawanda Maswanhise is on, and Alex Lowry is off.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 68,
-   "x": null,
-   "t": "Kieran Tierney takes a left-footed shot, but it is blocked.",
-   "goal": false,
-   "key": false
-  },
-  {
-   "m": 68,
-   "x": null,
-   "t": "Yang Hyun-Jun takes a left-footed shot, but it is saved.",
-   "goal": false,
-   "key": false
-  },
-  {
    "m": 69,
    "x": null,
-   "t": "Sean McArdle attempts a header but misses the shot.",
+   "t": "Sean Mcardle takes a shot with his head but misses.",
    "goal": false,
    "key": true
+  },
+  {
+   "m": 71,
+   "x": null,
+   "t": "Oliver Sorensen is substituted for Joel van den Berg.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 71,
+   "x": null,
+   "t": "Colby Donovan replaces Anthony Ralston.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2367
+ "rate_remaining": 2361
 }
