@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:26:00.613729+00:00",
+ "updated_at": "2026-12-26T16:28:00.634121+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 69,
+ "minute": 71,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -383,6 +383,30 @@
    "related": "Luke McCowan",
    "result": null,
    "info": null
+  },
+  {
+   "id": 159058796,
+   "minute": 71,
+   "extra": null,
+   "type": "Substitution",
+   "side": "home",
+   "team": "Celtic",
+   "player": "Colby Donovan",
+   "related": "Anthony Ralston",
+   "result": null,
+   "info": null
+  },
+  {
+   "id": 159058797,
+   "minute": 71,
+   "extra": null,
+   "type": "Substitution",
+   "side": "home",
+   "team": "Celtic",
+   "player": "Oliver Sørensen",
+   "related": "Joël van den Berg",
+   "result": null,
+   "info": null
   }
  ],
  "stats": {
@@ -395,27 +419,27 @@
    "away": 4
   },
   "Shots Total": {
-   "home": 14,
+   "home": 16,
    "away": 7
   },
   "Attacks": {
-   "home": 120,
-   "away": 49
+   "home": 123,
+   "away": 53
   },
   "Dangerous Attacks": {
-   "home": 101,
+   "home": 105,
    "away": 17
   },
   "Ball Possession %": {
-   "home": 69,
-   "away": 31
+   "home": 67,
+   "away": 33
   },
   "Ball Safe": {
-   "home": 38,
-   "away": 47
+   "home": 43,
+   "away": 55
   },
   "Shots Insidebox": {
-   "home": 9,
+   "home": 11,
    "away": 5
   },
   "Shots Outsidebox": {
@@ -428,10 +452,10 @@
   },
   "Goal Kicks": {
    "home": 4,
-   "away": 11
+   "away": 12
   },
   "Goal Attempts": {
-   "home": 8,
+   "home": 11,
    "away": 5
   },
   "Free Kicks": {
@@ -447,11 +471,11 @@
    "away": 4
   },
   "Shots Blocked": {
-   "home": 0,
+   "home": 1,
    "away": 2
   },
   "Substitutions": {
-   "home": 2,
+   "home": 4,
    "away": 2
   },
   "Throwins": {
@@ -460,7 +484,7 @@
   },
   "Long Passes": {
    "home": 17,
-   "away": 34
+   "away": 36
   },
   "Tackles": {
    "home": 12,
@@ -468,18 +492,22 @@
   },
   "Passes": {
    "home": 558,
-   "away": 246
+   "away": 273
   },
   "Successful Passes": {
    "home": 511,
-   "away": 200
+   "away": 225
   },
   "Successful Passes Percentage": {
    "home": 92,
-   "away": 81
+   "away": 82
   },
   "Shots On Target": {
-   "home": 3,
+   "home": 4,
+   "away": 1
+  },
+  "Injuries": {
+   "home": 0,
    "away": 1
   },
   "Total Crosses": {
@@ -491,12 +519,12 @@
    "away": 4
   },
   "Interceptions": {
-   "home": 3,
+   "home": 4,
    "away": 5
   },
   "Duels Won": {
    "home": 38,
-   "away": 37
+   "away": 38
   },
   "Dribble Attempts": {
    "home": 18,
@@ -507,15 +535,15 @@
    "away": 4
   },
   "Key Passes": {
-   "home": 10,
+   "home": 12,
    "away": 7
   },
   "Big Chances Created": {
-   "home": 2,
+   "home": 3,
    "away": 1
   },
   "Big Chances Missed": {
-   "home": 2,
+   "home": 3,
    "away": 1
   },
   "Successful Dribbles Percentage": {
@@ -524,7 +552,7 @@
   },
   "Successful Long Passes": {
    "home": 6,
-   "away": 18
+   "away": 19
   },
   "Successful Long Passes Percentage": {
    "home": 35,
@@ -1124,7 +1152,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.12,
+   "rating": 7.18,
    "pass": 91,
    "min": 69,
    "pass_pct": 98,
@@ -1171,7 +1199,7 @@
    "tkl": 2,
    "duels_t": 13,
    "touches": 48,
-   "rating": 6.98,
+   "rating": 6.97,
    "pass": 34,
    "pass_pct": 88,
    "kp": 1,
@@ -1195,7 +1223,7 @@
   "1712": {
    "pass": 91,
    "touches": 101,
-   "rating": 7.63,
+   "rating": 7.68,
    "duels": 6,
    "duels_t": 6,
    "tkl": 4,
@@ -1208,7 +1236,7 @@
    "min": 69,
    "pass": 50,
    "touches": 59,
-   "rating": 7.18,
+   "rating": 7.12,
    "int": 1,
    "sh": 1,
    "pass_pct": 90,
@@ -1236,7 +1264,7 @@
    "touches": 3,
    "sh": 1,
    "pass_pct": 100,
-   "rating": 6.5,
+   "rating": 6.59,
    "side": "home",
    "name": "Sean McArdle"
   },
@@ -1244,7 +1272,7 @@
    "min": 69,
    "pass": 39,
    "pass_pct": 79,
-   "rating": 6.79,
+   "rating": 6.64,
    "touches": 54,
    "duels": 3,
    "duels_t": 9,
@@ -1260,13 +1288,13 @@
    "min": 5,
    "touches": 5,
    "pass_pct": 100,
-   "rating": 6.5,
+   "rating": 6.49,
    "pass": 4,
    "side": "home",
    "name": "James Forrest"
   },
   "173129": {
-   "rating": 7.2,
+   "rating": 7.23,
    "min": 69,
    "pass_pct": 92,
    "pass": 73,
@@ -1295,7 +1323,7 @@
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 6.84,
+   "rating": 7.13,
    "pass": 29,
    "min": 69,
    "pass_pct": 66,
@@ -1306,7 +1334,7 @@
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.6,
+   "rating": 6.85,
    "min": 69,
    "pass": 25,
    "touches": 36,
@@ -1322,7 +1350,7 @@
   },
   "21036704": {
    "min": 69,
-   "rating": 6.52,
+   "rating": 6.64,
    "clr": 10,
    "pass_pct": 82,
    "int": 1,
@@ -1333,7 +1361,7 @@
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 7.21,
+   "rating": 7.24,
    "min": 69,
    "duels_t": 11,
    "pass": 12,
@@ -1380,7 +1408,7 @@
    "name": "Alex Lowry"
   },
   "37562138": {
-   "rating": 6.7,
+   "rating": 6.71,
    "min": 69,
    "tkl": 4,
    "duels_t": 6,
@@ -1421,7 +1449,7 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.01,
+   "rating": 6.13,
    "min": 69,
    "pass_pct": 64,
    "fouls": 1,
@@ -1459,7 +1487,7 @@
    "pass": 4,
    "duels_t": 3,
    "touches": 6,
-   "rating": 6.54,
+   "rating": 6.51,
    "duels": 1,
    "pass_pct": 25,
    "tkl": 1,
@@ -1761,7 +1789,28 @@
    "t": "Tawanda Maswanhise is on, and Alex Lowry is off.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 68,
+   "x": null,
+   "t": "Kieran Tierney takes a left-footed shot, but it is blocked.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 68,
+   "x": null,
+   "t": "Yang Hyun-Jun takes a left-footed shot, but it is saved.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 69,
+   "x": null,
+   "t": "Sean McArdle attempts a header but misses the shot.",
+   "goal": false,
+   "key": true
   }
  ],
- "rate_remaining": 2373
+ "rate_remaining": 2367
 }
