@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:53:00.526219+00:00",
+ "updated_at": "2026-12-26T16:53:30.546182+00:00",
  "live": false,
  "fixture": {
   "id": 19722709,
@@ -709,7 +709,7 @@
    "team": "Celtic",
    "team_id": 53,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 44,
+   "pts": 43,
    "p": 18,
    "w": 14,
    "d": 1,
@@ -734,20 +734,6 @@
   },
   {
    "pos": 4,
-   "team": "Dundee United",
-   "team_id": 282,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
-   "pts": 29,
-   "p": 18,
-   "w": 7,
-   "d": 5,
-   "l": 6,
-   "gf": 26,
-   "ga": 30,
-   "gd": -4
-  },
-  {
-   "pos": 5,
    "team": "Falkirk",
    "team_id": 770,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/770.png",
@@ -761,35 +747,21 @@
    "gd": 5
   },
   {
-   "pos": 6,
-   "team": "Dundee",
-   "team_id": 284,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
-   "pts": 23,
-   "p": 19,
-   "w": 6,
-   "d": 2,
-   "l": 11,
-   "gf": 22,
-   "ga": 35,
-   "gd": -13
-  },
-  {
-   "pos": 7,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 21,
-   "p": 19,
-   "w": 5,
+   "pos": 5,
+   "team": "Dundee United",
+   "team_id": 282,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
+   "pts": 26,
+   "p": 18,
+   "w": 7,
    "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
+   "l": 6,
+   "gf": 26,
+   "ga": 30,
+   "gd": -4
   },
   {
-   "pos": 8,
+   "pos": 6,
    "team": "St. Johnstone",
    "team_id": 734,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
@@ -803,21 +775,7 @@
    "gd": -6
   },
   {
-   "pos": 9,
-   "team": "Aberdeen",
-   "team_id": 273,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-   "pts": 21,
-   "p": 19,
-   "w": 5,
-   "d": 3,
-   "l": 11,
-   "gf": 22,
-   "ga": 32,
-   "gd": -10
-  },
-  {
-   "pos": 10,
+   "pos": 7,
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
@@ -831,7 +789,35 @@
    "gd": -16
   },
   {
-   "pos": 11,
+   "pos": 8,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 20,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
+  },
+  {
+   "pos": 9,
+   "team": "Dundee",
+   "team_id": 284,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
+   "pts": 20,
+   "p": 19,
+   "w": 6,
+   "d": 2,
+   "l": 11,
+   "gf": 22,
+   "ga": 35,
+   "gd": -13
+  },
+  {
+   "pos": 10,
    "team": "Hibernian",
    "team_id": 66,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
@@ -843,6 +829,20 @@
    "gf": 22,
    "ga": 30,
    "gd": -8
+  },
+  {
+   "pos": 11,
+   "team": "Aberdeen",
+   "team_id": 273,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
+   "pts": 18,
+   "p": 19,
+   "w": 5,
+   "d": 3,
+   "l": 11,
+   "gf": 22,
+   "ga": 32,
+   "gd": -10
   },
   {
    "pos": 12,
@@ -2108,5 +2108,5 @@
    "key": false
   }
  ],
- "rate_remaining": 2472
+ "rate_remaining": 2470
 }
