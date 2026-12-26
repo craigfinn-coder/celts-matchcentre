@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T14:43:54.510680+00:00",
+ "updated_at": "2026-12-26T14:44:04.068474+00:00",
  "live": false,
  "state": "NS",
  "state_name": "Not started",
@@ -23,17 +23,301 @@
  "stats": {},
  "lineups": {
   "home": {
-   "xi": [],
-   "bench": [],
-   "formation": null
+   "xi": [
+    {
+     "name": "Sam Johnstone",
+     "num": 26,
+     "pos": 1,
+     "field": "1:1",
+     "id": 1008
+    },
+    {
+     "name": "Anthony Ralston",
+     "num": 56,
+     "pos": 2,
+     "field": "2:1",
+     "id": 173129
+    },
+    {
+     "name": "Cameron Carter-Vickers",
+     "num": 20,
+     "pos": 3,
+     "field": "2:2",
+     "id": 1712
+    },
+    {
+     "name": "Liam Scales",
+     "num": 5,
+     "pos": 4,
+     "field": "2:3",
+     "id": 123659
+    },
+    {
+     "name": "Kieran Tierney",
+     "num": 63,
+     "pos": 5,
+     "field": "2:4",
+     "id": 172960
+    },
+    {
+     "name": "Alex Oxlade-Chamberlain",
+     "num": 21,
+     "pos": 6,
+     "field": "3:1",
+     "id": 850
+    },
+    {
+     "name": "Joël van den Berg",
+     "num": 35,
+     "pos": 7,
+     "field": "3:2",
+     "id": 37709264
+    },
+    {
+     "name": "Hyun-jun Yang",
+     "num": 13,
+     "pos": 8,
+     "field": "4:1",
+     "id": 37563550
+    },
+    {
+     "name": "Luke McCowan",
+     "num": 14,
+     "pos": 9,
+     "field": "4:2",
+     "id": 1548366
+    },
+    {
+     "name": "Jota",
+     "num": 7,
+     "pos": 10,
+     "field": "4:3",
+     "id": 163711
+    },
+    {
+     "name": "Camilo Durán",
+     "num": 11,
+     "pos": 11,
+     "field": "5:1",
+     "id": 37709508
+    }
+   ],
+   "bench": [
+    {
+     "name": "Viljami Sinisalo",
+     "num": 1,
+     "pos": null,
+     "field": null,
+     "id": 529045
+    },
+    {
+     "name": "Auston Trusty",
+     "num": 6,
+     "pos": null,
+     "field": null,
+     "id": 262280
+    },
+    {
+     "name": "Landon Emenalo",
+     "num": 12,
+     "pos": null,
+     "field": null,
+     "id": 37721324
+    },
+    {
+     "name": "Oliver Sørensen",
+     "num": 18,
+     "pos": null,
+     "field": null,
+     "id": 23698076
+    },
+    {
+     "name": "Shumaira Mheuka",
+     "num": 29,
+     "pos": null,
+     "field": null,
+     "id": 37714106
+    },
+    {
+     "name": "Sean McArdle",
+     "num": 33,
+     "pos": null,
+     "field": null,
+     "id": 37723147
+    },
+    {
+     "name": "Dane Murray",
+     "num": 47,
+     "pos": null,
+     "field": null,
+     "id": 37342595
+    },
+    {
+     "name": "James Forrest",
+     "num": 49,
+     "pos": null,
+     "field": null,
+     "id": 172104
+    },
+    {
+     "name": "Colby Donovan",
+     "num": 51,
+     "pos": null,
+     "field": null,
+     "id": 37732189
+    }
+   ],
+   "formation": "4-2-3-1"
   },
   "away": {
-   "xi": [],
-   "bench": [],
-   "formation": null
+   "xi": [
+    {
+     "name": "Alex Paulsen",
+     "num": 1,
+     "pos": 1,
+     "field": "1:1",
+     "id": 24469041
+    },
+    {
+     "name": "Jake Girdwood-Reich",
+     "num": 3,
+     "pos": 2,
+     "field": "2:4",
+     "id": 37532994
+    },
+    {
+     "name": "Paul McGinn",
+     "num": 16,
+     "pos": 3,
+     "field": "2:3",
+     "id": 9510
+    },
+    {
+     "name": "Martin Moormann",
+     "num": 5,
+     "pos": 4,
+     "field": "2:2",
+     "id": 21036704
+    },
+    {
+     "name": "Emmanuel Longelo",
+     "num": 45,
+     "pos": 5,
+     "field": "2:1",
+     "id": 4969690
+    },
+    {
+     "name": "Oscar Priestman",
+     "num": 12,
+     "pos": 6,
+     "field": "3:2",
+     "id": 37562138
+    },
+    {
+     "name": "Lukas Fadinger",
+     "num": 8,
+     "pos": 7,
+     "field": "3:1",
+     "id": 2823438
+    },
+    {
+     "name": "Tom Sparrow",
+     "num": 7,
+     "pos": 8,
+     "field": "4:3",
+     "id": 28912717
+    },
+    {
+     "name": "Alex Lowry",
+     "num": 11,
+     "pos": 9,
+     "field": "4:2",
+     "id": 37260641
+    },
+    {
+     "name": "Regan Charles-Cook",
+     "num": 17,
+     "pos": 10,
+     "field": "4:1",
+     "id": 6234
+    },
+    {
+     "name": "Callum Hendry",
+     "num": 14,
+     "pos": 11,
+     "field": "5:1",
+     "id": 1481494
+    }
+   ],
+   "bench": [
+    {
+     "name": "Jamie Knight-Lebel",
+     "num": 4,
+     "pos": null,
+     "field": null,
+     "id": 37609158
+    },
+    {
+     "name": "Jordan McGhee",
+     "num": 6,
+     "pos": null,
+     "field": null,
+     "id": 172695
+    },
+    {
+     "name": "Jardell Kanga",
+     "num": 13,
+     "pos": null,
+     "field": null,
+     "id": 37565377
+    },
+    {
+     "name": "Eythor Bjørgolfsson",
+     "num": 15,
+     "pos": null,
+     "field": null,
+     "id": 37574652
+    },
+    {
+     "name": "Tawanda Jethro Maswanhise",
+     "num": 18,
+     "pos": null,
+     "field": null,
+     "id": 33991811
+    },
+    {
+     "name": "Mikey Booth",
+     "num": 27,
+     "pos": null,
+     "field": null,
+     "id": 37706498
+    },
+    {
+     "name": "Seb Palmer-Houlden",
+     "num": 47,
+     "pos": null,
+     "field": null,
+     "id": 37550449
+    },
+    {
+     "name": "Dylan Levitt",
+     "num": 63,
+     "pos": null,
+     "field": null,
+     "id": 7742181
+    },
+    {
+     "name": "Tobi Oluwayemi",
+     "num": 91,
+     "pos": null,
+     "field": null,
+     "id": 37459066
+    }
+   ],
+   "formation": "4-2-3-1"
   }
  },
- "lineups_confirmed": false,
+ "lineups_confirmed": true,
  "next_fixtures": [
   {
    "id": 19722709,
