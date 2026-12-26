@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-20T16:15:02+00:00",
+ "updated": "2026-12-26T20:59:45+00:00",
  "season": "2026/27",
  "team_id": 53,
  "record": {
-  "p": 28,
+  "p": 29,
   "w": 19,
-  "d": 1,
+  "d": 2,
   "l": 8,
-  "gf": 63,
-  "ga": 38
+  "gf": 64,
+  "ga": 39
  },
  "fixtures": [
   {
@@ -896,12 +896,18 @@
    "ha": "H",
    "opp": "Motherwell",
    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "state": "NS",
-   "finished": false,
+   "state": "FT",
+   "finished": true,
    "void": false,
-   "score": null,
-   "half_time": null,
-   "result": null,
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "half_time": {
+    "home": 0,
+    "away": 0
+   },
+   "result": "D",
    "tv": []
   },
   {
