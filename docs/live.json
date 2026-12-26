@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:13:00.496976+00:00",
+ "updated_at": "2026-12-26T16:14:00.531055+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 56,
+ "minute": 57,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -323,7 +323,20 @@
   "home": 0,
   "away": 0
  },
- "events": [],
+ "events": [
+  {
+   "id": 159058166,
+   "minute": 57,
+   "extra": null,
+   "type": "Goal",
+   "side": "home",
+   "team": "Celtic",
+   "player": "Hyun-jun Yang",
+   "related": null,
+   "result": "1-0",
+   "info": "Right foot shot"
+  }
+ ],
  "stats": {
   "Corners": {
    "home": 4,
@@ -334,27 +347,27 @@
    "away": 4
   },
   "Shots Total": {
-   "home": 10,
+   "home": 12,
    "away": 7
   },
   "Attacks": {
-   "home": 106,
-   "away": 42
+   "home": 109,
+   "away": 44
   },
   "Dangerous Attacks": {
-   "home": 81,
-   "away": 15
+   "home": 84,
+   "away": 16
   },
   "Ball Possession %": {
-   "home": 67,
-   "away": 33
+   "home": 68,
+   "away": 32
   },
   "Ball Safe": {
    "home": 30,
    "away": 40
   },
   "Shots Insidebox": {
-   "home": 5,
+   "home": 7,
    "away": 5
   },
   "Shots Outsidebox": {
@@ -363,6 +376,10 @@
   },
   "Offsides": {
    "home": 3,
+   "away": 0
+  },
+  "Goals": {
+   "home": 1,
    "away": 0
   },
   "Goal Kicks": {
@@ -383,7 +400,7 @@
   },
   "Saves": {
    "home": 1,
-   "away": 2
+   "away": 3
   },
   "Shots Blocked": {
    "home": 0,
@@ -394,7 +411,7 @@
    "away": 7
   },
   "Long Passes": {
-   "home": 16,
+   "home": 17,
    "away": 31
   },
   "Tackles": {
@@ -402,11 +419,11 @@
    "away": 14
   },
   "Passes": {
-   "home": 468,
+   "home": 476,
    "away": 226
   },
   "Successful Passes": {
-   "home": 425,
+   "home": 432,
    "away": 185
   },
   "Successful Passes Percentage": {
@@ -414,11 +431,11 @@
    "away": 82
   },
   "Shots On Target": {
-   "home": 2,
+   "home": 4,
    "away": 1
   },
   "Total Crosses": {
-   "home": 22,
+   "home": 23,
    "away": 8
   },
   "Accurate Crosses": {
@@ -443,14 +460,14 @@
   },
   "Key Passes": {
    "home": 8,
-   "away": 6
+   "away": 7
   },
   "Big Chances Created": {
-   "home": 1,
+   "home": 2,
    "away": 1
   },
   "Big Chances Missed": {
-   "home": 1,
+   "home": 2,
    "away": 1
   },
   "Successful Dribbles Percentage": {
@@ -458,11 +475,11 @@
    "away": 40
   },
   "Successful Long Passes": {
-   "home": 5,
+   "home": 6,
    "away": 16
   },
   "Successful Long Passes Percentage": {
-   "home": 31,
+   "home": 35,
    "away": 52
   },
   "Tackles Won": {
@@ -1059,7 +1076,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.06,
+   "rating": 7.08,
    "pass": 68,
    "min": 54,
    "pass_pct": 97,
@@ -1075,7 +1092,7 @@
   "163711": {
    "min": 54,
    "pass": 33,
-   "rating": 6.59,
+   "rating": 6.6,
    "pass_pct": 85,
    "duels_t": 11,
    "touches": 58,
@@ -1120,7 +1137,7 @@
    "min": 54,
    "duels_t": 6,
    "pass_pct": 84,
-   "rating": 6.73,
+   "rating": 6.71,
    "duels": 3,
    "tkl": 1,
    "side": "home",
@@ -1129,7 +1146,7 @@
   "1712": {
    "pass": 71,
    "touches": 79,
-   "rating": 7.51,
+   "rating": 7.49,
    "duels": 5,
    "duels_t": 5,
    "tkl": 4,
@@ -1142,7 +1159,7 @@
    "min": 54,
    "pass": 41,
    "touches": 48,
-   "rating": 7.15,
+   "rating": 7.16,
    "int": 1,
    "sh": 1,
    "pass_pct": 93,
@@ -1180,7 +1197,7 @@
    "name": "Joël van den Berg"
   },
   "173129": {
-   "rating": 7.01,
+   "rating": 7.08,
    "min": 54,
    "pass_pct": 91,
    "pass": 58,
@@ -1192,7 +1209,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.18,
+   "rating": 7.19,
    "pass": 60,
    "min": 54,
    "pass_pct": 95,
@@ -1246,7 +1263,7 @@
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 7.06,
+   "rating": 7.12,
    "min": 54,
    "duels_t": 7,
    "pass": 9,
@@ -1262,7 +1279,7 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 7.07,
+   "rating": 7.1,
    "min": 54,
    "touches": 34,
    "pass_pct": 92,
@@ -1332,7 +1349,7 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.13,
+   "rating": 6.14,
    "min": 54,
    "pass_pct": 67,
    "fouls": 1,
@@ -1345,7 +1362,7 @@
    "name": "Regan Charles-Cook"
   },
   "4969690": {
-   "rating": 6.84,
+   "rating": 6.82,
    "pass": 20,
    "clr": 5,
    "pass_pct": 80,
@@ -1554,7 +1571,21 @@
    "t": "Tom Sparrow takes a shot with his head, but it misses the target.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 56,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 58,
+   "x": null,
+   "t": "Goal! The score is now 1-0.",
+   "goal": false,
+   "key": true
   }
  ],
- "rate_remaining": 2412
+ "rate_remaining": 2409
 }
