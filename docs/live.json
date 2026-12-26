@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:51:00.528554+00:00",
+ "updated_at": "2026-12-26T16:52:00.514411+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 94,
+ "minute": 95,
  "minute_estimated": false,
  "added_time": 5,
  "score": {
@@ -443,6 +443,30 @@
    "related": null,
    "result": "0-1",
    "info": "Right foot shot"
+  },
+  {
+   "id": 159059846,
+   "minute": 90,
+   "extra": 4,
+   "type": "Goal",
+   "side": "home",
+   "team": "Celtic",
+   "player": "Colby Donovan",
+   "related": "Oliver Sørensen",
+   "result": "1-1",
+   "info": "Right foot shot"
+  },
+  {
+   "id": 159059847,
+   "minute": 90,
+   "extra": 5,
+   "type": "Yellowcard",
+   "side": "away",
+   "team": "Motherwell",
+   "player": "Alex Paulsen",
+   "related": null,
+   "result": null,
+   "info": "Unsportsmanlike conduct"
   }
  ],
  "stats": {
@@ -455,7 +479,7 @@
    "away": 5
   },
   "Shots Total": {
-   "home": 19,
+   "home": 20,
    "away": 9
   },
   "Attacks": {
@@ -475,7 +499,7 @@
    "away": 55
   },
   "Shots Insidebox": {
-   "home": 13,
+   "home": 14,
    "away": 7
   },
   "Shots Outsidebox": {
@@ -535,19 +559,23 @@
    "away": 26
   },
   "Passes": {
-   "home": 681,
+   "home": 682,
    "away": 346
   },
   "Successful Passes": {
-   "home": 611,
+   "home": 612,
    "away": 271
   },
   "Successful Passes Percentage": {
    "home": 90,
    "away": 78
   },
+  "Yellowcards": {
+   "home": 0,
+   "away": 1
+  },
   "Shots On Target": {
-   "home": 5,
+   "home": 6,
    "away": 2
   },
   "Injuries": {
@@ -583,7 +611,7 @@
    "away": 8
   },
   "Big Chances Created": {
-   "home": 4,
+   "home": 5,
    "away": 1
   },
   "Big Chances Missed": {
@@ -1196,7 +1224,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.37,
+   "rating": 7.41,
    "pass": 119,
    "min": 94,
    "pass_pct": 92,
@@ -1228,7 +1256,7 @@
    "name": "Jota"
   },
   "37709508": {
-   "rating": 6.78,
+   "rating": 6.73,
    "min": 94,
    "touches": 18,
    "pass": 7,
@@ -1247,7 +1275,7 @@
    "tkl": 3,
    "duels_t": 17,
    "touches": 64,
-   "rating": 7.49,
+   "rating": 7.58,
    "pass": 43,
    "pass_pct": 81,
    "kp": 2,
@@ -1272,7 +1300,7 @@
   },
   "23698076": {
    "min": 23,
-   "rating": 6.39,
+   "rating": 6.4,
    "touches": 3,
    "pass_pct": 67,
    "pass": 3,
@@ -1282,7 +1310,7 @@
   "1712": {
    "pass": 110,
    "touches": 123,
-   "rating": 7.5,
+   "rating": 7.48,
    "duels": 8,
    "duels_t": 10,
    "tkl": 5,
@@ -1296,7 +1324,7 @@
    "min": 94,
    "pass": 63,
    "touches": 80,
-   "rating": 7.54,
+   "rating": 7.67,
    "int": 1,
    "sh": 2,
    "pass_pct": 89,
@@ -1328,7 +1356,7 @@
    "sh": 2,
    "duels_t": 3,
    "pass_pct": 71,
-   "rating": 6.3,
+   "rating": 6.31,
    "touches": 14,
    "sot": 1,
    "clr": 2,
@@ -1357,7 +1385,7 @@
    "min": 30,
    "touches": 23,
    "pass_pct": 100,
-   "rating": 6.33,
+   "rating": 6.35,
    "pass": 15,
    "duels": 1,
    "duels_t": 3,
@@ -1366,7 +1394,7 @@
   },
   "37732189": {
    "min": 23,
-   "rating": 6.45,
+   "rating": 6.2,
    "pass_pct": 86,
    "duels_t": 5,
    "touches": 17,
@@ -1391,7 +1419,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.01,
+   "rating": 7.02,
    "pass": 87,
    "min": 94,
    "pass_pct": 92,
@@ -1407,7 +1435,7 @@
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 7.44,
+   "rating": 7.51,
    "pass": 42,
    "min": 94,
    "pass_pct": 60,
@@ -1434,7 +1462,7 @@
   },
   "21036704": {
    "min": 94,
-   "rating": 6.71,
+   "rating": 6.75,
    "clr": 13,
    "pass_pct": 82,
    "int": 1,
@@ -1457,7 +1485,7 @@
    "name": "Jordan McGhee"
   },
   "28912717": {
-   "rating": 7.25,
+   "rating": 7.35,
    "min": 94,
    "duels_t": 15,
    "pass": 19,
@@ -1504,7 +1532,7 @@
    "name": "Alex Lowry"
   },
   "37562138": {
-   "rating": 6.72,
+   "rating": 6.71,
    "min": 94,
    "tkl": 4,
    "duels_t": 6,
@@ -1533,7 +1561,7 @@
    "name": "Callum Hendry"
   },
   "9510": {
-   "rating": 6.78,
+   "rating": 6.83,
    "min": 94,
    "pass": 48,
    "touches": 60,
@@ -1594,7 +1622,7 @@
    "pass": 11,
    "duels_t": 7,
    "touches": 15,
-   "rating": 6.48,
+   "rating": 6.49,
    "duels": 4,
    "tkl": 1,
    "pass_pct": 18,
@@ -2044,7 +2072,21 @@
    "t": "Liam Scales takes a shot with his head but misses.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 90,
+   "x": 4,
+   "t": "Goal! Colby Donovan scores, making it 1-1.",
+   "goal": true,
+   "key": true
+  },
+  {
+   "m": 90,
+   "x": 5,
+   "t": "Yellow card issued to Alex Paulsen.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2478
+ "rate_remaining": 2475
 }
