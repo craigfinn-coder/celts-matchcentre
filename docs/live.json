@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:35:00.532747+00:00",
+ "updated_at": "2026-12-26T16:37:30.493184+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 78,
+ "minute": 81,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -447,11 +447,11 @@
    "away": 8
   },
   "Attacks": {
-   "home": 128,
+   "home": 137,
    "away": 59
   },
   "Dangerous Attacks": {
-   "home": 108,
+   "home": 117,
    "away": 19
   },
   "Ball Possession %": {
@@ -504,23 +504,23 @@
   },
   "Throwins": {
    "home": 17,
-   "away": 7
+   "away": 8
   },
   "Long Passes": {
    "home": 17,
-   "away": 40
+   "away": 42
   },
   "Tackles": {
    "home": 13,
-   "away": 19
+   "away": 20
   },
   "Passes": {
-   "home": 580,
-   "away": 302
+   "home": 603,
+   "away": 309
   },
   "Successful Passes": {
-   "home": 528,
-   "away": 249
+   "home": 550,
+   "away": 254
   },
   "Successful Passes Percentage": {
    "home": 91,
@@ -535,7 +535,7 @@
    "away": 1
   },
   "Total Crosses": {
-   "home": 31,
+   "home": 32,
    "away": 9
   },
   "Accurate Crosses": {
@@ -544,18 +544,18 @@
   },
   "Interceptions": {
    "home": 4,
-   "away": 5
+   "away": 6
   },
   "Duels Won": {
-   "home": 42,
-   "away": 39
+   "home": 44,
+   "away": 42
   },
   "Dribble Attempts": {
-   "home": 18,
+   "home": 20,
    "away": 11
   },
   "Successful Dribbles": {
-   "home": 8,
+   "home": 10,
    "away": 4
   },
   "Key Passes": {
@@ -571,16 +571,16 @@
    "away": 1
   },
   "Successful Dribbles Percentage": {
-   "home": 44,
+   "home": 50,
    "away": 36
   },
   "Successful Long Passes": {
    "home": 6,
-   "away": 21
+   "away": 22
   },
   "Successful Long Passes Percentage": {
    "home": 35,
-   "away": 53
+   "away": 52
   },
   "Tackles Won": {
    "home": 8,
@@ -628,20 +628,6 @@
  "standings": [
   {
    "pos": 1,
-   "team": "Celtic",
-   "team_id": 53,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 46,
-   "p": 18,
-   "w": 14,
-   "d": 1,
-   "l": 3,
-   "gf": 44,
-   "ga": 16,
-   "gd": 28
-  },
-  {
-   "pos": 2,
    "team": "Rangers",
    "team_id": 62,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
@@ -653,6 +639,20 @@
    "gf": 37,
    "ga": 15,
    "gd": 22
+  },
+  {
+   "pos": 2,
+   "team": "Celtic",
+   "team_id": 53,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "pts": 44,
+   "p": 18,
+   "w": 14,
+   "d": 1,
+   "l": 3,
+   "gf": 44,
+   "ga": 16,
+   "gd": 28
   },
   {
    "pos": 3,
@@ -712,10 +712,24 @@
   },
   {
    "pos": 7,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 21,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
+  },
+  {
+   "pos": 8,
    "team": "St. Johnstone",
    "team_id": 734,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/734.png",
-   "pts": 22,
+   "pts": 21,
    "p": 18,
    "w": 5,
    "d": 6,
@@ -725,7 +739,21 @@
    "gd": -6
   },
   {
-   "pos": 8,
+   "pos": 9,
+   "team": "Aberdeen",
+   "team_id": 273,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
+   "pts": 21,
+   "p": 19,
+   "w": 5,
+   "d": 3,
+   "l": 11,
+   "gf": 22,
+   "ga": 32,
+   "gd": -10
+  },
+  {
+   "pos": 10,
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
@@ -737,34 +765,6 @@
    "gf": 22,
    "ga": 38,
    "gd": -16
-  },
-  {
-   "pos": 9,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 20,
-   "p": 19,
-   "w": 5,
-   "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
-  },
-  {
-   "pos": 10,
-   "team": "Aberdeen",
-   "team_id": 273,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/17/273.png",
-   "pts": 19,
-   "p": 19,
-   "w": 5,
-   "d": 3,
-   "l": 11,
-   "gf": 22,
-   "ga": 32,
-   "gd": -10
   },
   {
    "pos": 11,
@@ -1176,13 +1176,13 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.36,
-   "pass": 94,
-   "min": 74,
+   "rating": 7.38,
+   "pass": 98,
+   "min": 79,
    "pass_pct": 96,
    "int": 2,
    "duels_t": 9,
-   "touches": 103,
+   "touches": 108,
    "fouls": 1,
    "clr": 4,
    "duels": 6,
@@ -1193,42 +1193,43 @@
   "163711": {
    "min": 64,
    "pass": 38,
-   "rating": 6.95,
+   "rating": 6.81,
    "pass_pct": 87,
    "duels_t": 13,
    "touches": 67,
    "duels": 5,
    "clr": 1,
-   "kp": 3,
+   "kp": 2,
    "sh": 2,
    "bcc": 1,
    "side": "home",
    "name": "Jota"
   },
   "37709508": {
-   "rating": 6.88,
-   "min": 74,
-   "touches": 11,
-   "pass": 2,
+   "rating": 6.83,
+   "min": 79,
+   "touches": 13,
+   "pass": 4,
    "pass_pct": 50,
    "sot": 2,
-   "sh": 5,
-   "duels": 2,
-   "duels_t": 3,
+   "sh": 4,
+   "duels": 3,
+   "duels_t": 4,
+   "fouls": 1,
    "side": "home",
    "name": "Camilo Durán"
   },
   "37563550": {
-   "min": 74,
-   "duels": 5,
+   "min": 79,
+   "duels": 6,
    "tkl": 2,
-   "duels_t": 13,
-   "touches": 49,
-   "rating": 7.03,
-   "pass": 34,
-   "pass_pct": 88,
+   "duels_t": 14,
+   "touches": 53,
+   "rating": 7.22,
+   "pass": 37,
+   "pass_pct": 86,
    "kp": 2,
-   "sh": 4,
+   "sh": 5,
    "fouls": 2,
    "sot": 1,
    "side": "home",
@@ -1247,51 +1248,52 @@
    "name": "Luke McCowan"
   },
   "23698076": {
-   "min": 3,
+   "min": 8,
+   "rating": 6.5,
    "side": "home",
    "name": "Oliver Sørensen"
   },
   "1712": {
-   "pass": 94,
-   "touches": 105,
-   "rating": 7.68,
-   "duels": 6,
-   "duels_t": 7,
-   "tkl": 4,
+   "pass": 97,
+   "touches": 109,
+   "rating": 7.75,
+   "duels": 7,
+   "duels_t": 8,
+   "tkl": 5,
    "pass_pct": 95,
-   "min": 74,
+   "min": 79,
    "clr": 1,
    "side": "home",
    "name": "Cameron Carter-Vickers"
   },
   "850": {
-   "min": 74,
-   "pass": 50,
-   "touches": 59,
-   "rating": 7.13,
+   "min": 79,
+   "pass": 53,
+   "touches": 66,
+   "rating": 7.23,
    "int": 1,
    "sh": 1,
-   "pass_pct": 90,
+   "pass_pct": 91,
    "clr": 1,
-   "duels_t": 3,
+   "duels_t": 4,
    "tkl": 1,
-   "kp": 1,
+   "kp": 2,
    "duels": 2,
    "side": "home",
    "name": "Alex Oxlade-Chamberlain"
   },
   "1008": {
-   "rating": 6.73,
-   "pass": 22,
-   "min": 74,
-   "pass_pct": 95,
+   "rating": 6.75,
+   "pass": 23,
+   "min": 79,
+   "pass_pct": 96,
    "saves": 1,
-   "touches": 25,
+   "touches": 26,
    "side": "home",
    "name": "Sam Johnstone"
   },
   "37723147": {
-   "min": 10,
+   "min": 15,
    "pass": 3,
    "sh": 1,
    "pass_pct": 100,
@@ -1317,21 +1319,27 @@
    "name": "Joël van den Berg"
   },
   "172104": {
-   "min": 10,
-   "touches": 5,
+   "min": 15,
+   "touches": 10,
    "pass_pct": 100,
-   "rating": 6.49,
-   "pass": 4,
+   "rating": 6.53,
+   "pass": 8,
    "side": "home",
    "name": "James Forrest"
   },
   "37732189": {
-   "min": 3,
+   "min": 8,
+   "rating": 6.59,
+   "pass_pct": 75,
+   "duels_t": 1,
+   "touches": 5,
+   "pass": 4,
+   "duels": 1,
    "side": "home",
    "name": "Colby Donovan"
   },
   "173129": {
-   "rating": 7.23,
+   "rating": 7.18,
    "min": 71,
    "pass_pct": 92,
    "pass": 73,
@@ -1344,11 +1352,11 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.32,
-   "pass": 75,
-   "min": 74,
+   "rating": 7.26,
+   "pass": 77,
+   "min": 79,
    "pass_pct": 95,
-   "touches": 97,
+   "touches": 99,
    "clr": 1,
    "sh": 2,
    "int": 1,
@@ -1360,23 +1368,23 @@
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 7.27,
-   "pass": 33,
-   "min": 74,
-   "pass_pct": 67,
-   "touches": 44,
+   "rating": 7.25,
+   "pass": 36,
+   "min": 79,
+   "pass_pct": 64,
+   "touches": 47,
    "clr": 1,
    "saves": 4,
    "side": "away",
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.87,
-   "min": 74,
+   "rating": 6.84,
+   "min": 79,
    "pass": 35,
    "touches": 46,
    "clr": 3,
-   "duels_t": 6,
+   "duels_t": 7,
    "pass_pct": 91,
    "kp": 1,
    "int": 1,
@@ -1386,13 +1394,13 @@
    "name": "Jake Girdwood-Reich"
   },
   "21036704": {
-   "min": 74,
-   "rating": 6.63,
-   "clr": 10,
-   "pass_pct": 85,
+   "min": 79,
+   "rating": 6.6,
+   "clr": 11,
+   "pass_pct": 83,
    "int": 1,
-   "pass": 39,
-   "touches": 52,
+   "pass": 41,
+   "touches": 55,
    "duels_t": 1,
    "side": "away",
    "name": "Martin Moormann"
@@ -1403,9 +1411,9 @@
    "name": "Jordan McGhee"
   },
   "28912717": {
-   "rating": 7.27,
-   "min": 74,
-   "duels_t": 11,
+   "rating": 7.22,
+   "min": 79,
+   "duels_t": 12,
    "pass": 15,
    "duels": 7,
    "pass_pct": 87,
@@ -1420,15 +1428,15 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 7.22,
-   "min": 74,
-   "touches": 46,
+   "rating": 7.29,
+   "min": 79,
+   "touches": 48,
    "pass_pct": 94,
-   "tkl": 3,
+   "tkl": 4,
    "pass": 34,
-   "duels_t": 6,
-   "duels": 4,
-   "clr": 6,
+   "duels_t": 7,
+   "duels": 5,
+   "clr": 7,
    "kp": 1,
    "int": 2,
    "side": "away",
@@ -1451,7 +1459,7 @@
   },
   "37562138": {
    "rating": 6.74,
-   "min": 74,
+   "min": 79,
    "tkl": 4,
    "duels_t": 6,
    "duels": 5,
@@ -1463,7 +1471,7 @@
    "name": "Oscar Priestman"
   },
   "1481494": {
-   "rating": 6.28,
+   "rating": 6.24,
    "min": 59,
    "pass_pct": 67,
    "pass": 6,
@@ -1480,9 +1488,9 @@
   },
   "9510": {
    "rating": 6.6,
-   "min": 74,
-   "pass": 44,
-   "touches": 52,
+   "min": 79,
+   "pass": 45,
+   "touches": 53,
    "pass_pct": 98,
    "clr": 7,
    "duels": 1,
@@ -1491,8 +1499,8 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.13,
-   "min": 74,
+   "rating": 6.11,
+   "min": 76,
    "pass_pct": 69,
    "fouls": 1,
    "duels_t": 11,
@@ -1506,10 +1514,11 @@
    "name": "Regan Charles-Cook"
   },
   "33991811": {
-   "min": 10,
-   "rating": 6.48,
-   "duels_t": 1,
+   "min": 15,
+   "rating": 6.5,
+   "duels_t": 2,
    "touches": 2,
+   "kp": 1,
    "side": "away",
    "name": "Tawanda Jethro Maswanhise"
   },
@@ -1520,19 +1529,19 @@
    "pass_pct": 83,
    "duels_t": 11,
    "duels": 6,
-   "min": 74,
-   "touches": 43,
+   "min": 76,
+   "touches": 44,
    "kp": 2,
    "sh": 1,
    "side": "away",
    "name": "Emmanuel Longelo"
   },
   "37550449": {
-   "min": 15,
+   "min": 20,
    "pass": 6,
-   "duels_t": 4,
-   "touches": 8,
-   "rating": 6.55,
+   "duels_t": 5,
+   "touches": 9,
+   "rating": 6.45,
    "duels": 2,
    "tkl": 1,
    "pass_pct": 17,
@@ -1729,6 +1738,48 @@
    "key": false
   },
   {
+   "m": 52,
+   "x": null,
+   "t": "Yang Hyun-Jun takes a right-footed shot but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 52,
+   "x": null,
+   "t": "Camilo Duran takes a left-footed shot but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 55,
+   "x": null,
+   "t": "Tom Sparrow takes a shot with his head, but it misses the target.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Goal! Yang Hyun-Jun scores, making it 1-0.",
+   "goal": true,
+   "key": true
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Camilo Duran takes a left-footed shot, but it's saved.",
+   "goal": false,
+   "key": false
+  },
+  {
    "m": 57,
    "x": null,
    "t": "VAR decision: Goal disallowed for offside against Yang Hyun-Jun.",
@@ -1745,6 +1796,13 @@
   {
    "m": 57,
    "x": null,
+   "t": "Offside.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 57,
+   "x": null,
    "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
    "goal": true,
    "key": true
@@ -1757,12 +1815,124 @@
    "key": true
   },
   {
+   "m": 57,
+   "x": null,
+   "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
+   "goal": true,
+   "key": true
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
+   "goal": true,
+   "key": true
+  },
+  {
+   "m": 60,
+   "x": null,
+   "t": "Seb Palmer-Houlden replaces Callum Hendry.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 64,
+   "x": null,
+   "t": "James Forrest is on, and Joao Pedro Neves Filipe is off.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 64,
+   "x": null,
+   "t": "Sean McArdle is on, and Luke McCowan is off.",
+   "goal": false,
+   "key": true
+  },
+  {
+   "m": 64,
+   "x": null,
+   "t": "Tawanda Maswanhise is on, and Alex Lowry is off.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 68,
+   "x": null,
+   "t": "Kieran Tierney takes a left-footed shot, but it is blocked.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 68,
+   "x": null,
+   "t": "Yang Hyun-Jun takes a left-footed shot, but it is saved.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 69,
+   "x": null,
+   "t": "Sean Mcardle takes a shot with his head, but it misses the target.",
+   "goal": false,
+   "key": true
+  },
+  {
+   "m": 71,
+   "x": null,
+   "t": "Substitution: Oliver Sorensen comes on for Joel van den Berg.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 71,
+   "x": null,
+   "t": "Colby Donovan replaces Anthony Ralston.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 74,
+   "x": null,
+   "t": "Emmanuel Longelo takes a left-footed shot but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
    "m": 75,
+   "x": null,
+   "t": "Yang Hyun-Jun takes a shot with his head, but it misses the target.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 75,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 76,
+   "x": null,
+   "t": "Jordan McGhee is substituted for Emmanuel Longelo.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 76,
+   "x": null,
+   "t": "Dylan Levitt is on, and Regan Charles-Cook is off.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 77,
    "x": null,
    "t": "Corner awarded.",
    "goal": false,
    "key": false
   }
  ],
- "rate_remaining": 2346
+ "rate_remaining": 2338
 }
