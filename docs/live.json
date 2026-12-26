@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:42:00.473132+00:00",
+ "updated_at": "2026-12-26T15:45:00.497522+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_1ST_HALF",
  "state_name": "1st Half",
- "minute": 42,
+ "minute": 45,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -330,31 +330,31 @@
    "away": 3
   },
   "Shots Off Target": {
-   "home": 6,
+   "home": 7,
    "away": 2
   },
   "Shots Total": {
-   "home": 8,
+   "home": 9,
    "away": 5
   },
   "Attacks": {
-   "home": 76,
-   "away": 26
+   "home": 79,
+   "away": 27
   },
   "Dangerous Attacks": {
-   "home": 50,
+   "home": 55,
    "away": 13
   },
   "Ball Possession %": {
-   "home": 64,
-   "away": 36
+   "home": 66,
+   "away": 34
   },
   "Ball Safe": {
    "home": 10,
    "away": 13
   },
   "Shots Insidebox": {
-   "home": 3,
+   "home": 4,
    "away": 3
   },
   "Shots Outsidebox": {
@@ -386,11 +386,11 @@
    "away": 2
   },
   "Throwins": {
-   "home": 11,
+   "home": 12,
    "away": 6
   },
   "Long Passes": {
-   "home": 12,
+   "home": 13,
    "away": 24
   },
   "Tackles": {
@@ -398,23 +398,23 @@
    "away": 9
   },
   "Passes": {
-   "home": 318,
-   "away": 179
+   "home": 341,
+   "away": 182
   },
   "Successful Passes": {
-   "home": 292,
-   "away": 148
+   "home": 314,
+   "away": 150
   },
   "Successful Passes Percentage": {
    "home": 92,
-   "away": 83
+   "away": 82
   },
   "Shots On Target": {
    "home": 2,
    "away": 1
   },
   "Total Crosses": {
-   "home": 15,
+   "home": 17,
    "away": 4
   },
   "Accurate Crosses": {
@@ -427,7 +427,7 @@
   },
   "Duels Won": {
    "home": 23,
-   "away": 17
+   "away": 18
   },
   "Dribble Attempts": {
    "home": 11,
@@ -439,7 +439,7 @@
   },
   "Key Passes": {
    "home": 7,
-   "away": 4
+   "away": 5
   },
   "Big Chances Created": {
    "home": 1,
@@ -454,11 +454,11 @@
    "away": 50
   },
   "Successful Long Passes": {
-   "home": 3,
+   "home": 4,
    "away": 11
   },
   "Successful Long Passes Percentage": {
-   "home": 25,
+   "home": 31,
    "away": 46
   },
   "Tackles Won": {
@@ -594,7 +594,7 @@
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
-   "pts": 22,
+   "pts": 24,
    "p": 19,
    "w": 6,
    "d": 3,
@@ -622,7 +622,7 @@
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
-   "pts": 21,
+   "pts": 20,
    "p": 19,
    "w": 6,
    "d": 2,
@@ -1055,7 +1055,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 6.81,
+   "rating": 6.83,
    "pass": 45,
    "min": 41,
    "pass_pct": 98,
@@ -1099,7 +1099,7 @@
    "tkl": 2,
    "duels_t": 9,
    "touches": 25,
-   "rating": 6.78,
+   "rating": 6.8,
    "pass": 16,
    "pass_pct": 94,
    "kp": 1,
@@ -1123,7 +1123,7 @@
   "1712": {
    "pass": 52,
    "touches": 58,
-   "rating": 7.14,
+   "rating": 7.13,
    "duels": 4,
    "duels_t": 4,
    "tkl": 4,
@@ -1136,7 +1136,7 @@
    "min": 41,
    "pass": 28,
    "touches": 34,
-   "rating": 7.03,
+   "rating": 7.05,
    "int": 1,
    "sh": 1,
    "pass_pct": 89,
@@ -1174,7 +1174,7 @@
    "name": "Joël van den Berg"
   },
   "173129": {
-   "rating": 6.72,
+   "rating": 6.73,
    "min": 41,
    "pass_pct": 93,
    "pass": 41,
@@ -1313,7 +1313,7 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.09,
+   "rating": 6.1,
    "min": 41,
    "pass_pct": 50,
    "fouls": 1,
@@ -1498,7 +1498,14 @@
    "t": "Alex Lowry takes a left-footed shot, but it's blocked.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 44,
+   "x": null,
+   "t": "Yang Hyun-Jun takes a left-footed shot but misses.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2356
+ "rate_remaining": 2496
 }
