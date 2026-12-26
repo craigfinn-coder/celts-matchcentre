@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:24:00.512315+00:00",
+ "updated_at": "2026-12-26T15:26:30.504387+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_1ST_HALF",
  "state_name": "1st Half",
- "minute": 24,
+ "minute": 27,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -327,15 +327,15 @@
  "stats": {
   "Corners": {
    "home": 3,
-   "away": 2
+   "away": 3
   },
   "Shots Off Target": {
    "home": 1,
-   "away": 1
+   "away": 2
   },
   "Shots Total": {
    "home": 1,
-   "away": 2
+   "away": 4
   },
   "Attacks": {
    "home": 42,
@@ -346,8 +346,8 @@
    "away": 4
   },
   "Ball Possession %": {
-   "home": 70,
-   "away": 30
+   "home": 64,
+   "away": 36
   },
   "Ball Safe": {
    "home": 10,
@@ -355,7 +355,7 @@
   },
   "Shots Insidebox": {
    "home": 1,
-   "away": 1
+   "away": 3
   },
   "Shots Outsidebox": {
    "home": 0,
@@ -366,7 +366,7 @@
    "away": 0
   },
   "Goal Kicks": {
-   "home": 0,
+   "home": 2,
    "away": 1
   },
   "Free Kicks": {
@@ -381,29 +381,33 @@
    "home": 1,
    "away": 0
   },
+  "Shots Blocked": {
+   "home": 0,
+   "away": 1
+  },
   "Throwins": {
    "home": 6,
-   "away": 5
+   "away": 6
   },
   "Long Passes": {
-   "home": 7,
-   "away": 9
+   "home": 8,
+   "away": 11
   },
   "Tackles": {
    "home": 5,
    "away": 4
   },
   "Passes": {
-   "home": 177,
-   "away": 76
+   "home": 184,
+   "away": 101
   },
   "Successful Passes": {
-   "home": 166,
-   "away": 63
+   "home": 172,
+   "away": 86
   },
   "Successful Passes Percentage": {
-   "home": 94,
-   "away": 83
+   "home": 93,
+   "away": 85
   },
   "Shots On Target": {
    "home": 0,
@@ -411,11 +415,11 @@
   },
   "Total Crosses": {
    "home": 9,
-   "away": 2
+   "away": 3
   },
   "Accurate Crosses": {
    "home": 0,
-   "away": 1
+   "away": 2
   },
   "Interceptions": {
    "home": 2,
@@ -423,7 +427,7 @@
   },
   "Duels Won": {
    "home": 13,
-   "away": 6
+   "away": 7
   },
   "Dribble Attempts": {
    "home": 6,
@@ -435,7 +439,7 @@
   },
   "Key Passes": {
    "home": 1,
-   "away": 1
+   "away": 2
   },
   "Successful Dribbles Percentage": {
    "home": 50,
@@ -443,11 +447,11 @@
   },
   "Successful Long Passes": {
    "home": 2,
-   "away": 4
+   "away": 5
   },
   "Successful Long Passes Percentage": {
-   "home": 29,
-   "away": 44
+   "home": 25,
+   "away": 45
   },
   "Tackles Won": {
    "home": 1,
@@ -1043,35 +1047,34 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 6.64,
-   "pass": 30,
-   "min": 21,
+   "rating": 6.66,
+   "pass": 31,
+   "min": 25,
    "pass_pct": 97,
    "int": 1,
-   "duels_t": 3,
-   "touches": 32,
+   "duels_t": 4,
+   "touches": 34,
    "fouls": 1,
-   "duels": 2,
    "clr": 1,
+   "duels": 3,
    "side": "home",
    "name": "Liam Scales"
   },
   "163711": {
-   "min": 21,
+   "min": 25,
    "pass": 14,
-   "rating": 6.46,
+   "rating": 6.41,
    "pass_pct": 93,
    "duels_t": 5,
    "touches": 24,
    "duels": 2,
-   "int": 1,
    "clr": 1,
    "side": "home",
    "name": "Jota"
   },
   "37709508": {
    "rating": 6.5,
-   "min": 21,
+   "min": 25,
    "touches": 2,
    "pass": 1,
    "pass_pct": 100,
@@ -1079,7 +1082,7 @@
    "name": "Camilo Durán"
   },
   "37563550": {
-   "min": 21,
+   "min": 25,
    "duels": 4,
    "tkl": 2,
    "duels_t": 5,
@@ -1093,7 +1096,7 @@
   "1548366": {
    "pass": 14,
    "touches": 19,
-   "min": 21,
+   "min": 25,
    "duels_t": 2,
    "pass_pct": 100,
    "rating": 6.61,
@@ -1109,14 +1112,14 @@
    "duels_t": 3,
    "tkl": 3,
    "pass_pct": 90,
-   "min": 21,
+   "min": 25,
    "side": "home",
    "name": "Cameron Carter-Vickers"
   },
   "850": {
-   "min": 21,
+   "min": 25,
    "pass": 17,
-   "touches": 20,
+   "touches": 21,
    "rating": 6.7,
    "int": 1,
    "sh": 1,
@@ -1126,17 +1129,17 @@
    "name": "Alex Oxlade-Chamberlain"
   },
   "1008": {
-   "rating": 6.68,
-   "pass": 3,
-   "min": 21,
+   "rating": 6.69,
+   "pass": 4,
+   "min": 25,
    "pass_pct": 100,
    "saves": 1,
-   "touches": 5,
+   "touches": 6,
    "side": "home",
    "name": "Sam Johnstone"
   },
   "37709264": {
-   "min": 21,
+   "min": 25,
    "pass": 12,
    "pass_pct": 83,
    "rating": 6.46,
@@ -1146,60 +1149,60 @@
   },
   "173129": {
    "rating": 6.58,
-   "min": 21,
+   "min": 25,
    "pass_pct": 95,
    "pass": 21,
    "kp": 1,
-   "touches": 25,
-   "clr": 1,
+   "touches": 26,
    "side": "home",
    "name": "Anthony Ralston"
   },
   "172960": {
    "rating": 6.52,
-   "pass": 26,
-   "min": 21,
-   "pass_pct": 96,
-   "touches": 31,
+   "pass": 27,
+   "min": 25,
+   "pass_pct": 93,
+   "touches": 33,
+   "clr": 1,
    "side": "home",
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 6.8,
-   "pass": 10,
-   "min": 21,
-   "pass_pct": 70,
-   "touches": 15,
+   "rating": 6.88,
+   "pass": 12,
+   "min": 25,
+   "pass_pct": 75,
+   "touches": 18,
    "clr": 1,
    "side": "away",
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.52,
-   "min": 21,
-   "pass": 5,
-   "touches": 7,
+   "rating": 6.51,
+   "min": 25,
+   "pass": 7,
+   "touches": 10,
    "clr": 1,
    "duels_t": 1,
-   "pass_pct": 80,
+   "pass_pct": 86,
    "kp": 1,
    "side": "away",
    "name": "Jake Girdwood-Reich"
   },
   "21036704": {
-   "min": 21,
-   "rating": 6.54,
+   "min": 25,
+   "rating": 6.56,
    "clr": 3,
-   "pass_pct": 71,
-   "touches": 12,
+   "pass_pct": 83,
    "int": 1,
-   "pass": 7,
+   "pass": 12,
+   "touches": 17,
    "side": "away",
    "name": "Martin Moormann"
   },
   "28912717": {
    "rating": 6.56,
-   "min": 21,
+   "min": 25,
    "duels_t": 2,
    "pass": 3,
    "duels": 1,
@@ -1211,12 +1214,12 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 6.66,
-   "min": 21,
-   "touches": 10,
+   "rating": 6.67,
+   "min": 25,
+   "touches": 13,
    "pass_pct": 100,
    "tkl": 1,
-   "pass": 7,
+   "pass": 10,
    "duels_t": 1,
    "duels": 1,
    "clr": 1,
@@ -1224,71 +1227,72 @@
    "name": "Lukas Fadinger"
   },
   "37260641": {
-   "min": 21,
-   "touches": 10,
-   "rating": 6.61,
+   "min": 25,
+   "touches": 14,
+   "rating": 6.71,
    "duels_t": 3,
-   "pass_pct": 80,
+   "pass_pct": 86,
    "sot": 1,
-   "pass": 5,
    "duels": 1,
    "sh": 1,
+   "kp": 1,
+   "pass": 7,
    "side": "away",
    "name": "Alex Lowry"
   },
   "37562138": {
-   "rating": 6.73,
-   "min": 21,
+   "rating": 6.63,
+   "min": 25,
    "tkl": 2,
    "duels_t": 3,
-   "duels": 3,
-   "pass": 9,
-   "touches": 12,
-   "pass_pct": 78,
+   "duels": 2,
+   "pass": 11,
+   "touches": 13,
+   "pass_pct": 82,
    "side": "away",
    "name": "Oscar Priestman"
   },
   "1481494": {
    "rating": 6.34,
-   "min": 21,
+   "min": 25,
    "pass_pct": 100,
-   "pass": 1,
-   "duels_t": 2,
-   "touches": 6,
+   "pass": 2,
+   "duels_t": 3,
+   "touches": 7,
    "side": "away",
    "name": "Callum Hendry"
   },
   "9510": {
-   "rating": 6.47,
-   "min": 21,
-   "pass": 14,
-   "touches": 15,
-   "pass_pct": 100,
+   "rating": 6.44,
+   "min": 25,
+   "pass": 18,
+   "touches": 19,
+   "pass_pct": 94,
    "clr": 1,
    "side": "away",
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.23,
-   "min": 21,
+   "rating": 6.32,
+   "min": 25,
    "pass_pct": 33,
    "fouls": 1,
    "duels_t": 3,
    "pass": 3,
-   "touches": 5,
+   "touches": 6,
    "sh": 1,
    "side": "away",
    "name": "Regan Charles-Cook"
   },
   "4969690": {
-   "rating": 6.44,
-   "pass": 7,
+   "rating": 6.49,
+   "pass": 10,
    "clr": 2,
-   "pass_pct": 86,
+   "pass_pct": 80,
    "duels_t": 3,
    "duels": 1,
-   "min": 21,
-   "touches": 13,
+   "min": 25,
+   "touches": 18,
    "side": "away",
    "name": "Emmanuel Longelo"
   }
@@ -1370,7 +1374,28 @@
    "t": "Corner awarded.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 24,
+   "x": null,
+   "t": "Regan Charles-Cook takes a right-footed shot but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 26,
+   "x": null,
+   "t": "Alex Lowry takes a left-footed shot, but it is blocked.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 26,
+   "x": null,
+   "t": "Corner awarded.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2410
+ "rate_remaining": 2402
 }
