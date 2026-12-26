@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:33:30.493629+00:00",
+ "updated_at": "2026-12-26T16:35:00.532747+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,11 +312,11 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 77,
+ "minute": 78,
  "minute_estimated": false,
  "added_time": null,
  "score": {
-  "home": 1,
+  "home": 0,
   "away": 0
  },
  "half_time": {
@@ -422,7 +422,7 @@
   },
   {
    "id": 159059034,
-   "minute": 77,
+   "minute": 76,
    "extra": null,
    "type": "Substitution",
    "side": "away",
@@ -448,7 +448,7 @@
   },
   "Attacks": {
    "home": 128,
-   "away": 58
+   "away": 59
   },
   "Dangerous Attacks": {
    "home": 108,
@@ -476,7 +476,7 @@
   },
   "Goal Kicks": {
    "home": 6,
-   "away": 12
+   "away": 13
   },
   "Goal Attempts": {
    "home": 11,
@@ -484,10 +484,10 @@
   },
   "Free Kicks": {
    "home": 3,
-   "away": 5
+   "away": 6
   },
   "Fouls": {
-   "home": 5,
+   "home": 6,
    "away": 3
   },
   "Saves": {
@@ -508,23 +508,23 @@
   },
   "Long Passes": {
    "home": 17,
-   "away": 39
+   "away": 40
   },
   "Tackles": {
-   "home": 12,
+   "home": 13,
    "away": 19
   },
   "Passes": {
-   "home": 578,
-   "away": 299
+   "home": 580,
+   "away": 302
   },
   "Successful Passes": {
    "home": 528,
-   "away": 248
+   "away": 249
   },
   "Successful Passes Percentage": {
    "home": 91,
-   "away": 83
+   "away": 82
   },
   "Shots On Target": {
    "home": 4,
@@ -547,12 +547,12 @@
    "away": 5
   },
   "Duels Won": {
-   "home": 40,
+   "home": 42,
    "away": 39
   },
   "Dribble Attempts": {
    "home": 18,
-   "away": 10
+   "away": 11
   },
   "Successful Dribbles": {
    "home": 8,
@@ -572,7 +572,7 @@
   },
   "Successful Dribbles Percentage": {
    "home": 44,
-   "away": 40
+   "away": 36
   },
   "Successful Long Passes": {
    "home": 6,
@@ -580,10 +580,10 @@
   },
   "Successful Long Passes Percentage": {
    "home": 35,
-   "away": 54
+   "away": 53
   },
   "Tackles Won": {
-   "home": 7,
+   "home": 8,
    "away": 13
   }
  },
@@ -628,6 +628,20 @@
  "standings": [
   {
    "pos": 1,
+   "team": "Celtic",
+   "team_id": 53,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "pts": 46,
+   "p": 18,
+   "w": 14,
+   "d": 1,
+   "l": 3,
+   "gf": 44,
+   "ga": 16,
+   "gd": 28
+  },
+  {
+   "pos": 2,
    "team": "Rangers",
    "team_id": 62,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
@@ -639,20 +653,6 @@
    "gf": 37,
    "ga": 15,
    "gd": 22
-  },
-  {
-   "pos": 2,
-   "team": "Celtic",
-   "team_id": 53,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 44,
-   "p": 18,
-   "w": 14,
-   "d": 1,
-   "l": 3,
-   "gf": 44,
-   "ga": 16,
-   "gd": 28
   },
   {
    "pos": 3,
@@ -726,20 +726,6 @@
   },
   {
    "pos": 8,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 21,
-   "p": 19,
-   "w": 5,
-   "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
-  },
-  {
-   "pos": 9,
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
@@ -751,6 +737,20 @@
    "gf": 22,
    "ga": 38,
    "gd": -16
+  },
+  {
+   "pos": 9,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 20,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
   },
   {
    "pos": 10,
@@ -1224,7 +1224,7 @@
    "tkl": 2,
    "duels_t": 13,
    "touches": 49,
-   "rating": 7.02,
+   "rating": 7.03,
    "pass": 34,
    "pass_pct": 88,
    "kp": 2,
@@ -1268,7 +1268,7 @@
    "min": 74,
    "pass": 50,
    "touches": 59,
-   "rating": 7.12,
+   "rating": 7.13,
    "int": 1,
    "sh": 1,
    "pass_pct": 90,
@@ -1398,7 +1398,7 @@
    "name": "Martin Moormann"
   },
   "172695": {
-   "min": 1,
+   "min": 3,
    "side": "away",
    "name": "Jordan McGhee"
   },
@@ -1420,7 +1420,7 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 7.14,
+   "rating": 7.22,
    "min": 74,
    "touches": 46,
    "pass_pct": 94,
@@ -1538,6 +1538,11 @@
    "pass_pct": 17,
    "side": "away",
    "name": "Seb Palmer-Houlden"
+  },
+  "7742181": {
+   "min": 3,
+   "side": "away",
+   "name": "Dylan Levitt"
   }
  },
  "commentary": [
@@ -1757,14 +1762,7 @@
    "t": "Corner awarded.",
    "goal": false,
    "key": false
-  },
-  {
-   "m": 76,
-   "x": null,
-   "t": "Corner awarded.",
-   "goal": false,
-   "key": false
   }
  ],
- "rate_remaining": 2350
+ "rate_remaining": 2346
 }
