@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:14:00.531055+00:00",
+ "updated_at": "2026-12-26T16:16:00.479720+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,11 +312,11 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 57,
+ "minute": 59,
  "minute_estimated": false,
  "added_time": null,
  "score": {
-  "home": 1,
+  "home": 0,
   "away": 0
  },
  "half_time": {
@@ -335,6 +335,30 @@
    "related": null,
    "result": "1-0",
    "info": "Right foot shot"
+  },
+  {
+   "id": 159058240,
+   "minute": 57,
+   "extra": null,
+   "type": "VAR",
+   "side": "home",
+   "team": "Celtic",
+   "player": "Hyun-jun Yang",
+   "related": null,
+   "result": null,
+   "info": "Video review"
+  },
+  {
+   "id": 159058239,
+   "minute": 59,
+   "extra": null,
+   "type": "Substitution",
+   "side": "away",
+   "team": "Motherwell",
+   "player": "Seb Palmer-Houlden",
+   "related": "Callum Hendry",
+   "result": null,
+   "info": null
   }
  ],
  "stats": {
@@ -347,7 +371,7 @@
    "away": 4
   },
   "Shots Total": {
-   "home": 12,
+   "home": 11,
    "away": 7
   },
   "Attacks": {
@@ -367,7 +391,7 @@
    "away": 40
   },
   "Shots Insidebox": {
-   "home": 7,
+   "home": 6,
    "away": 5
   },
   "Shots Outsidebox": {
@@ -406,6 +430,10 @@
    "home": 0,
    "away": 2
   },
+  "Substitutions": {
+   "home": 0,
+   "away": 1
+  },
   "Throwins": {
    "home": 14,
    "away": 7
@@ -419,7 +447,7 @@
    "away": 14
   },
   "Passes": {
-   "home": 476,
+   "home": 475,
    "away": 226
   },
   "Successful Passes": {
@@ -431,7 +459,7 @@
    "away": 82
   },
   "Shots On Target": {
-   "home": 4,
+   "home": 3,
    "away": 1
   },
   "Total Crosses": {
@@ -528,6 +556,20 @@
  "standings": [
   {
    "pos": 1,
+   "team": "Celtic",
+   "team_id": 53,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
+   "pts": 46,
+   "p": 18,
+   "w": 14,
+   "d": 1,
+   "l": 3,
+   "gf": 44,
+   "ga": 16,
+   "gd": 28
+  },
+  {
+   "pos": 2,
    "team": "Rangers",
    "team_id": 62,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/30/62.png",
@@ -539,20 +581,6 @@
    "gf": 37,
    "ga": 15,
    "gd": 22
-  },
-  {
-   "pos": 2,
-   "team": "Celtic",
-   "team_id": 53,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 44,
-   "p": 18,
-   "w": 14,
-   "d": 1,
-   "l": 3,
-   "gf": 44,
-   "ga": 16,
-   "gd": 28
   },
   {
    "pos": 3,
@@ -626,20 +654,6 @@
   },
   {
    "pos": 8,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 21,
-   "p": 19,
-   "w": 5,
-   "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
-  },
-  {
-   "pos": 9,
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
@@ -651,6 +665,20 @@
    "gf": 22,
    "ga": 35,
    "gd": -13
+  },
+  {
+   "pos": 9,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 20,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
   },
   {
    "pos": 10,
@@ -1077,12 +1105,12 @@
  "player_stats": {
   "123659": {
    "rating": 7.08,
-   "pass": 68,
-   "min": 54,
+   "pass": 72,
+   "min": 59,
    "pass_pct": 97,
    "int": 1,
    "duels_t": 9,
-   "touches": 75,
+   "touches": 79,
    "fouls": 1,
    "clr": 3,
    "duels": 6,
@@ -1090,75 +1118,77 @@
    "name": "Liam Scales"
   },
   "163711": {
-   "min": 54,
-   "pass": 33,
-   "rating": 6.6,
+   "min": 59,
+   "pass": 34,
+   "rating": 6.68,
    "pass_pct": 85,
-   "duels_t": 11,
-   "touches": 58,
-   "duels": 4,
+   "duels_t": 12,
+   "touches": 61,
+   "duels": 5,
    "clr": 1,
-   "kp": 1,
+   "kp": 2,
    "sh": 2,
+   "bcc": 1,
    "side": "home",
    "name": "Jota"
   },
   "37709508": {
    "rating": 6.96,
-   "min": 54,
+   "min": 59,
    "touches": 9,
-   "pass": 3,
-   "pass_pct": 33,
-   "sot": 1,
-   "sh": 3,
+   "pass": 2,
+   "pass_pct": 50,
+   "sot": 2,
+   "sh": 4,
    "duels": 2,
    "duels_t": 3,
    "side": "home",
    "name": "Camilo Durán"
   },
   "37563550": {
-   "min": 54,
+   "min": 59,
    "duels": 5,
    "tkl": 2,
    "duels_t": 11,
-   "touches": 38,
-   "rating": 6.9,
-   "pass": 27,
-   "pass_pct": 85,
+   "touches": 40,
+   "rating": 7.11,
+   "pass": 29,
+   "pass_pct": 86,
    "kp": 1,
    "sh": 2,
    "fouls": 1,
+   "g": 1,
    "side": "home",
    "name": "Hyun-jun Yang"
   },
   "1548366": {
-   "pass": 37,
-   "touches": 47,
-   "min": 54,
-   "duels_t": 6,
+   "pass": 38,
+   "touches": 50,
+   "min": 59,
+   "duels_t": 8,
    "pass_pct": 84,
    "rating": 6.71,
-   "duels": 3,
-   "tkl": 1,
+   "duels": 4,
+   "tkl": 2,
    "side": "home",
    "name": "Luke McCowan"
   },
   "1712": {
-   "pass": 71,
-   "touches": 79,
+   "pass": 76,
+   "touches": 84,
    "rating": 7.49,
    "duels": 5,
    "duels_t": 5,
    "tkl": 4,
    "pass_pct": 93,
-   "min": 54,
+   "min": 59,
    "side": "home",
    "name": "Cameron Carter-Vickers"
   },
   "850": {
-   "min": 54,
-   "pass": 41,
-   "touches": 48,
+   "min": 59,
+   "pass": 45,
+   "touches": 53,
    "rating": 7.16,
    "int": 1,
    "sh": 1,
@@ -1173,20 +1203,20 @@
   },
   "1008": {
    "rating": 6.75,
-   "pass": 16,
-   "min": 54,
+   "pass": 18,
+   "min": 59,
    "pass_pct": 94,
    "saves": 1,
-   "touches": 19,
+   "touches": 21,
    "side": "home",
    "name": "Sam Johnstone"
   },
   "37709264": {
-   "min": 54,
-   "pass": 32,
-   "pass_pct": 81,
+   "min": 59,
+   "pass": 33,
+   "pass_pct": 79,
    "rating": 6.73,
-   "touches": 43,
+   "touches": 45,
    "duels": 2,
    "duels_t": 5,
    "sh": 1,
@@ -1198,48 +1228,49 @@
   },
   "173129": {
    "rating": 7.08,
-   "min": 54,
-   "pass_pct": 91,
-   "pass": 58,
+   "min": 59,
+   "pass_pct": 92,
+   "pass": 62,
    "kp": 2,
-   "touches": 71,
-   "duels_t": 4,
-   "duels": 3,
+   "touches": 76,
+   "duels_t": 6,
+   "duels": 4,
+   "tkl": 1,
    "side": "home",
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.19,
-   "pass": 60,
-   "min": 54,
-   "pass_pct": 95,
-   "touches": 78,
+   "rating": 7.2,
+   "pass": 66,
+   "min": 59,
+   "pass_pct": 94,
+   "touches": 84,
    "clr": 1,
    "sh": 1,
    "int": 1,
    "kp": 2,
-   "duels_t": 3,
+   "duels_t": 4,
    "duels": 1,
    "tkl": 1,
    "side": "home",
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 7.07,
-   "pass": 25,
-   "min": 54,
-   "pass_pct": 64,
-   "touches": 33,
+   "rating": 6.71,
+   "pass": 26,
+   "min": 59,
+   "pass_pct": 65,
+   "touches": 35,
    "clr": 1,
-   "saves": 2,
+   "saves": 3,
    "side": "away",
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.83,
-   "min": 54,
-   "pass": 20,
-   "touches": 28,
+   "rating": 6.59,
+   "min": 59,
+   "pass": 21,
+   "touches": 29,
    "clr": 2,
    "duels_t": 4,
    "pass_pct": 90,
@@ -1251,42 +1282,43 @@
    "name": "Jake Girdwood-Reich"
   },
   "21036704": {
-   "min": 54,
-   "rating": 6.72,
-   "clr": 7,
+   "min": 59,
+   "rating": 6.49,
+   "clr": 8,
    "pass_pct": 81,
    "int": 1,
    "pass": 31,
-   "touches": 41,
+   "touches": 42,
    "duels_t": 1,
    "side": "away",
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 7.12,
-   "min": 54,
-   "duels_t": 7,
-   "pass": 9,
-   "duels": 4,
-   "pass_pct": 89,
+   "rating": 7.03,
+   "min": 59,
+   "duels_t": 9,
+   "pass": 10,
+   "duels": 5,
+   "pass_pct": 80,
    "tkl": 3,
    "clr": 3,
-   "touches": 22,
+   "touches": 24,
    "kp": 1,
    "sh": 1,
    "bcc": 1,
+   "fouls": 1,
    "side": "away",
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 7.1,
-   "min": 54,
-   "touches": 34,
+   "rating": 6.99,
+   "min": 59,
+   "touches": 36,
    "pass_pct": 92,
-   "tkl": 2,
-   "pass": 24,
-   "duels_t": 5,
-   "duels": 3,
+   "tkl": 3,
+   "pass": 25,
+   "duels_t": 6,
+   "duels": 4,
    "clr": 5,
    "kp": 1,
    "int": 2,
@@ -1294,9 +1326,9 @@
    "name": "Lukas Fadinger"
   },
   "37260641": {
-   "min": 54,
+   "min": 59,
    "touches": 33,
-   "rating": 7.01,
+   "rating": 6.93,
    "duels_t": 7,
    "pass_pct": 75,
    "sot": 1,
@@ -1309,8 +1341,8 @@
    "name": "Alex Lowry"
   },
   "37562138": {
-   "rating": 6.81,
-   "min": 54,
+   "rating": 6.7,
+   "min": 59,
    "tkl": 4,
    "duels_t": 6,
    "duels": 5,
@@ -1321,15 +1353,15 @@
    "name": "Oscar Priestman"
   },
   "1481494": {
-   "rating": 6.33,
-   "min": 54,
-   "pass_pct": 60,
-   "pass": 5,
+   "rating": 6.29,
+   "min": 59,
+   "pass_pct": 67,
+   "pass": 6,
    "duels_t": 12,
    "sh": 2,
-   "touches": 21,
+   "touches": 23,
    "duels": 2,
-   "clr": 2,
+   "clr": 3,
    "tkl": 1,
    "int": 1,
    "fouls": 1,
@@ -1337,40 +1369,40 @@
    "name": "Callum Hendry"
   },
   "9510": {
-   "rating": 6.75,
-   "min": 54,
-   "pass": 32,
-   "touches": 38,
+   "rating": 6.52,
+   "min": 59,
+   "pass": 33,
+   "touches": 41,
    "pass_pct": 97,
-   "clr": 5,
+   "clr": 7,
    "duels": 1,
    "duels_t": 1,
    "side": "away",
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.14,
-   "min": 54,
-   "pass_pct": 67,
+   "rating": 6.04,
+   "min": 59,
+   "pass_pct": 69,
    "fouls": 1,
-   "duels_t": 7,
-   "pass": 12,
-   "touches": 20,
+   "duels_t": 9,
+   "pass": 13,
+   "touches": 23,
    "sh": 1,
    "clr": 1,
    "side": "away",
    "name": "Regan Charles-Cook"
   },
   "4969690": {
-   "rating": 6.82,
-   "pass": 20,
+   "rating": 6.58,
+   "pass": 21,
    "clr": 5,
-   "pass_pct": 80,
-   "duels_t": 9,
-   "duels": 4,
-   "min": 54,
-   "touches": 36,
-   "kp": 1,
+   "pass_pct": 81,
+   "duels_t": 10,
+   "duels": 5,
+   "min": 59,
+   "touches": 39,
+   "kp": 2,
    "side": "away",
    "name": "Emmanuel Longelo"
   }
@@ -1573,19 +1605,33 @@
    "key": false
   },
   {
-   "m": 56,
+   "m": 57,
    "x": null,
    "t": "Corner awarded.",
    "goal": false,
    "key": false
   },
   {
-   "m": 58,
+   "m": 57,
    "x": null,
-   "t": "Goal! The score is now 1-0.",
+   "t": "Goal! Yang Hyun-Jun scores to make it 1-0.",
+   "goal": true,
+   "key": true
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Camilo Duran takes a left-footed shot, but it is saved.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 57,
+   "x": null,
+   "t": "Yang Hyun-Jun scores with a left-footed shot.",
    "goal": false,
    "key": true
   }
  ],
- "rate_remaining": 2409
+ "rate_remaining": 2403
 }
