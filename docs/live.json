@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:37:30.493184+00:00",
+ "updated_at": "2026-12-26T16:40:00.548113+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 81,
+ "minute": 83,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -439,35 +439,35 @@
    "away": 3
   },
   "Shots Off Target": {
-   "home": 11,
+   "home": 12,
    "away": 5
   },
   "Shots Total": {
-   "home": 16,
+   "home": 18,
    "away": 8
   },
   "Attacks": {
-   "home": 137,
+   "home": 144,
    "away": 59
   },
   "Dangerous Attacks": {
-   "home": 117,
-   "away": 19
+   "home": 123,
+   "away": 20
   },
   "Ball Possession %": {
-   "home": 66,
-   "away": 34
+   "home": 67,
+   "away": 33
   },
   "Ball Safe": {
    "home": 43,
    "away": 55
   },
   "Shots Insidebox": {
-   "home": 11,
+   "home": 12,
    "away": 6
   },
   "Shots Outsidebox": {
-   "home": 5,
+   "home": 6,
    "away": 2
   },
   "Offsides": {
@@ -483,16 +483,16 @@
    "away": 5
   },
   "Free Kicks": {
-   "home": 3,
-   "away": 6
+   "home": 4,
+   "away": 7
   },
   "Fouls": {
-   "home": 6,
-   "away": 3
+   "home": 7,
+   "away": 4
   },
   "Saves": {
    "home": 1,
-   "away": 4
+   "away": 5
   },
   "Shots Blocked": {
    "home": 1,
@@ -503,31 +503,31 @@
    "away": 4
   },
   "Throwins": {
-   "home": 17,
-   "away": 8
+   "home": 18,
+   "away": 10
   },
   "Long Passes": {
    "home": 17,
-   "away": 42
+   "away": 44
   },
   "Tackles": {
    "home": 13,
-   "away": 20
+   "away": 21
   },
   "Passes": {
-   "home": 603,
-   "away": 309
+   "home": 625,
+   "away": 317
   },
   "Successful Passes": {
-   "home": 550,
-   "away": 254
+   "home": 569,
+   "away": 258
   },
   "Successful Passes Percentage": {
    "home": 91,
-   "away": 82
+   "away": 81
   },
   "Shots On Target": {
-   "home": 4,
+   "home": 5,
    "away": 1
   },
   "Injuries": {
@@ -535,7 +535,7 @@
    "away": 1
   },
   "Total Crosses": {
-   "home": 32,
+   "home": 33,
    "away": 9
   },
   "Accurate Crosses": {
@@ -547,36 +547,36 @@
    "away": 6
   },
   "Duels Won": {
-   "home": 44,
-   "away": 42
+   "home": 46,
+   "away": 43
   },
   "Dribble Attempts": {
-   "home": 20,
+   "home": 21,
    "away": 11
   },
   "Successful Dribbles": {
-   "home": 10,
+   "home": 11,
    "away": 4
   },
   "Key Passes": {
-   "home": 12,
+   "home": 14,
    "away": 8
   },
   "Big Chances Created": {
-   "home": 3,
+   "home": 4,
    "away": 1
   },
   "Big Chances Missed": {
-   "home": 3,
+   "home": 4,
    "away": 1
   },
   "Successful Dribbles Percentage": {
-   "home": 50,
+   "home": 52,
    "away": 36
   },
   "Successful Long Passes": {
    "home": 6,
-   "away": 22
+   "away": 23
   },
   "Successful Long Passes Percentage": {
    "home": 35,
@@ -1176,7 +1176,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 7.38,
+   "rating": 7.41,
    "pass": 98,
    "min": 79,
    "pass_pct": 96,
@@ -1225,7 +1225,7 @@
    "tkl": 2,
    "duels_t": 14,
    "touches": 53,
-   "rating": 7.22,
+   "rating": 7.23,
    "pass": 37,
    "pass_pct": 86,
    "kp": 2,
@@ -1297,7 +1297,7 @@
    "pass": 3,
    "sh": 1,
    "pass_pct": 100,
-   "rating": 6.59,
+   "rating": 6.62,
    "touches": 4,
    "side": "home",
    "name": "Sean McArdle"
@@ -1322,7 +1322,7 @@
    "min": 15,
    "touches": 10,
    "pass_pct": 100,
-   "rating": 6.53,
+   "rating": 6.55,
    "pass": 8,
    "side": "home",
    "name": "James Forrest"
@@ -1368,7 +1368,7 @@
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 7.25,
+   "rating": 7.27,
    "pass": 36,
    "min": 79,
    "pass_pct": 64,
@@ -1395,7 +1395,7 @@
   },
   "21036704": {
    "min": 79,
-   "rating": 6.6,
+   "rating": 6.62,
    "clr": 11,
    "pass_pct": 83,
    "int": 1,
@@ -1932,7 +1932,21 @@
    "t": "Corner awarded.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 81,
+   "x": null,
+   "t": "Sean Mcardle takes a right-footed shot, but it's saved.",
+   "goal": false,
+   "key": true
+  },
+  {
+   "m": 82,
+   "x": null,
+   "t": "Alex Oxlade-Chamberlain takes a left-footed shot but misses.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2338
+ "rate_remaining": 2331
 }
