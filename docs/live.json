@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:47:30.473238+00:00",
+ "updated_at": "2026-12-26T15:58:00.494599+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -350,8 +350,8 @@
    "away": 35
   },
   "Ball Safe": {
-   "home": 10,
-   "away": 13
+   "home": 30,
+   "away": 40
   },
   "Shots Insidebox": {
    "home": 4,
@@ -368,6 +368,10 @@
   "Goal Kicks": {
    "home": 2,
    "away": 8
+  },
+  "Goal Attempts": {
+   "home": 7,
+   "away": 4
   },
   "Free Kicks": {
    "home": 2,
@@ -426,7 +430,7 @@
    "away": 5
   },
   "Duels Won": {
-   "home": 24,
+   "home": 25,
    "away": 18
   },
   "Dribble Attempts": {
@@ -594,7 +598,7 @@
    "team": "St. Mirren",
    "team_id": 496,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/16/496.png",
-   "pts": 24,
+   "pts": 22,
    "p": 19,
    "w": 6,
    "d": 3,
@@ -622,7 +626,7 @@
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
-   "pts": 20,
+   "pts": 21,
    "p": 19,
    "w": 6,
    "d": 2,
@@ -1174,14 +1178,14 @@
    "name": "Joël van den Berg"
   },
   "173129": {
-   "rating": 6.96,
+   "rating": 7.06,
    "min": 46,
    "pass_pct": 93,
    "pass": 45,
    "kp": 2,
    "touches": 57,
-   "duels_t": 1,
-   "duels": 1,
+   "duels_t": 2,
+   "duels": 2,
    "side": "home",
    "name": "Anthony Ralston"
   },
@@ -1316,11 +1320,11 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.14,
+   "rating": 6.1,
    "min": 46,
    "pass_pct": 67,
    "fouls": 1,
-   "duels_t": 6,
+   "duels_t": 7,
    "pass": 9,
    "touches": 15,
    "sh": 1,
@@ -1519,5 +1523,5 @@
    "key": false
   }
  ],
- "rate_remaining": 2488
+ "rate_remaining": 2457
 }
