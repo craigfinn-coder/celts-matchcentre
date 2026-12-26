@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:26:30.504387+00:00",
+ "updated_at": "2026-12-26T15:29:00.523396+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_1ST_HALF",
  "state_name": "1st Half",
- "minute": 27,
+ "minute": 29,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -330,35 +330,35 @@
    "away": 3
   },
   "Shots Off Target": {
-   "home": 1,
+   "home": 3,
    "away": 2
   },
   "Shots Total": {
-   "home": 1,
+   "home": 4,
    "away": 4
   },
   "Attacks": {
-   "home": 42,
-   "away": 12
+   "home": 46,
+   "away": 14
   },
   "Dangerous Attacks": {
-   "home": 29,
-   "away": 4
+   "home": 31,
+   "away": 7
   },
   "Ball Possession %": {
-   "home": 64,
-   "away": 36
+   "home": 66,
+   "away": 34
   },
   "Ball Safe": {
    "home": 10,
    "away": 13
   },
   "Shots Insidebox": {
-   "home": 1,
+   "home": 2,
    "away": 3
   },
   "Shots Outsidebox": {
-   "home": 0,
+   "home": 2,
    "away": 1
   },
   "Offsides": {
@@ -367,7 +367,7 @@
   },
   "Goal Kicks": {
    "home": 2,
-   "away": 1
+   "away": 2
   },
   "Free Kicks": {
    "home": 1,
@@ -379,7 +379,7 @@
   },
   "Saves": {
    "home": 1,
-   "away": 0
+   "away": 1
   },
   "Shots Blocked": {
    "home": 0,
@@ -391,26 +391,26 @@
   },
   "Long Passes": {
    "home": 8,
-   "away": 11
+   "away": 12
   },
   "Tackles": {
    "home": 5,
    "away": 4
   },
   "Passes": {
-   "home": 184,
-   "away": 101
+   "home": 201,
+   "away": 103
   },
   "Successful Passes": {
-   "home": 172,
-   "away": 86
+   "home": 187,
+   "away": 88
   },
   "Successful Passes Percentage": {
    "home": 93,
    "away": 85
   },
   "Shots On Target": {
-   "home": 0,
+   "home": 1,
    "away": 1
   },
   "Total Crosses": {
@@ -423,35 +423,43 @@
   },
   "Interceptions": {
    "home": 2,
-   "away": 1
+   "away": 3
   },
   "Duels Won": {
-   "home": 13,
+   "home": 15,
    "away": 7
   },
   "Dribble Attempts": {
-   "home": 6,
+   "home": 8,
    "away": 2
   },
   "Successful Dribbles": {
-   "home": 3,
+   "home": 5,
    "away": 0
   },
   "Key Passes": {
+   "home": 2,
+   "away": 4
+  },
+  "Big Chances Created": {
    "home": 1,
-   "away": 2
+   "away": 0
+  },
+  "Big Chances Missed": {
+   "home": 1,
+   "away": 0
   },
   "Successful Dribbles Percentage": {
-   "home": 50,
+   "home": 63,
    "away": 0
   },
   "Successful Long Passes": {
    "home": 2,
-   "away": 5
+   "away": 6
   },
   "Successful Long Passes Percentage": {
    "home": 25,
-   "away": 45
+   "away": 50
   },
   "Tackles Won": {
    "home": 1,
@@ -1047,7 +1055,7 @@
  },
  "player_stats": {
   "123659": {
-   "rating": 6.66,
+   "rating": 6.63,
    "pass": 31,
    "min": 25,
    "pass_pct": 97,
@@ -1063,12 +1071,13 @@
   "163711": {
    "min": 25,
    "pass": 14,
-   "rating": 6.41,
+   "rating": 6.39,
    "pass_pct": 93,
    "duels_t": 5,
    "touches": 24,
-   "duels": 2,
+   "duels": 3,
    "clr": 1,
+   "sh": 1,
    "side": "home",
    "name": "Jota"
   },
@@ -1120,7 +1129,7 @@
    "min": 25,
    "pass": 17,
    "touches": 21,
-   "rating": 6.7,
+   "rating": 6.72,
    "int": 1,
    "sh": 1,
    "pass_pct": 88,
@@ -1142,13 +1151,16 @@
    "min": 25,
    "pass": 12,
    "pass_pct": 83,
-   "rating": 6.46,
+   "rating": 6.69,
    "touches": 14,
+   "duels": 1,
+   "sh": 1,
+   "sot": 1,
    "side": "home",
    "name": "Joël van den Berg"
   },
   "173129": {
-   "rating": 6.58,
+   "rating": 6.59,
    "min": 25,
    "pass_pct": 95,
    "pass": 21,
@@ -1158,27 +1170,29 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 6.52,
+   "rating": 6.53,
    "pass": 27,
    "min": 25,
    "pass_pct": 93,
    "touches": 33,
    "clr": 1,
+   "sh": 1,
    "side": "home",
    "name": "Kieran Tierney"
   },
   "24469041": {
-   "rating": 6.88,
+   "rating": 6.99,
    "pass": 12,
    "min": 25,
    "pass_pct": 75,
    "touches": 18,
    "clr": 1,
+   "saves": 1,
    "side": "away",
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.51,
+   "rating": 6.46,
    "min": 25,
    "pass": 7,
    "touches": 10,
@@ -1214,7 +1228,7 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 6.67,
+   "rating": 6.66,
    "min": 25,
    "touches": 13,
    "pass_pct": 100,
@@ -1229,7 +1243,7 @@
   "37260641": {
    "min": 25,
    "touches": 14,
-   "rating": 6.71,
+   "rating": 6.72,
    "duels_t": 3,
    "pass_pct": 86,
    "sot": 1,
@@ -1241,7 +1255,7 @@
    "name": "Alex Lowry"
   },
   "37562138": {
-   "rating": 6.63,
+   "rating": 6.64,
    "min": 25,
    "tkl": 2,
    "duels_t": 3,
@@ -1253,12 +1267,14 @@
    "name": "Oscar Priestman"
   },
   "1481494": {
-   "rating": 6.34,
+   "rating": 6.49,
    "min": 25,
    "pass_pct": 100,
    "pass": 2,
    "duels_t": 3,
    "touches": 7,
+   "sh": 1,
+   "duels": 1,
    "side": "away",
    "name": "Callum Hendry"
   },
@@ -1273,7 +1289,7 @@
    "name": "Paul McGinn"
   },
   "6234": {
-   "rating": 6.32,
+   "rating": 6.34,
    "min": 25,
    "pass_pct": 33,
    "fouls": 1,
@@ -1281,6 +1297,7 @@
    "pass": 3,
    "touches": 6,
    "sh": 1,
+   "duels": 1,
    "side": "away",
    "name": "Regan Charles-Cook"
   },
@@ -1395,7 +1412,35 @@
    "t": "Corner awarded.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 26,
+   "x": null,
+   "t": "Shot - Callum Hendry Head Shot Missed",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 27,
+   "x": null,
+   "t": "Joel van den Berg takes a right-footed shot, but it is saved.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 27,
+   "x": null,
+   "t": "Joao Pedro Neves Filipe takes a right-footed shot but misses.",
+   "goal": false,
+   "key": false
+  },
+  {
+   "m": 28,
+   "x": null,
+   "t": "Kieran Tierney takes a left-footed shot but misses.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2402
+ "rate_remaining": 2395
 }
