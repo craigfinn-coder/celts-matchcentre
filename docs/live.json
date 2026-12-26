@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T15:45:00.497522+00:00",
+ "updated_at": "2026-12-26T15:45:30.465038+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -310,8 +310,8 @@
   }
  },
  "lineups_confirmed": true,
- "state": "INPLAY_1ST_HALF",
- "state_name": "1st Half",
+ "state": "HT",
+ "state_name": "Half Time",
  "minute": 45,
  "minute_estimated": false,
  "added_time": null,
@@ -346,8 +346,8 @@
    "away": 13
   },
   "Ball Possession %": {
-   "home": 66,
-   "away": 34
+   "home": 65,
+   "away": 35
   },
   "Ball Safe": {
    "home": 10,
@@ -367,15 +367,15 @@
   },
   "Goal Kicks": {
    "home": 2,
-   "away": 7
+   "away": 8
   },
   "Free Kicks": {
-   "home": 1,
+   "home": 2,
    "away": 3
   },
   "Fouls": {
    "home": 3,
-   "away": 1
+   "away": 2
   },
   "Saves": {
    "home": 1,
@@ -390,20 +390,20 @@
    "away": 6
   },
   "Long Passes": {
-   "home": 13,
-   "away": 24
+   "home": 14,
+   "away": 26
   },
   "Tackles": {
    "home": 8,
    "away": 9
   },
   "Passes": {
-   "home": 341,
-   "away": 182
+   "home": 347,
+   "away": 186
   },
   "Successful Passes": {
-   "home": 314,
-   "away": 150
+   "home": 319,
+   "away": 152
   },
   "Successful Passes Percentage": {
    "home": 92,
@@ -455,11 +455,11 @@
   },
   "Successful Long Passes": {
    "home": 4,
-   "away": 11
+   "away": 13
   },
   "Successful Long Passes Percentage": {
-   "home": 31,
-   "away": 46
+   "home": 29,
+   "away": 50
   },
   "Tackles Won": {
    "home": 4,
@@ -1507,5 +1507,5 @@
    "key": false
   }
  ],
- "rate_remaining": 2496
+ "rate_remaining": 2494
 }
