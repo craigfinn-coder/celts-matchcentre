@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:08:00.525135+00:00",
+ "updated_at": "2026-12-26T16:10:00.346547+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 51,
+ "minute": 53,
  "minute_estimated": false,
  "added_time": null,
  "score": {
@@ -330,19 +330,19 @@
    "away": 3
   },
   "Shots Off Target": {
-   "home": 7,
+   "home": 8,
    "away": 3
   },
   "Shots Total": {
-   "home": 9,
+   "home": 10,
    "away": 6
   },
   "Attacks": {
-   "home": 96,
-   "away": 34
+   "home": 102,
+   "away": 37
   },
   "Dangerous Attacks": {
-   "home": 65,
+   "home": 76,
    "away": 15
   },
   "Ball Possession %": {
@@ -354,7 +354,7 @@
    "away": 40
   },
   "Shots Insidebox": {
-   "home": 4,
+   "home": 5,
    "away": 4
   },
   "Shots Outsidebox": {
@@ -390,7 +390,7 @@
    "away": 2
   },
   "Throwins": {
-   "home": 13,
+   "home": 14,
    "away": 7
   },
   "Long Passes": {
@@ -399,14 +399,14 @@
   },
   "Tackles": {
    "home": 9,
-   "away": 10
+   "away": 12
   },
   "Passes": {
-   "home": 411,
+   "home": 422,
    "away": 215
   },
   "Successful Passes": {
-   "home": 372,
+   "home": 382,
    "away": 176
   },
   "Successful Passes Percentage": {
@@ -430,20 +430,20 @@
    "away": 5
   },
   "Duels Won": {
-   "home": 30,
-   "away": 23
+   "home": 32,
+   "away": 25
   },
   "Dribble Attempts": {
-   "home": 11,
+   "home": 14,
    "away": 7
   },
   "Successful Dribbles": {
-   "home": 7,
+   "home": 8,
    "away": 3
   },
   "Key Passes": {
    "home": 8,
-   "away": 5
+   "away": 6
   },
   "Big Chances Created": {
    "home": 1,
@@ -454,7 +454,7 @@
    "away": 1
   },
   "Successful Dribbles Percentage": {
-   "home": 64,
+   "home": 57,
    "away": 43
   },
   "Successful Long Passes": {
@@ -467,7 +467,7 @@
   },
   "Tackles Won": {
    "home": 5,
-   "away": 6
+   "away": 7
   }
  },
  "next_fixtures": [
@@ -1068,14 +1068,14 @@
    "touches": 55,
    "fouls": 1,
    "clr": 1,
-   "duels": 5,
+   "duels": 6,
    "side": "home",
    "name": "Liam Scales"
   },
   "163711": {
    "min": 45,
    "pass": 27,
-   "rating": 6.63,
+   "rating": 6.65,
    "pass_pct": 85,
    "duels_t": 9,
    "touches": 48,
@@ -1094,6 +1094,7 @@
    "pass_pct": 50,
    "sot": 1,
    "sh": 2,
+   "duels": 2,
    "side": "home",
    "name": "Camilo Durán"
   },
@@ -1103,7 +1104,7 @@
    "tkl": 2,
    "duels_t": 10,
    "touches": 29,
-   "rating": 6.86,
+   "rating": 6.89,
    "pass": 19,
    "pass_pct": 89,
    "kp": 1,
@@ -1119,7 +1120,7 @@
    "duels_t": 4,
    "pass_pct": 90,
    "rating": 6.71,
-   "duels": 2,
+   "duels": 3,
    "tkl": 1,
    "side": "home",
    "name": "Luke McCowan"
@@ -1127,8 +1128,8 @@
   "1712": {
    "pass": 54,
    "touches": 62,
-   "rating": 7.42,
-   "duels": 4,
+   "rating": 7.44,
+   "duels": 5,
    "duels_t": 4,
    "tkl": 4,
    "pass_pct": 93,
@@ -1166,9 +1167,9 @@
    "min": 45,
    "pass": 27,
    "pass_pct": 89,
-   "rating": 6.86,
+   "rating": 6.84,
    "touches": 36,
-   "duels": 1,
+   "duels": 2,
    "duels_t": 2,
    "sh": 1,
    "sot": 1,
@@ -1190,7 +1191,7 @@
    "name": "Anthony Ralston"
   },
   "172960": {
-   "rating": 7.04,
+   "rating": 7.05,
    "pass": 48,
    "min": 45,
    "pass_pct": 94,
@@ -1200,6 +1201,7 @@
    "int": 1,
    "kp": 2,
    "duels_t": 2,
+   "duels": 1,
    "side": "home",
    "name": "Kieran Tierney"
   },
@@ -1215,7 +1217,7 @@
    "name": "Alex Paulsen"
   },
   "37532994": {
-   "rating": 6.62,
+   "rating": 6.65,
    "min": 45,
    "pass": 14,
    "touches": 19,
@@ -1224,6 +1226,7 @@
    "pass_pct": 86,
    "kp": 1,
    "int": 1,
+   "duels": 2,
    "side": "away",
    "name": "Jake Girdwood-Reich"
   },
@@ -1239,11 +1242,11 @@
    "name": "Martin Moormann"
   },
   "28912717": {
-   "rating": 6.8,
+   "rating": 6.88,
    "min": 45,
    "duels_t": 6,
    "pass": 9,
-   "duels": 3,
+   "duels": 4,
    "pass_pct": 89,
    "tkl": 2,
    "clr": 3,
@@ -1253,14 +1256,14 @@
    "name": "Tom Sparrow"
   },
   "2823438": {
-   "rating": 6.94,
+   "rating": 6.89,
    "min": 45,
    "touches": 24,
    "pass_pct": 94,
    "tkl": 1,
    "pass": 18,
    "duels_t": 2,
-   "duels": 1,
+   "duels": 3,
    "clr": 2,
    "kp": 1,
    "int": 2,
@@ -1274,7 +1277,7 @@
    "duels_t": 5,
    "pass_pct": 69,
    "sot": 1,
-   "duels": 3,
+   "duels": 4,
    "sh": 3,
    "kp": 2,
    "pass": 13,
@@ -1295,7 +1298,7 @@
    "name": "Oscar Priestman"
   },
   "1481494": {
-   "rating": 6.49,
+   "rating": 6.28,
    "min": 45,
    "pass_pct": 67,
    "pass": 3,
@@ -1317,6 +1320,7 @@
    "touches": 32,
    "pass_pct": 97,
    "clr": 2,
+   "duels": 1,
    "side": "away",
    "name": "Paul McGinn"
   },
@@ -1529,7 +1533,14 @@
    "t": "Callum Hendry attempts a header but misses the shot.",
    "goal": false,
    "key": false
+  },
+  {
+   "m": 52,
+   "x": null,
+   "t": "Camilo Duran takes a left-footed shot but misses.",
+   "goal": false,
+   "key": false
   }
  ],
- "rate_remaining": 2427
+ "rate_remaining": 2421
 }
