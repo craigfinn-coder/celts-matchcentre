@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:52:00.514411+00:00",
+ "updated_at": "2026-12-26T16:52:30.469260+00:00",
  "live": true,
  "fixture": {
   "id": 19722709,
@@ -312,7 +312,7 @@
  "lineups_confirmed": true,
  "state": "INPLAY_2ND_HALF",
  "state_name": "2nd Half",
- "minute": 95,
+ "minute": 96,
  "minute_estimated": false,
  "added_time": 5,
  "score": {
@@ -466,6 +466,18 @@
    "player": "Alex Paulsen",
    "related": null,
    "result": null,
+   "info": "Argument"
+  },
+  {
+   "id": 159059869,
+   "minute": 90,
+   "extra": 5,
+   "type": "Yellowcard",
+   "side": "home",
+   "team": "Celtic",
+   "player": "Liam Scales",
+   "related": null,
+   "result": null,
    "info": "Unsportsmanlike conduct"
   }
  ],
@@ -557,6 +569,10 @@
   "Tackles": {
    "home": 15,
    "away": 26
+  },
+  "Assists": {
+   "home": 1,
+   "away": 0
   },
   "Passes": {
    "home": 682,
@@ -693,7 +709,7 @@
    "team": "Celtic",
    "team_id": 53,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/53.png",
-   "pts": 43,
+   "pts": 44,
    "p": 18,
    "w": 14,
    "d": 1,
@@ -746,20 +762,6 @@
   },
   {
    "pos": 6,
-   "team": "Motherwell",
-   "team_id": 309,
-   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
-   "pts": 23,
-   "p": 19,
-   "w": 5,
-   "d": 5,
-   "l": 9,
-   "gf": 22,
-   "ga": 28,
-   "gd": -6
-  },
-  {
-   "pos": 7,
    "team": "Dundee",
    "team_id": 284,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/28/284.png",
@@ -771,6 +773,20 @@
    "gf": 22,
    "ga": 35,
    "gd": -13
+  },
+  {
+   "pos": 7,
+   "team": "Motherwell",
+   "team_id": 309,
+   "logo": "https://cdn.sportmonks.com/images/soccer/teams/21/309.png",
+   "pts": 21,
+   "p": 19,
+   "w": 5,
+   "d": 5,
+   "l": 9,
+   "gf": 22,
+   "ga": 28,
+   "gd": -6
   },
   {
    "pos": 8,
@@ -2088,5 +2104,5 @@
    "key": false
   }
  ],
- "rate_remaining": 2475
+ "rate_remaining": 2473
 }
