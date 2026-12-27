@@ -73,14 +73,14 @@
    "team": "Hearts",
    "team_id": 314,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/26/314.png",
-   "pts": 35,
-   "p": 18,
-   "w": 11,
+   "pts": 38,
+   "p": 19,
+   "w": 12,
    "d": 2,
    "l": 5,
-   "gf": 50,
+   "gf": 51,
    "ga": 28,
-   "gd": 22
+   "gd": 23
   },
   {
    "pos": 4,
@@ -186,13 +186,13 @@
    "team_id": 66,
    "logo": "https://cdn.sportmonks.com/images/soccer/teams/2/66.png",
    "pts": 18,
-   "p": 18,
+   "p": 19,
    "w": 5,
    "d": 3,
-   "l": 10,
+   "l": 11,
    "gf": 22,
-   "ga": 30,
-   "gd": -8
+   "ga": 31,
+   "gd": -9
   },
   {
    "pos": 12,
@@ -2185,5 +2185,5 @@
    }
   ]
  },
- "updated_at": "2026-12-27T10:50:15.070427+00:00"
+ "updated_at": "2026-12-27T17:11:39.492711+00:00"
 }
