@@ -421,14 +421,14 @@
     "type": "Groin Injury",
     "since": "2026-10-28",
     "until": null,
-    "missed": 8
+    "missed": 9
    },
    {
     "player": "Will Ferry",
     "type": "Muscle Injury",
     "since": "2026-10-01",
     "until": null,
-    "missed": 11
+    "missed": 12
    }
   ],
   "away": [
@@ -437,14 +437,14 @@
     "type": "Ankle Injury",
     "since": "2026-11-09",
     "until": null,
-    "missed": 7
+    "missed": 8
    },
    {
     "player": "Alistair Johnston",
     "type": "Leg Injury",
     "since": "2026-08-10",
     "until": null,
-    "missed": 26
+    "missed": 27
    }
   ]
  },
@@ -2185,5 +2185,5 @@
    }
   ]
  },
- "updated_at": "2026-12-26T23:14:16.973203+00:00"
+ "updated_at": "2026-12-27T03:31:22.729499+00:00"
 }
