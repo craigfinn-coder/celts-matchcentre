@@ -1580,7 +1580,7 @@
    "37260641": {
     "min": 64,
     "touches": 33,
-    "rating": 6.93,
+    "rating": 7.01,
     "duels_t": 7,
     "pass_pct": 75,
     "sot": 1,
@@ -1606,7 +1606,7 @@
     "name": "Oscar Priestman"
    },
    "1481494": {
-    "rating": 6.24,
+    "rating": 6.28,
     "min": 59,
     "pass_pct": 67,
     "pass": 6,
@@ -1635,7 +1635,7 @@
     "name": "Paul McGinn"
    },
    "6234": {
-    "rating": 6.11,
+    "rating": 6.21,
     "min": 76,
     "pass_pct": 69,
     "fouls": 1,
@@ -1665,7 +1665,7 @@
     "name": "Tawanda Jethro Maswanhise"
    },
    "4969690": {
-    "rating": 6.9,
+    "rating": 7.13,
     "pass": 23,
     "clr": 5,
     "pass_pct": 83,
@@ -2185,5 +2185,5 @@
    }
   ]
  },
- "updated_at": "2026-12-27T03:31:22.729499+00:00"
+ "updated_at": "2026-12-27T10:50:15.070427+00:00"
 }
