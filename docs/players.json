@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:59:43+00:00",
+ "updated": "2026-12-28T14:39:57+00:00",
  "team_id": 53,
  "season": "2026/2027",
  "competitions": [
@@ -7,6 +7,11 @@
    "league": "Champions League",
    "league_id": 2,
    "season": "2026/2027"
+  },
+  {
+   "league": "Champions League",
+   "league_id": 2,
+   "season": "2025/2026"
   },
   {
    "league": "Europa League",
@@ -96,6 +101,15 @@
    "captain": false,
    "competitions": [
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 2,
+     "minutes": 140,
+     "apps": 2,
+     "starts": 2
+    },
+    {
      "league": "Europa League",
      "league_id": 5,
      "season": "2026/2027",
@@ -119,11 +133,11 @@
     }
    ],
    "total": {
-    "sub_apps": 20,
+    "sub_apps": 22,
+    "minutes": 662,
+    "apps": 22,
+    "starts": 5,
     "assists": 1,
-    "minutes": 522,
-    "apps": 20,
-    "starts": 3,
     "penalties": 1,
     "goals": 1,
     "yellows": 1
@@ -231,6 +245,14 @@
      "starts": 2
     },
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "minutes": 210,
+     "apps": 2,
+     "starts": 2
+    },
+    {
      "league": "Europa League",
      "league_id": 5,
      "season": "2026/2027",
@@ -252,9 +274,9 @@
    ],
    "total": {
     "sub_apps": 4,
-    "minutes": 1671,
-    "apps": 20,
-    "starts": 18,
+    "minutes": 1881,
+    "apps": 22,
+    "starts": 20,
     "yellows": 1
    }
   },
@@ -278,6 +300,15 @@
      "apps": 2
     },
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 2,
+     "minutes": 161,
+     "apps": 2,
+     "starts": 1
+    },
+    {
      "league": "Europa League",
      "league_id": 5,
      "season": "2026/2027",
@@ -296,10 +327,10 @@
     }
    ],
    "total": {
-    "sub_apps": 5,
-    "minutes": 316,
-    "apps": 7,
-    "starts": 3
+    "sub_apps": 7,
+    "minutes": 477,
+    "apps": 9,
+    "starts": 4
    }
   },
   "37709508": {
@@ -486,6 +517,15 @@
      "starts": 2
     },
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 2,
+     "minutes": 114,
+     "apps": 2,
+     "starts": 1
+    },
+    {
      "league": "Europa League",
      "league_id": 5,
      "season": "2026/2027",
@@ -510,11 +550,11 @@
     }
    ],
    "total": {
-    "sub_apps": 13,
+    "sub_apps": 15,
     "assists": 3,
-    "minutes": 1212,
-    "apps": 16,
-    "starts": 15,
+    "minutes": 1326,
+    "apps": 18,
+    "starts": 16,
     "penalties": 0,
     "goals": 3,
     "yellows": 1
@@ -538,6 +578,14 @@
      "sub_apps": 2,
      "minutes": 63,
      "apps": 2
+    },
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "minutes": 210,
+     "apps": 2,
+     "starts": 2
     },
     {
      "league": "Europa League",
@@ -564,10 +612,10 @@
    ],
    "total": {
     "sub_apps": 4,
-    "minutes": 2039,
-    "apps": 24,
+    "minutes": 2249,
+    "apps": 26,
+    "starts": 24,
     "yellows": 5,
-    "starts": 22,
     "penalties": 0,
     "goals": 4,
     "assists": 1
@@ -593,6 +641,14 @@
      "starts": 2
     },
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "minutes": 14,
+     "apps": 1
+    },
+    {
      "league": "Europa League",
      "league_id": 5,
      "season": "2026/2027",
@@ -612,10 +668,10 @@
     }
    ],
    "total": {
-    "minutes": 940,
-    "apps": 14,
+    "minutes": 954,
+    "apps": 15,
     "starts": 9,
-    "sub_apps": 5
+    "sub_apps": 6
    }
   },
   "8585": {
@@ -634,6 +690,15 @@
      "league_id": 2,
      "season": "2026/2027",
      "goals": 1,
+     "minutes": 210,
+     "apps": 2,
+     "starts": 2
+    },
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "yellows": 1,
      "minutes": 210,
      "apps": 2,
      "starts": 2
@@ -661,12 +726,12 @@
    ],
    "total": {
     "goals": 3,
-    "minutes": 2160,
-    "apps": 24,
-    "starts": 24,
+    "minutes": 2370,
+    "apps": 26,
+    "starts": 26,
+    "yellows": 4,
     "assists": 1,
-    "sub_apps": 1,
-    "yellows": 3
+    "sub_apps": 1
    }
   },
   "18584306": {
@@ -742,6 +807,15 @@
      "starts": 2
     },
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "minutes": 197,
+     "apps": 2,
+     "starts": 2
+    },
+    {
      "league": "Europa League",
      "league_id": 5,
      "season": "2026/2027",
@@ -767,11 +841,11 @@
    ],
    "total": {
     "goals": 7,
-    "sub_apps": 15,
+    "sub_apps": 16,
     "assists": 7,
-    "minutes": 1525,
-    "apps": 22,
-    "starts": 17,
+    "minutes": 1722,
+    "apps": 24,
+    "starts": 19,
     "yellows": 1,
     "penalties": 1
    }
@@ -795,13 +869,25 @@
      "sub_apps": 2,
      "minutes": 82,
      "apps": 2
+    },
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "yellows": 1,
+     "minutes": 196,
+     "apps": 2,
+     "starts": 2
     }
    ],
    "total": {
     "penalties": 0,
-    "sub_apps": 2,
-    "minutes": 82,
-    "apps": 2
+    "sub_apps": 3,
+    "minutes": 278,
+    "apps": 4,
+    "yellows": 1,
+    "starts": 2
    }
   },
   "37732189": {
@@ -823,6 +909,14 @@
      "minutes": 157,
      "apps": 2,
      "starts": 2
+    },
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "minutes": 14,
+     "apps": 1
     },
     {
      "league": "Europa League",
@@ -847,9 +941,9 @@
     }
    ],
    "total": {
-    "sub_apps": 11,
-    "minutes": 1883,
-    "apps": 25,
+    "sub_apps": 12,
+    "minutes": 1897,
+    "apps": 26,
     "starts": 21,
     "yellows": 6,
     "goals": 1
@@ -872,6 +966,16 @@
      "season": "2026/2027",
      "sub_apps": 2,
      "minutes": 147,
+     "apps": 2,
+     "starts": 2
+    },
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 2,
+     "yellows": 1,
+     "minutes": 151,
      "apps": 2,
      "starts": 2
     },
@@ -899,13 +1003,13 @@
     }
    ],
    "total": {
-    "sub_apps": 14,
-    "minutes": 1968,
-    "apps": 25,
-    "starts": 24,
+    "sub_apps": 16,
+    "minutes": 2119,
+    "apps": 27,
+    "starts": 26,
+    "yellows": 3,
     "assists": 8,
-    "goals": 1,
-    "yellows": 2
+    "goals": 1
    }
   },
   "1548366": {
@@ -926,6 +1030,14 @@
      "sub_apps": 1,
      "yellows": 1,
      "minutes": 49,
+     "apps": 1
+    },
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "minutes": 14,
      "apps": 1
     },
     {
@@ -950,10 +1062,10 @@
     }
    ],
    "total": {
-    "sub_apps": 14,
+    "sub_apps": 15,
     "yellows": 2,
-    "minutes": 619,
-    "apps": 16,
+    "minutes": 633,
+    "apps": 17,
     "starts": 7,
     "goals": 3
    }
@@ -1181,6 +1293,14 @@
      "apps": 1
     },
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "minutes": 45,
+     "apps": 1
+    },
+    {
      "league": "Europa League",
      "league_id": 5,
      "season": "2026/2027",
@@ -1202,9 +1322,9 @@
     }
    ],
    "total": {
-    "sub_apps": 7,
-    "minutes": 815,
-    "apps": 14,
+    "sub_apps": 8,
+    "minutes": 860,
+    "apps": 15,
     "penalties": 0,
     "starts": 9,
     "assists": 1
@@ -1310,6 +1430,15 @@
    "captain": false,
    "competitions": [
     {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "minutes": 35,
+     "apps": 1,
+     "starts": 1
+    },
+    {
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
@@ -1320,10 +1449,10 @@
     }
    ],
    "total": {
-    "sub_apps": 3,
-    "minutes": 157,
-    "apps": 3,
-    "starts": 2
+    "sub_apps": 4,
+    "minutes": 192,
+    "apps": 4,
+    "starts": 3
    }
   },
   "163711": {
@@ -1368,6 +1497,307 @@
     "assists": 1
    }
   },
+  "37347639": {
+   "id": 37347639,
+   "name": "Joel Mvuka",
+   "display_name": "Joel Mvuka",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/23/37347639.png",
+   "dob": "2002-11-12",
+   "nationality": "Norway",
+   "position": "Attacker",
+   "jersey": 32,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "37337212": {
+   "id": 37337212,
+   "name": "Arne Engels",
+   "display_name": "Arne Engels",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/28/37337212.png",
+   "dob": "2003-09-08",
+   "nationality": "Belgium",
+   "position": "Midfielder",
+   "jersey": 27,
+   "captain": false,
+   "competitions": [
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 2,
+     "minutes": 70,
+     "apps": 2
+    },
+    {
+     "league": "Premiership",
+     "league_id": 501,
+     "season": "2026/2027",
+     "assists": 1,
+     "yellows": 1,
+     "minutes": 180,
+     "apps": 2,
+     "starts": 2
+    }
+   ],
+   "total": {
+    "sub_apps": 2,
+    "minutes": 250,
+    "apps": 4,
+    "assists": 1,
+    "yellows": 1,
+    "starts": 2
+   }
+  },
+  "3533830": {
+   "id": 3533830,
+   "name": "Adam Uche Idah",
+   "display_name": "Adam Idah",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/6/3533830.png",
+   "dob": "2001-02-11",
+   "nationality": "Republic of Ireland",
+   "position": "Attacker",
+   "jersey": 9,
+   "captain": false,
+   "competitions": [
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 2,
+     "minutes": 96,
+     "apps": 2,
+     "starts": 1
+    }
+   ],
+   "total": {
+    "sub_apps": 2,
+    "minutes": 96,
+    "apps": 2,
+    "starts": 1
+   }
+  },
+  "37679253": {
+   "id": 37679253,
+   "name": "Jahmai Simpson-Pusey",
+   "display_name": "Jahmai Simpson-Pusey",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/21/37679253.png",
+   "dob": "2005-11-04",
+   "nationality": "England",
+   "position": "Defender",
+   "jersey": 4,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "37634805": {
+   "id": 37634805,
+   "name": "Shin Yamada",
+   "display_name": "Shin Yamada",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/21/37634805.png",
+   "dob": "2000-05-30",
+   "nationality": "Japan",
+   "position": "Attacker",
+   "jersey": 18,
+   "captain": false,
+   "competitions": [
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "sub_apps": 1,
+     "minutes": 13,
+     "apps": 1
+    }
+   ],
+   "total": {
+    "sub_apps": 1,
+    "minutes": 13,
+    "apps": 1
+   }
+  },
+  "37655005": {
+   "id": 37655005,
+   "name": "Benjamin Arthur",
+   "display_name": "Benjamin Arthur",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/29/37655005.png",
+   "dob": "2005-10-09",
+   "nationality": "England",
+   "position": "Defender",
+   "jersey": 43,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "13591493": {
+   "id": 13591493,
+   "name": "Tomáš Čvančara",
+   "display_name": "Tomas Cvancara",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/5/13591493.png",
+   "dob": "2000-08-13",
+   "nationality": "Czech Republic",
+   "position": "Attacker",
+   "jersey": 11,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "169": {
+   "id": 169,
+   "name": "Kasper Schmeichel",
+   "display_name": "Kasper Schmeichel",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/9/169.png",
+   "dob": "1986-11-05",
+   "nationality": "Denmark",
+   "position": "Goalkeeper",
+   "jersey": 1,
+   "captain": false,
+   "competitions": [
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "minutes": 210,
+     "apps": 2,
+     "starts": 2
+    }
+   ],
+   "total": {
+    "minutes": 210,
+    "apps": 2,
+    "starts": 2
+   }
+  },
+  "23260605": {
+   "id": 23260605,
+   "name": "Julian Araujo",
+   "display_name": "Julián Araujo",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/29/23260605.png",
+   "dob": "2001-08-13",
+   "nationality": "Mexico",
+   "position": "Defender",
+   "jersey": 22,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "1488": {
+   "id": 1488,
+   "name": "Kelechi Promise Iheanacho",
+   "display_name": "Kelechi Iheanacho",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/16/1488.png",
+   "dob": "1996-10-03",
+   "nationality": "Nigeria",
+   "position": "Attacker",
+   "jersey": 17,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "24065382": {
+   "id": 24065382,
+   "name": "Paulo Guilherme Gonçalves Bernardo",
+   "display_name": "Paulo Bernardo",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/6/24065382.png",
+   "dob": "2002-01-24",
+   "nationality": "Portugal",
+   "position": "Midfielder",
+   "jersey": 28,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "37558562": {
+   "id": 37558562,
+   "name": "Adam Montgomery",
+   "display_name": "Adam Montgomery",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/2/37558562.png",
+   "dob": "2002-07-18",
+   "nationality": "Scotland",
+   "position": "Defender",
+   "jersey": 37,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "5270387": {
+   "id": 5270387,
+   "name": "Junior Chikwubuike Adamu",
+   "display_name": "Junior Adamu",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/19/5270387.png",
+   "dob": "2001-06-06",
+   "nationality": "Austria",
+   "position": "Attacker",
+   "jersey": 9,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "260840": {
+   "id": 260840,
+   "name": "Marcelo Josemir Saracchi Pintos",
+   "display_name": "Marcelo Saracchi",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/8/260840.png",
+   "dob": "1998-04-23",
+   "nationality": "Uruguay",
+   "position": "Defender",
+   "jersey": 36,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "319282": {
+   "id": 319282,
+   "name": "Daizen Maeda",
+   "display_name": "Daizen Maeda",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/18/319282.png",
+   "dob": "1997-10-20",
+   "nationality": "Japan",
+   "position": "Attacker",
+   "jersey": 38,
+   "captain": false,
+   "competitions": [
+    {
+     "league": "Champions League",
+     "league_id": 2,
+     "season": "2025/2026",
+     "minutes": 210,
+     "apps": 2,
+     "starts": 2
+    }
+   ],
+   "total": {
+    "minutes": 210,
+    "apps": 2,
+    "starts": 2
+   }
+  },
+  "37559684": {
+   "id": 37559684,
+   "name": "Josh Clarke",
+   "display_name": "Josh Clarke",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/4/37559684.png",
+   "dob": "2004-07-28",
+   "nationality": "Northern Ireland",
+   "position": "Goalkeeper",
+   "jersey": null,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
+  "540672": {
+   "id": 540672,
+   "name": "Stephen Welsh",
+   "display_name": "Stephen Welsh",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/0/540672.png",
+   "dob": "2000-01-19",
+   "nationality": "Scotland",
+   "position": "Defender",
+   "jersey": 57,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
   "38223386": {
    "id": 38223386,
    "name": "Liam Kennedy",
@@ -1405,36 +1835,6 @@
     "sub_apps": 1,
     "minutes": 26,
     "apps": 1
-   }
-  },
-  "37337212": {
-   "id": 37337212,
-   "name": "Arne Engels",
-   "display_name": "Arne Engels",
-   "image": "https://cdn.sportmonks.com/images/soccer/players/28/37337212.png",
-   "dob": "2003-09-08",
-   "nationality": "Belgium",
-   "position": "Midfielder",
-   "jersey": 27,
-   "captain": false,
-   "competitions": [
-    {
-     "league": "Premiership",
-     "league_id": 501,
-     "season": "2026/2027",
-     "assists": 1,
-     "yellows": 1,
-     "minutes": 180,
-     "apps": 2,
-     "starts": 2
-    }
-   ],
-   "total": {
-    "assists": 1,
-    "yellows": 1,
-    "minutes": 180,
-    "apps": 2,
-    "starts": 2
    }
   }
  },
@@ -1478,8 +1878,29 @@
   "alistair johnston": 35659846,
   "joao pedro neves filipe": 163711,
   "jota": 163711,
+  "joel mvuka": 37347639,
+  "arne engels": 37337212,
+  "adam uche idah": 3533830,
+  "adam idah": 3533830,
+  "jahmai simpson pusey": 37679253,
+  "shin yamada": 37634805,
+  "benjamin arthur": 37655005,
+  "tomas cvancara": 13591493,
+  "kasper schmeichel": 169,
+  "julian araujo": 23260605,
+  "kelechi promise iheanacho": 1488,
+  "kelechi iheanacho": 1488,
+  "paulo guilherme goncalves bernardo": 24065382,
+  "paulo bernardo": 24065382,
+  "adam montgomery": 37558562,
+  "junior chikwubuike adamu": 5270387,
+  "junior adamu": 5270387,
+  "marcelo josemir saracchi pintos": 260840,
+  "marcelo saracchi": 260840,
+  "daizen maeda": 319282,
+  "josh clarke": 37559684,
+  "stephen welsh": 540672,
   "liam kennedy": 38223386,
-  "sean mcardle": 37723147,
-  "arne engels": 37337212
+  "sean mcardle": 37723147
  }
 }
