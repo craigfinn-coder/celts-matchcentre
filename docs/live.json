@@ -596,6 +596,10 @@
   "coaches": {
    "away": "Martin O'Neill",
    "home": "Jim Goodwin"
+  },
+  "weather": {
+   "temp_c": 2,
+   "desc": "rain and snow"
   }
  },
  "season_stats": {
@@ -2185,5 +2189,5 @@
    }
   ]
  },
- "updated_at": "2026-12-27T21:42:11.893867+00:00"
+ "updated_at": "2026-12-28T01:50:14.768753+00:00"
 }
