@@ -1312,7 +1312,7 @@
     "name": "Jota"
    },
    "37709508": {
-    "rating": 6.73,
+    "rating": 6.67,
     "min": 90,
     "touches": 17,
     "pass": 7,
@@ -1331,7 +1331,7 @@
     "tkl": 4,
     "duels_t": 18,
     "touches": 67,
-    "rating": 7.65,
+    "rating": 7.58,
     "pass": 45,
     "pass_pct": 82,
     "kp": 2,
@@ -1371,7 +1371,7 @@
    "1712": {
     "pass": 110,
     "touches": 124,
-    "rating": 7.47,
+    "rating": 7.51,
     "duels": 8,
     "duels_t": 10,
     "tkl": 5,
@@ -1385,7 +1385,7 @@
     "min": 90,
     "pass": 64,
     "touches": 84,
-    "rating": 7.81,
+    "rating": 7.59,
     "int": 2,
     "sh": 3,
     "pass_pct": 89,
@@ -1416,7 +1416,7 @@
     "sh": 1,
     "duels_t": 3,
     "pass_pct": 83,
-    "rating": 6.31,
+    "rating": 6.43,
     "touches": 14,
     "clr": 2,
     "fouls": 1,
@@ -1428,7 +1428,7 @@
     "min": 71,
     "pass": 41,
     "pass_pct": 78,
-    "rating": 6.64,
+    "rating": 6.7,
     "touches": 55,
     "duels": 4,
     "duels_t": 9,
@@ -1469,7 +1469,7 @@
     "name": "Colby Donovan"
    },
    "173129": {
-    "rating": 7.18,
+    "rating": 7.16,
     "min": 71,
     "pass_pct": 91,
     "pass": 69,
@@ -1498,7 +1498,7 @@
     "name": "Kieran Tierney"
    },
    "24469041": {
-    "rating": 7.78,
+    "rating": 7.72,
     "pass": 42,
     "min": 90,
     "pass_pct": 60,
@@ -1512,7 +1512,7 @@
     "name": "Alex Paulsen"
    },
    "37532994": {
-    "rating": 7.0,
+    "rating": 6.88,
     "min": 90,
     "pass": 40,
     "touches": 56,
@@ -1528,7 +1528,7 @@
    },
    "21036704": {
     "min": 90,
-    "rating": 6.72,
+    "rating": 6.75,
     "clr": 15,
     "pass_pct": 82,
     "int": 1,
@@ -1611,7 +1611,7 @@
     "name": "Oscar Priestman"
    },
    "1481494": {
-    "rating": 6.28,
+    "rating": 6.29,
     "min": 59,
     "pass_pct": 67,
     "pass": 6,
@@ -1627,7 +1627,7 @@
     "name": "Callum Hendry"
    },
    "9510": {
-    "rating": 6.88,
+    "rating": 6.92,
     "min": 90,
     "pass": 48,
     "touches": 62,
@@ -1640,7 +1640,7 @@
     "name": "Paul McGinn"
    },
    "6234": {
-    "rating": 6.21,
+    "rating": 6.16,
     "min": 76,
     "pass_pct": 69,
     "fouls": 1,
@@ -2190,5 +2190,5 @@
    }
   ]
  },
- "updated_at": "2026-12-29T03:19:28.750138+00:00"
+ "updated_at": "2026-12-29T11:51:20.602009+00:00"
 }
