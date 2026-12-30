@@ -601,7 +601,11 @@
   "weather": {
    "temp_c": 2,
    "desc": "rain and snow"
-  }
+  },
+  "tv": [
+   "Dundee United TV",
+   "Celtic TV"
+  ]
  },
  "season_stats": {
   "label": "Premiership",
@@ -2190,5 +2194,5 @@
    }
   ]
  },
- "updated_at": "2026-12-29T19:24:51.568251+00:00"
+ "updated_at": "2026-12-30T08:49:27.442149+00:00"
 }
