@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:10:19+00:00",
+ "updated": "2026-12-30T22:50:29+00:00",
  "team_id": 53,
  "season": "2026/2027",
  "competitions": [
@@ -72,16 +72,16 @@
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
-     "minutes": 720,
-     "apps": 8,
-     "starts": 8
+     "minutes": 810,
+     "apps": 9,
+     "starts": 9
     }
    ],
    "total": {
     "penalties": 0,
-    "minutes": 1110,
-    "apps": 12,
-    "starts": 12
+    "minutes": 1200,
+    "apps": 13,
+    "starts": 13
    }
   },
   "172104": {
@@ -111,19 +111,19 @@
      "season": "2026/2027",
      "penalties": 1,
      "goals": 1,
-     "sub_apps": 16,
+     "sub_apps": 17,
      "yellows": 1,
-     "minutes": 356,
-     "apps": 16,
-     "starts": 1
+     "minutes": 428,
+     "apps": 17,
+     "starts": 2
     }
    ],
    "total": {
-    "sub_apps": 20,
+    "sub_apps": 21,
     "assists": 1,
-    "minutes": 522,
-    "apps": 20,
-    "starts": 3,
+    "minutes": 594,
+    "apps": 21,
+    "starts": 4,
     "penalties": 1,
     "goals": 1,
     "yellows": 1
@@ -245,16 +245,16 @@
      "season": "2026/2027",
      "sub_apps": 1,
      "yellows": 1,
-     "minutes": 1187,
-     "apps": 14,
-     "starts": 13
+     "minutes": 1277,
+     "apps": 15,
+     "starts": 14
     }
    ],
    "total": {
     "sub_apps": 4,
-    "minutes": 1671,
-    "apps": 20,
-    "starts": 18,
+    "minutes": 1761,
+    "apps": 21,
+    "starts": 19,
     "yellows": 1
    }
   },
@@ -290,16 +290,18 @@
      "league_id": 501,
      "season": "2026/2027",
      "sub_apps": 2,
-     "minutes": 270,
-     "apps": 4,
-     "starts": 3
+     "assists": 1,
+     "minutes": 360,
+     "apps": 5,
+     "starts": 4
     }
    ],
    "total": {
     "sub_apps": 5,
-    "minutes": 316,
-    "apps": 7,
-    "starts": 3
+    "minutes": 406,
+    "apps": 8,
+    "assists": 1,
+    "starts": 4
    }
   },
   "37709508": {
@@ -338,24 +340,24 @@
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
-     "penalties": 2,
-     "goals": 13,
-     "sub_apps": 16,
+     "penalties": 3,
+     "goals": 15,
+     "sub_apps": 17,
      "assists": 6,
      "yellows": 1,
-     "minutes": 1381,
-     "apps": 19,
-     "starts": 18
+     "minutes": 1453,
+     "apps": 20,
+     "starts": 19
     }
    ],
    "total": {
-    "goals": 20,
-    "sub_apps": 21,
-    "minutes": 1986,
-    "apps": 27,
-    "starts": 24,
+    "goals": 22,
+    "sub_apps": 22,
+    "minutes": 2058,
+    "apps": 28,
+    "starts": 25,
     "yellows": 3,
-    "penalties": 2,
+    "penalties": 3,
     "assists": 6
    }
   },
@@ -500,21 +502,22 @@
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
+     "penalties": 0,
      "goals": 2,
-     "sub_apps": 10,
+     "sub_apps": 11,
      "assists": 2,
      "yellows": 1,
-     "minutes": 901,
-     "apps": 12,
-     "starts": 11
+     "minutes": 979,
+     "apps": 13,
+     "starts": 12
     }
    ],
    "total": {
-    "sub_apps": 13,
+    "sub_apps": 14,
     "assists": 3,
-    "minutes": 1212,
-    "apps": 16,
-    "starts": 15,
+    "minutes": 1290,
+    "apps": 17,
+    "starts": 16,
     "penalties": 0,
     "goals": 3,
     "yellows": 1
@@ -557,17 +560,17 @@
      "sub_apps": 2,
      "assists": 1,
      "yellows": 4,
-     "minutes": 1526,
-     "apps": 17,
-     "starts": 17
+     "minutes": 1616,
+     "apps": 18,
+     "starts": 18
     }
    ],
    "total": {
     "sub_apps": 4,
-    "minutes": 2039,
-    "apps": 24,
+    "minutes": 2129,
+    "apps": 25,
     "yellows": 5,
-    "starts": 22,
+    "starts": 23,
     "penalties": 0,
     "goals": 4,
     "assists": 1
@@ -702,18 +705,18 @@
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
-     "sub_apps": 10,
+     "sub_apps": 11,
      "assists": 1,
      "yellows": 1,
-     "minutes": 545,
-     "apps": 10,
+     "minutes": 563,
+     "apps": 11,
      "starts": 6
     }
    ],
    "total": {
-    "sub_apps": 15,
-    "minutes": 740,
-    "apps": 15,
+    "sub_apps": 16,
+    "minutes": 758,
+    "apps": 16,
     "assists": 2,
     "starts": 8,
     "yellows": 1
@@ -758,20 +761,20 @@
      "season": "2026/2027",
      "penalties": 1,
      "goals": 6,
-     "sub_apps": 11,
+     "sub_apps": 12,
      "assists": 5,
-     "minutes": 1047,
-     "apps": 15,
-     "starts": 12
+     "minutes": 1069,
+     "apps": 16,
+     "starts": 13
     }
    ],
    "total": {
     "goals": 7,
-    "sub_apps": 15,
+    "sub_apps": 16,
     "assists": 7,
-    "minutes": 1525,
-    "apps": 22,
-    "starts": 17,
+    "minutes": 1547,
+    "apps": 23,
+    "starts": 18,
     "yellows": 1,
     "penalties": 1
    }
@@ -890,19 +893,19 @@
      "league_id": 501,
      "season": "2026/2027",
      "goals": 1,
-     "sub_apps": 11,
+     "sub_apps": 12,
      "assists": 5,
      "yellows": 2,
-     "minutes": 1292,
-     "apps": 17,
-     "starts": 16
+     "minutes": 1370,
+     "apps": 18,
+     "starts": 17
     }
    ],
    "total": {
-    "sub_apps": 14,
-    "minutes": 1968,
-    "apps": 25,
-    "starts": 24,
+    "sub_apps": 15,
+    "minutes": 2046,
+    "apps": 26,
+    "starts": 25,
     "assists": 8,
     "goals": 1,
     "yellows": 2
@@ -942,18 +945,18 @@
      "league_id": 501,
      "season": "2026/2027",
      "goals": 3,
-     "sub_apps": 11,
-     "yellows": 1,
-     "minutes": 445,
-     "apps": 12,
+     "sub_apps": 12,
+     "yellows": 2,
+     "minutes": 513,
+     "apps": 13,
      "starts": 6
     }
    ],
    "total": {
-    "sub_apps": 14,
-    "yellows": 2,
-    "minutes": 619,
-    "apps": 16,
+    "sub_apps": 15,
+    "yellows": 3,
+    "minutes": 687,
+    "apps": 17,
     "starts": 7,
     "goals": 3
    }
@@ -1052,17 +1055,17 @@
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
-     "sub_apps": 10,
+     "sub_apps": 11,
      "yellows": 1,
-     "minutes": 108,
-     "apps": 10
+     "minutes": 126,
+     "apps": 11
     }
    ],
    "total": {
-    "sub_apps": 10,
+    "sub_apps": 11,
     "yellows": 1,
-    "minutes": 108,
-    "apps": 10
+    "minutes": 126,
+    "apps": 11
    }
   },
   "37721324": {
@@ -1108,17 +1111,19 @@
      "season": "2026/2027",
      "goals": 1,
      "sub_apps": 5,
-     "minutes": 301,
-     "apps": 5,
-     "starts": 4
+     "yellows": 1,
+     "minutes": 391,
+     "apps": 6,
+     "starts": 5
     }
    ],
    "total": {
     "goals": 1,
     "sub_apps": 5,
-    "minutes": 301,
-    "apps": 5,
-    "starts": 4
+    "yellows": 1,
+    "minutes": 391,
+    "apps": 6,
+    "starts": 5
    }
   },
   "198116": {
@@ -1194,17 +1199,17 @@
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
-     "sub_apps": 4,
+     "sub_apps": 5,
      "assists": 1,
-     "minutes": 532,
-     "apps": 9,
+     "minutes": 544,
+     "apps": 10,
      "starts": 6
     }
    ],
    "total": {
-    "sub_apps": 7,
-    "minutes": 815,
-    "apps": 14,
+    "sub_apps": 8,
+    "minutes": 827,
+    "apps": 15,
     "penalties": 0,
     "starts": 9,
     "assists": 1
@@ -1284,16 +1289,16 @@
      "goals": 1,
      "sub_apps": 9,
      "assists": 1,
-     "minutes": 643,
-     "apps": 12,
-     "starts": 7
+     "minutes": 733,
+     "apps": 13,
+     "starts": 8
     }
    ],
    "total": {
     "sub_apps": 12,
-    "minutes": 803,
-    "apps": 15,
-    "starts": 9,
+    "minutes": 893,
+    "apps": 16,
+    "starts": 10,
     "goals": 1,
     "assists": 1
    }
@@ -1351,19 +1356,19 @@
      "league": "Premiership",
      "league_id": 501,
      "season": "2026/2027",
-     "sub_apps": 9,
+     "sub_apps": 10,
      "assists": 1,
      "yellows": 1,
-     "minutes": 411,
-     "apps": 9,
+     "minutes": 423,
+     "apps": 10,
      "starts": 4
     }
    ],
    "total": {
-    "sub_apps": 11,
+    "sub_apps": 12,
     "yellows": 2,
-    "minutes": 552,
-    "apps": 11,
+    "minutes": 564,
+    "apps": 12,
     "starts": 6,
     "assists": 1
    }
