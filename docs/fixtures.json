@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-26T20:59:45+00:00",
+ "updated": "2026-12-30T22:50:31+00:00",
  "season": "2026/27",
  "team_id": 53,
  "record": {
-  "p": 29,
-  "w": 19,
+  "p": 30,
+  "w": 20,
   "d": 2,
   "l": 8,
-  "gf": 64,
-  "ga": 39
+  "gf": 66,
+  "ga": 40
  },
  "fixtures": [
   {
@@ -927,12 +927,18 @@
    "ha": "A",
    "opp": "Dundee United",
    "opp_logo": "https://cdn.sportmonks.com/images/soccer/teams/26/282.png",
-   "state": "NS",
-   "finished": false,
+   "state": "FT",
+   "finished": true,
    "void": false,
-   "score": null,
-   "half_time": null,
-   "result": null,
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "half_time": {
+    "home": 1,
+    "away": 1
+   },
+   "result": "W",
    "tv": []
   },
   {
