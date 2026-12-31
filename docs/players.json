@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:50:29+00:00",
+ "updated": "2026-12-31T03:45:43+00:00",
  "team_id": 53,
  "season": "2026/2027",
  "competitions": [
@@ -1373,6 +1373,19 @@
     "assists": 1
    }
   },
+  "30468670": {
+   "id": 30468670,
+   "name": "Odin Thiago Holm",
+   "display_name": "Odin Holm",
+   "image": "https://cdn.sportmonks.com/images/soccer/players/30/30468670.png",
+   "dob": "2003-01-18",
+   "nationality": "Norway",
+   "position": "Midfielder",
+   "jersey": null,
+   "captain": false,
+   "competitions": [],
+   "total": {}
+  },
   "38223386": {
    "id": 38223386,
    "name": "Liam Kennedy",
@@ -1483,6 +1496,8 @@
   "alistair johnston": 35659846,
   "joao pedro neves filipe": 163711,
   "jota": 163711,
+  "odin thiago holm": 30468670,
+  "odin holm": 30468670,
   "liam kennedy": 38223386,
   "sean mcardle": 37723147,
   "arne engels": 37337212
