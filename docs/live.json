@@ -604,6 +604,10 @@
    "away": "Martin O'Neill",
    "home": "Derek McInnes"
   },
+  "weather": {
+   "temp_c": 1,
+   "desc": "light rain"
+  },
   "tv": [
    "Sky Sports Main Event",
    "BBC Radio 5 Live",
@@ -2284,5 +2288,5 @@
    }
   ]
  },
- "updated_at": "2026-12-31T11:45:27.452795+00:00"
+ "updated_at": "2027-01-01T01:01:23.828947+00:00"
 }
