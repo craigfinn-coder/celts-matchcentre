@@ -866,11 +866,11 @@
     "away": 7
    },
    "Shots Off Target": {
-    "home": 3,
+    "home": 2,
     "away": 10
    },
    "Shots Total": {
-    "home": 12,
+    "home": 11,
     "away": 24
    },
    "Attacks": {
@@ -898,7 +898,7 @@
     "away": 19
    },
    "Shots Outsidebox": {
-    "home": 4,
+    "home": 3,
     "away": 5
    },
    "Offsides": {
@@ -954,24 +954,24 @@
     "away": 14
    },
    "Tackles": {
-    "home": 19,
-    "away": 18
+    "home": 18,
+    "away": 19
    },
    "Assists": {
     "home": 1,
     "away": 1
    },
    "Passes": {
-    "home": 473,
-    "away": 432
+    "home": 472,
+    "away": 440
    },
    "Successful Passes": {
-    "home": 382,
-    "away": 370
+    "home": 380,
+    "away": 374
    },
    "Successful Passes Percentage": {
     "home": 81,
-    "away": 86
+    "away": 85
    },
    "Yellowcards": {
     "home": 1,
@@ -986,28 +986,28 @@
     "away": 2
    },
    "Total Crosses": {
-    "home": 20,
-    "away": 22
+    "home": 21,
+    "away": 21
    },
    "Accurate Crosses": {
     "home": 5,
     "away": 9
    },
    "Interceptions": {
-    "home": 9,
+    "home": 8,
     "away": 10
    },
    "Duels Won": {
     "home": 46,
-    "away": 47
+    "away": 49
    },
    "Dribble Attempts": {
-    "home": 17,
+    "home": 16,
     "away": 22
    },
    "Successful Dribbles": {
     "home": 6,
-    "away": 8
+    "away": 9
    },
    "Key Passes": {
     "home": 9,
@@ -1015,15 +1015,15 @@
    },
    "Big Chances Created": {
     "home": 1,
-    "away": 4
+    "away": 6
    },
    "Big Chances Missed": {
     "home": 0,
-    "away": 2
+    "away": 4
    },
    "Successful Dribbles Percentage": {
-    "home": 35,
-    "away": 36
+    "home": 38,
+    "away": 41
    },
    "Successful Long Passes": {
     "home": 27,
@@ -1034,8 +1034,8 @@
     "away": 41
    },
    "Tackles Won": {
-    "home": 9,
-    "away": 13
+    "home": 10,
+    "away": 15
    }
   },
   "lineups": {
@@ -1340,10 +1340,9 @@
     "min": 90,
     "rating": 7.74,
     "pass": 42,
-    "touches": 55,
+    "touches": 56,
     "pass_pct": 76,
     "saves": 6,
-    "duels_t": 1,
     "side": "away",
     "name": "Viljami Sinisalo"
    },
@@ -1353,7 +1352,7 @@
     "pass": 71,
     "pass_pct": 89,
     "clr": 8,
-    "touches": 89,
+    "touches": 90,
     "duels": 8,
     "sh": 2,
     "duels_t": 11,
@@ -1372,15 +1371,16 @@
     "sot": 1,
     "duels": 1,
     "tkl": 1,
+    "int": 1,
     "side": "away",
     "name": "Jota"
    },
    "19979885": {
     "min": 22,
     "rating": 6.57,
-    "pass": 13,
-    "pass_pct": 85,
-    "touches": 13,
+    "pass": 14,
+    "pass_pct": 86,
+    "touches": 14,
     "kp": 1,
     "duels_t": 1,
     "side": "away",
@@ -1388,11 +1388,11 @@
    },
    "37709508": {
     "min": 72,
-    "pass": 9,
+    "pass": 11,
     "rating": 8.55,
-    "touches": 26,
-    "pass_pct": 89,
-    "duels_t": 5,
+    "touches": 29,
+    "pass_pct": 91,
+    "duels_t": 7,
     "sh": 8,
     "sot": 4,
     "fouls": 1,
@@ -1404,17 +1404,15 @@
    },
    "37563550": {
     "min": 78,
-    "pass_pct": 78,
+    "pass_pct": 74,
     "rating": 7.22,
-    "touches": 51,
-    "pass": 32,
-    "tkl": 4,
-    "duels": 7,
-    "duels_t": 13,
+    "touches": 52,
+    "pass": 34,
+    "tkl": 5,
+    "duels": 8,
+    "duels_t": 14,
     "fouls": 2,
     "kp": 1,
-    "int": 1,
-    "clr": 1,
     "sh": 1,
     "side": "away",
     "name": "Hyun-jun Yang"
@@ -1423,7 +1421,7 @@
     "pass_pct": 82,
     "min": 68,
     "pass": 33,
-    "touches": 51,
+    "touches": 52,
     "sh": 4,
     "rating": 7.7,
     "duels": 7,
@@ -1431,7 +1429,7 @@
     "kp": 6,
     "tkl": 3,
     "fouls": 3,
-    "bcc": 1,
+    "bcc": 2,
     "int": 1,
     "sot": 1,
     "yc": 1,
@@ -1443,9 +1441,9 @@
     "rating": 6.59,
     "pass_pct": 90,
     "duels_t": 5,
-    "clr": 5,
+    "clr": 4,
     "duels": 3,
-    "pass": 50,
+    "pass": 51,
     "touches": 57,
     "kp": 1,
     "fouls": 1,
@@ -1455,8 +1453,8 @@
    "850": {
     "min": 90,
     "sh": 2,
-    "pass": 41,
-    "touches": 61,
+    "pass": 42,
+    "touches": 63,
     "duels": 3,
     "duels_t": 7,
     "pass_pct": 83,
@@ -1497,15 +1495,15 @@
    },
    "37709264": {
     "min": 90,
-    "pass": 34,
-    "touches": 58,
+    "pass": 35,
+    "touches": 60,
     "duels_t": 11,
-    "pass_pct": 85,
+    "pass_pct": 83,
     "int": 2,
     "rating": 6.54,
     "clr": 1,
     "tkl": 1,
-    "duels": 3,
+    "duels": 4,
     "sh": 2,
     "fouls": 1,
     "kp": 1,
@@ -1529,29 +1527,30 @@
     "min": 72,
     "rating": 6.85,
     "pass": 16,
-    "touches": 32,
+    "touches": 34,
     "pass_pct": 100,
-    "duels_t": 6,
-    "duels": 4,
+    "duels_t": 7,
+    "duels": 5,
     "kp": 2,
     "int": 1,
-    "clr": 2,
+    "clr": 3,
+    "tkl": 1,
     "side": "away",
     "name": "James Forrest"
    },
    "173129": {
     "min": 90,
     "rating": 7.23,
-    "pass": 40,
-    "touches": 64,
+    "pass": 39,
+    "touches": 62,
     "pass_pct": 95,
     "clr": 3,
-    "duels_t": 6,
+    "duels_t": 5,
     "bcc": 1,
     "a": 1,
     "kp": 1,
-    "duels": 4,
-    "tkl": 4,
+    "duels": 3,
+    "tkl": 3,
     "int": 1,
     "side": "away",
     "name": "Anthony Ralston"
@@ -1559,11 +1558,11 @@
    "172960": {
     "min": 78,
     "rating": 6.83,
-    "pass_pct": 87,
+    "pass_pct": 85,
     "touches": 65,
     "clr": 5,
     "tkl": 1,
-    "pass": 39,
+    "pass": 40,
     "duels": 2,
     "duels_t": 3,
     "int": 3,
@@ -1574,7 +1573,7 @@
    "9428": {
     "min": 90,
     "pass": 27,
-    "touches": 37,
+    "touches": 36,
     "pass_pct": 67,
     "saves": 5,
     "rating": 7.73,
@@ -1585,13 +1584,13 @@
    "37545409": {
     "min": 90,
     "touches": 90,
-    "pass": 73,
-    "clr": 6,
-    "int": 5,
-    "pass_pct": 81,
+    "pass": 70,
+    "clr": 8,
+    "int": 6,
+    "pass_pct": 80,
     "rating": 7.78,
-    "duels_t": 5,
-    "duels": 3,
+    "duels_t": 6,
+    "duels": 4,
     "sh": 1,
     "sot": 1,
     "g": 1,
@@ -1628,10 +1627,10 @@
     "duels_t": 9,
     "rating": 6.73,
     "touches": 28,
-    "pass": 16,
+    "pass": 17,
     "sh": 2,
     "sot": 1,
-    "pass_pct": 50,
+    "pass_pct": 47,
     "clr": 1,
     "duels": 3,
     "fouls": 1,
@@ -1641,7 +1640,7 @@
    },
    "33608588": {
     "min": 90,
-    "pass_pct": 82,
+    "pass_pct": 83,
     "pass": 77,
     "touches": 99,
     "rating": 5.99,
@@ -1650,20 +1649,20 @@
     "duels_t": 12,
     "tkl": 1,
     "fouls": 2,
-    "int": 1,
     "yc": 1,
     "side": "home",
     "name": "Dylan Tait"
    },
    "37712012": {
     "min": 71,
-    "duels": 7,
+    "duels": 6,
     "rating": 6.75,
-    "tkl": 4,
+    "tkl": 3,
     "touches": 61,
-    "duels_t": 11,
-    "pass_pct": 83,
-    "pass": 46,
+    "duels_t": 10,
+    "pass_pct": 87,
+    "pass": 45,
+    "clr": 1,
     "side": "home",
     "name": "Emmanuel Agyei"
    },
@@ -1682,9 +1681,9 @@
     "min": 90,
     "rating": 6.84,
     "pass_pct": 87,
-    "touches": 74,
+    "touches": 73,
     "clr": 3,
-    "pass": 64,
+    "pass": 63,
     "sh": 1,
     "duels_t": 7,
     "duels": 5,
@@ -1698,13 +1697,12 @@
     "min": 90,
     "duels_t": 8,
     "rating": 6.39,
-    "pass": 32,
-    "touches": 49,
+    "pass": 34,
+    "touches": 50,
     "duels": 3,
     "tkl": 1,
-    "pass_pct": 87,
+    "pass_pct": 85,
     "clr": 2,
-    "int": 1,
     "fouls": 1,
     "side": "home",
     "name": "Kevin Ciubotaru"
@@ -1721,7 +1719,7 @@
     "a": 1,
     "kp": 1,
     "bcc": 1,
-    "sh": 3,
+    "sh": 2,
     "duels": 4,
     "sot": 1,
     "side": "home",
@@ -1732,9 +1730,9 @@
     "rating": 6.94,
     "pass": 44,
     "touches": 67,
-    "pass_pct": 75,
+    "pass_pct": 73,
     "tkl": 7,
-    "duels_t": 10,
+    "duels_t": 12,
     "duels": 9,
     "kp": 1,
     "clr": 1,
@@ -1746,13 +1744,13 @@
    "37913753": {
     "min": 85,
     "rating": 7.24,
-    "pass": 43,
-    "touches": 56,
-    "pass_pct": 93,
+    "pass": 44,
+    "touches": 57,
+    "pass_pct": 91,
     "duels_t": 10,
     "duels": 5,
     "tkl": 2,
-    "kp": 4,
+    "kp": 3,
     "fouls": 2,
     "sh": 1,
     "int": 1,
@@ -2291,5 +2289,5 @@
    }
   ]
  },
- "updated_at": "2027-01-01T17:49:31.269015+00:00"
+ "updated_at": "2027-01-02T11:50:58.872873+00:00"
 }
